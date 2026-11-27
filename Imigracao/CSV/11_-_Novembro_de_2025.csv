@@ -1,0 +1,6279 @@
+﻿UF;NACIONALIDADE;CLASSIFICACAO;QTD
+SP;BOLÍVIA;Temporário;33998
+SP;BANGLADESH;Temporário;674
+SP;BOLÍVIA;Residente;105534
+SP;CUBA;Residente;4315
+SP;PORTUGAL;Residente;66330
+SP;JAPÃO;Residente;36468
+SP;LÍBANO;Residente;6456
+SP;CORÉIA DO SUL;Residente;15891
+SP;CHILE;Residente;15624
+SP;PARAGUAI;Residente;11654
+SP;AUSTRIA;Residente;990
+SP;ESTADOS UNIDOS;Residente;11246
+SP;ITÁLIA;Residente;21439
+SP;GUATEMALA;Residente;219
+SP;ISRAEL;Residente;958
+SP;TOGO;Residente;197
+SP;EQUADOR;Residente;2329
+SP;PAÍSES BAIXOS;Residente;2376
+SP;ANGOLA;Temporário;8274
+SP;ARGENTINA;Residente;24045
+SP;CHINA;Residente;38059
+SP;COLÔMBIA;Residente;13305
+SP;ALEMANHA;Residente;10048
+SP;REPÚBLICA TCHECA;Residente;133
+SP;ANGOLA;Residente;6646
+SP;URUGUAI;Residente;5452
+SP;TANZÂNIA;Provisório;26
+SP;SERVIA E MONTENEGRO;Residente;998
+SP;ESPANHA;Temporário;293
+SP;VENEZUELA;Residente;28238
+SP;FRANÇA;Temporário;679
+SP;SENEGAL;Residente;2532
+SP;AUSTRÁLIA;Residente;596
+SP;HAITI;Temporário;3277
+SP;ESPANHA;Residente;19489
+SP;ARGENTINA;Temporário;956
+SP;CUBA;Provisório;5947
+SP;ARGÉLIA;Provisório;27
+SP;CANADÁ;Residente;1329
+SP;REINO UNIDO;Residente;3771
+SP;MÉXICO;Residente;3018
+SP;VENEZUELA;Temporário;18111
+SP;PERU;Temporário;4895
+SP;PALESTINA;Residente;573
+SP;HAITI;Residente;28940
+SP;NIGÉRIA;Residente;4717
+SP;CHINA;Temporário;4537
+SP;FRANÇA;Residente;7413
+SP;ANGOLA;Provisório;1043
+SP;HAITI;Provisório;36
+SP;PARAGUAI;Temporário;3255
+SP;MÉXICO;Temporário;430
+SP;PERU;Residente;15989
+SP;AFEGANISTÃO;Temporário;829
+SP;GUIANA FRANCESA;Provisório;6
+SP;SRI LANKA;Residente;12
+SP;MARROCOS;Residente;859
+SP;INDIA;Temporário;410
+SP;MARROCOS;Provisório;832
+SP;CHINA;Provisório;437
+SP;SÍRIA;Residente;4086
+SP;INDIA;Residente;1444
+SP;POLÔNIA;Residente;1066
+SP;QUÊNIA;Provisório;5
+SP;ROMÊNIA;Residente;1274
+SP;JAPÃO;Temporário;625
+SP;RÚSSIA;Temporário;124
+SP;ALEMANHA;Temporário;495
+SP;FINLÂNDIA;Temporário;36
+SP;SUÍCA;Residente;1943
+SP;BANGLADESH;Residente;1993
+SP;GUINÉ BISSAU;Residente;1002
+SP;AFEGANISTÃO;Residente;851
+SP;DOMINICA;Residente;29
+SP;COLÔMBIA;Temporário;5944
+SP;REP. DOMINICANA;Residente;417
+SP;IRLANDA;Residente;390
+SP;GRÉCIA;Residente;924
+SP;POLÔNIA;Temporário;74
+SP;CONGO;Provisório;727
+SP;CHILE;Temporário;931
+SP;EQUADOR;Temporário;1891
+SP;BOLÍVIA;Provisório;62
+SP;COSTA RICA;Residente;305
+SP;ESTADOS UNIDOS;Temporário;2151
+SP;TOGO;Provisório;279
+SP;GANA;Provisório;305
+SP;LETÔNIA;Residente;142
+SP;NÍGER;Residente;2
+SP;NIGÉRIA;Provisório;394
+SP;PALESTINA;Provisório;43
+SP;CROÁCIA;Temporário;47
+SP;CAMARÕES;Residente;320
+SP;TURQUIA;Residente;813
+SP;RÚSSIA;Residente;1264
+SP;BANGLADESH;Provisório;391
+SP;HUNGRIA;Residente;459
+SP;EGITO;Residente;1348
+SP;GUIANA FRANCESA;Residente;63
+SP;COLÔMBIA;Provisório;181
+SP;GUINÉ;Residente;297
+SP;TUNÍSIA;Residente;310
+SP;ETIÓPIA;Residente;36
+SP;VENEZUELA;Provisório;1181
+SP;BENIN;Residente;175
+SP;SUÉCIA;Residente;986
+SP;LÍBIA;Temporário;2
+SP;TUNÍSIA;Provisório;417
+SP;ARGÉLIA;Residente;111
+SP;AFRICA DO SUL;Residente;387
+SP;CINGAPURA;Temporário;12
+SP;CANADÁ;Temporário;99
+SP;BÉLGICA;Residente;1092
+SP;IRÃ;Provisório;122
+SP;EL SALVADOR;Temporário;64
+SP;REPÚBLICA DEMOCRÁTICA DO CONGO;Provisório;186
+SP;APÁTRIDA;Residente;551
+SP;CAMARÕES;Provisório;60
+SP;MOÇAMBIQUE;Residente;337
+SP;CONGO;Residente;473
+SP;CABO VERDE;Residente;314
+SP;COSTA RICA;Temporário;93
+SP;PORTUGAL;Temporário;539
+SP;FINLÂNDIA;Residente;286
+SP;PANAMÁ;Residente;273
+SP;DINAMARCA;Residente;447
+SP;IRAQUE;Temporário;2
+SP;PAQUISTÃO;Residente;680
+SP;TAIWAN, PROVINCIA DA CHINA;Temporário;25
+SP;LITUÂNIA;Temporário;5
+SP;NORUEGA;Residente;237
+SP;BURKINA FASO;Residente;136
+SP;UGANDA;Residente;22
+SP;ISLÂNDIA;Residente;18
+SP;GRANADA;Residente;4
+SP;MALI;Provisório;38
+SP;NICARÁGUA;Residente;167
+SP;SUÉCIA;Temporário;142
+SP;ARMÊNIA;Residente;64
+SP;GÂMBIA;Residente;71
+SP;NÍGER;Provisório;2
+SP;CORÉIA DO SUL;Provisório;67
+SP;JORDÂNIA;Residente;267
+SP;EGITO;Provisório;119
+SP;IRAQUE;Residente;251
+SP;VIETINA;Residente;77
+SP;TAIWAN, PROVINCIA DA CHINA;Residente;155
+SP;LITUÂNIA;Residente;924
+SP;SENEGAL;Provisório;77
+SP;AZERBAIJÃO;Temporário;4
+SP;CAMARÕES;Temporário;20
+SP;IRÃ;Residente;574
+SP;MALI;Residente;224
+SP;CORÉIA DO SUL;Temporário;136
+SP;IÊMEN;Residente;208
+SP;PAQUISTÃO;Temporário;89
+SP;LÍBANO;Provisório;227
+SP;SÍRIA;Provisório;49
+SP;BULGÁRIA;Residente;131
+SP;MALÁSIA;Residente;105
+SP;MAURITÂNIA;Provisório;247
+SP;INDONÉSIA;Residente;208
+SP;REPÚBLICA DEMOCRÁTICA DO CONGO;Residente;320
+SP;BAHAMA,IS;Residente;6
+SP;TANZÂNIA;Temporário;8
+SP;SUDÃO;Temporário;6
+SP;GUINÉ;Provisório;227
+SP;CROÁCIA;Residente;92
+SP;HONDURAS;Residente;127
+SP;NEPAL;Residente;57
+SP;FILIPINAS;Residente;627
+SP;GUINÉ BISSAU;Temporário;432
+SP;FILIPINAS;Provisório;83
+SP;BÉLGICA;Temporário;76
+SP;PAÍSES BAIXOS;Temporário;90
+SP;SERRA LEOA;Residente;117
+SP;AFEGANISTÃO;Provisório;67
+SP;NOVA ZELÂNDIA;Residente;146
+SP;MALÁSIA;Provisório;7
+SP;ITÁLIA;Temporário;475
+SP;PAQUISTÃO;Provisório;43
+SP;SÍRIA;Temporário;34
+SP;REINO UNIDO;Temporário;212
+SP;TRINIDAD E TOBAGO;Residente;27
+SP;SÉRVIA;Temporário;10
+SP;SURINAME;Residente;21
+SP;AUSTRÁLIA;Temporário;35
+SP;BELARUS;Residente;55
+SP;JAMAICA;Residente;17
+SP;QUÊNIA;Temporário;98
+SP;REP. DOMINICANA;Provisório;235
+SP;TURQUIA;Temporário;40
+SP;UCRÂNIA;Temporário;131
+SP;AFRICA DO SUL;Provisório;58
+SP;ISRAEL;Temporário;45
+SP;NIGÉRIA;Temporário;165
+SP;ETIÓPIA;Temporário;26
+SP;HONDURAS;Temporário;200
+SP;PARAGUAI;Provisório;22
+SP;GANA;Temporário;42
+SP;ESTÔNIA;Residente;50
+SP;ESLOVÊNIA;Residente;34
+SP;MALAVI;Residente;4
+SP;COSTA DO MARFIM;Residente;91
+SP;SUDÃO;Residente;176
+SP;REPÚBLICA DEMOCRÁTICA DO CONGO;Temporário;36
+SP;CAZAQUISTÃO;Provisório;6
+SP;ESTADOS UNIDOS;Provisório;24
+SP;BENIN;Provisório;104
+SP;TURQUIA;Provisório;55
+SP;TAILÂNDIA;Residente;110
+SP;GUINÉ EQUATORIAL;Provisório;6
+SP;UCRÂNIA;Residente;318
+SP;MOÇAMBIQUE;Temporário;397
+SP;BÓSNIA-HERZEGOVINA;Residente;21
+SP;LÍBANO;Temporário;67
+SP;GUATEMALA;Temporário;85
+SP;INDONÉSIA;Temporário;49
+SP;IRÃ;Temporário;86
+SP;MAURITÂNIA;Residente;48
+SP;SERRA LEOA;Provisório;15
+SP;CAZAQUISTÃO;Residente;32
+SP;ALEMANHA;Provisório;11
+SP;SOMÁLIA;Provisório;16
+SP;CUBA;Temporário;273
+SP;LÍBIA;Residente;240
+SP;CHIPRE;Residente;14
+SP;MALÁSIA;Temporário;39
+SP;QUÊNIA;Residente;58
+SP;SÉRVIA;Residente;97
+SP;DOMINICA;Temporário;6
+SP;GUIANA;Residente;35
+SP;BURKINA FASO;Provisório;3
+SP;JAMAICA;Provisório;30
+SP;GANA;Residente;352
+SP;BUTÃO;Residente;9
+SP;ALBÂNIA;Residente;24
+SP;GUINÉ BISSAU;Provisório;16
+SP;PANAMÁ;Temporário;56
+SP;PAÍSES BAIXOS;Provisório;5
+SP;ESLOVÊNIA;Temporário;4
+SP;MARROCOS;Temporário;26
+SP;EQUADOR;Provisório;14
+SP;GRÉCIA;Temporário;68
+SP;TANZÂNIA;Residente;78
+SP;CINGAPURA;Residente;75
+SP;ANTILHAS HOLÂNDESAS;Residente;4
+SP;CHIPRE;Temporário;6
+SP;RÚSSIA;Provisório;138
+SP;EL SALVADOR;Residente;209
+SP;TOGO;Temporário;23
+SP;REP. DOMINICANA;Temporário;359
+SP;CHADE;Provisório;2
+SP;FILIPINAS;Temporário;308
+SP;ROMÊNIA;Temporário;36
+SP;TAILÂNDIA;Provisório;35
+SP;CORÉIA DO NORTE;Residente;6
+SP;CABO VERDE;Temporário;121
+SP;ARMÊNIA;Provisório;8
+SP;LUXEMBURGO;Residente;28
+SP;CANADÁ;Provisório;2
+SP;IRAQUE;Provisório;8
+SP;NACIONALIDADE INDEFINIDA;Residente;4
+SP;AFRICA DO SUL;Temporário;65
+SP;SUDÃO;Provisório;2
+SP;DINAMARCA;Temporário;34
+SP;CONGO;Temporário;20
+SP;PANAMÁ;Provisório;8
+SP;NICARÁGUA;Temporário;45
+SP;AUSTRIA;Temporário;54
+SP;SRI LANKA;Temporário;30
+SP;VIETNAM DO NORTE;Residente;9
+SP;NEPAL;Provisório;12
+SP;GÂMBIA;Provisório;23
+SP;ESLOVÁQUIA;Temporário;6
+SP;INDONÉSIA;Provisório;7
+SP;TCHECOSLOVAQUIA;Residente;105
+SP;RUANDA;Provisório;8
+SP;BENIN;Temporário;47
+SP;NAMÍBIA;Provisório;24
+SP;RUANDA;Residente;3
+SP;URUGUAI;Temporário;44
+SP;SAO TOMÉ E PRÍNCIPE;Residente;24
+SP;CAMBOJA;Residente;6
+SP;GEÓRGIA;Residente;18
+SP;ESLOVÁQUIA;Residente;53
+SP;IRLANDA;Temporário;18
+SP;ITÁLIA;Provisório;4
+SP;BURKINA FASO;Temporário;5
+SP;UZBEQUISTÃO;Residente;10
+SP;SURINAME;Provisório;8
+SP;BARBADOS;Residente;3
+SP;NOVA ZELÂNDIA;Temporário;20
+SP;MOÇAMBIQUE;Provisório;32
+SP;MADAGASCAR;Residente;6
+SP;IUGUSLAVIA;Residente;6
+SP;HONG-KONG (R.A.E.);Residente;50
+SP;CHADE;Temporário;3
+SP;ZIMBÁBUE;Temporário;49
+SP;LIBÉRIA;Residente;26
+SP;HONG-KONG (R.A.E.);Temporário;8
+SP;ERITRÉIA;Residente;3
+SP;MACEDÔNIA;Residente;16
+SP;ALBÂNIA;Provisório;1
+SP;ARGÉLIA;Temporário;9
+SP;NACIONALIDADE INDEFINIDA;Provisório;5
+SP;DJIBUTI;Residente;2
+SP;ISRAEL;Provisório;12
+SP;MÉXICO;Provisório;17
+SP;LETÔNIA;Provisório;5
+SP;COSTA RICA;Provisório;2
+SP;TONGA;Residente;1
+SP;BURUNDI;Residente;29
+SP;PERU;Provisório;42
+SP;SENEGAL;Temporário;31
+SP;IÊMEN;Provisório;16
+SP;COSTA DO MARFIM;Provisório;20
+SP;CHILE;Provisório;5
+SP;CHIPRE;Provisório;1
+SP;CROÁCIA;Provisório;4
+SP;SÉRVIA;Provisório;3
+SP;INDIA;Provisório;14
+SP;REPÚBLICA TCHECA;Temporário;21
+SP;SUÍCA;Temporário;56
+SP;ZIMBÁBUE;Residente;16
+SP;ARGENTINA;Provisório;26
+SP;GUIANA;Temporário;10
+SP;GUIANA FRANCESA;Temporário;5
+SP;ALBÂNIA;Temporário;5
+SP;SAO TOMÉ E PRÍNCIPE;Temporário;38
+SP;ARÁBIA SAUDITA;Residente;36
+SP;PORTUGAL;Provisório;7
+SP;UNIÃO SOVIÉTICA;Residente;51
+SP;SAN MARINO;Residente;1
+SP;MYANMAR;Residente;10
+SP;MACAU (R.A.E.);Residente;4
+SP;EGITO;Temporário;19
+SP;PALESTINA;Temporário;4
+SP;NAMÍBIA;Residente;8
+SP;NORUEGA;Temporário;31
+SP;REP. CENTRO AFRICANA;Residente;4
+SP;SÃO CRISTOVÃO E NEVIS;Residente;12
+SP;LETÔNIA;Temporário;14
+SP;REP. CENTRO AFRICANA;Provisório;2
+SP;KUAITE;Residente;8
+SP;MAURÍCIO;Residente;24
+SP;BHUTAN;Residente;2
+SP;SURINAME;Temporário;8
+SP;ESTÔNIA;Temporário;7
+SP;FRANÇA;Provisório;4
+SP;EMIRADOS ÁRABES;Residente;15
+SP;BELARUS;Temporário;4
+SP;ETIÓPIA;Provisório;5
+SP;TONGA;Temporário;6
+SP;ZÂMBIA;Temporário;2
+SP;CHADE;Residente;8
+SP;ILHAS CANARIAS;Residente;7
+SP;HUNGRIA;Provisório;3
+SP;CAZAQUISTÃO;Temporário;5
+SP;ESPANHA;Provisório;12
+SP;ZÂMBIA;Residente;15
+SP;SAO TOMÉ E PRÍNCIPE;Provisório;4
+SP;UGANDA;Provisório;8
+SP;GABÃO;Residente;4
+SP;GUINÉ EQUATORIAL;Temporário;17
+SP;GUAM;Residente;3
+SP;EL SALVADOR;Provisório;1
+SP;BURUNDI;Temporário;9
+SP;LIBÉRIA;Provisório;1
+SP;TAILÂNDIA;Temporário;12
+SP;SOMÁLIA;Residente;12
+SP;GRANADA;Temporário;1
+SP;MONGÓLIA;Residente;16
+SP;BOTSUANA;Residente;1
+SP;POLÔNIA;Provisório;4
+SP;LAOS;Residente;1
+SP;COSTA DO MARFIM;Temporário;11
+SP;KOSOVO;Residente;2
+SP;SAMOA OCIDENTAL;Temporário;15
+SP;MALTA;Residente;22
+SP;IRÃ;Residente;2
+SP;MADAGASCAR;Temporário;193
+SP;UCRÂNIA;Provisório;11
+SP;BOTSUANA;Provisório;4
+SP;GABÃO;Temporário;12
+SP;VANUATU;Residente;3
+SP;SANTA LÚCIA;Residente;3
+SP;SÃO VICENTE E GRANADINAS;Residente;4
+SP;ROMÊNIA;Provisório;3
+SP;MOLDOVA;Provisório;1
+SP;PORTO RICO;Residente;2
+SP;ZÂMBIA;Provisório;1
+SP;SEYCHELLES;Residente;2
+SP;BELIZE;Temporário;2
+SP;CABO VERDE;Provisório;5
+SP;MALI;Temporário;2
+SP;SAARA OCIDENTAL;Temporário;1
+SP;TUNÍSIA;Temporário;7
+SP;MADAGASCAR;Provisório;1
+SP;HUNGRIA;Temporário;8
+SP;SUÉCIA;Provisório;1
+SP;REINO UNIDO;Provisório;1
+SP;LESOTO;Provisório;1
+SP;MOLDOVA;Residente;13
+SP;BERMUDAS;Residente;2
+SP;VIETINA;Temporário;7
+SP;ASHMORE E CARTIER;Residente;1
+SP;LESOTO;Residente;2
+SP;JAMAICA;Temporário;8
+SP;ESLOVÊNIA;Provisório;1
+SP;TRINIDAD E TOBAGO;Provisório;3
+SP;QUIRGUISTÃO;Residente;6
+SP;eritréia;Residente;1
+SP;AZERBAIJÃO;Residente;5
+SP;FIJI, ILHAS;Temporário;1
+SP;JORDÂNIA;Provisório;5
+SP;GABÃO;Provisório;4
+SP;NEPAL;Temporário;15
+SP;MALTA;Temporário;3
+SP;BELARUS;Provisório;4
+SP;GUINÉ EQUATORIAL;Residente;4
+SP;BELIZE;Residente;1
+SP;GUATEMALA;Provisório;3
+SP;VIETINA;Provisório;12
+SP;ANTÍGUA;Residente;8
+SP;BULGÁRIA;Temporário;8
+SP;MASCATE;Residente;2
+SP;NICARÁGUA;Provisório;7
+SP;MALAVI;Provisório;1
+SP;JAPÃO;Provisório;4
+SP;ARÁBIA SAUDITA;Temporário;2
+SP;NAMÍBIA;Temporário;2
+SP;HONDURAS;Provisório;6
+SP;GUINÉ;Temporário;5
+SP;UGANDA;Temporário;11
+SP;DOMINICA;Provisório;3
+SP;GUIANA;Provisório;5
+SP;INFNI;Residente;2
+SP;ZIMBÁBUE;Provisório;1
+SP;TURCOMENISTÃO;Residente;3
+SP;LIECHTENSTEIN;Residente;5
+SP;BULGÁRIA;Provisório;3
+SP;BAHAMA,IS;Provisório;1
+SP;GUADALUPE;Temporário;1
+SP;BAREINE;Residente;1
+SP;CATAR;Residente;2
+SP;SRI LANKA;Provisório;2
+SP;IÊMEN;Temporário;1
+SP;SAMOA OCIDENTAL;Residente;3
+SP;FIJI, ILHAS;Residente;2
+SP;UZBEQUISTÃO;Temporário;1
+SP;GAZA;Residente;1
+SP;BURUNDI;Provisório;1
+SP;KABARDINO BALKAR;Residente;1
+SP;OMÃ, SULTANATO DE;Temporário;1
+SP;TURCOMENISTÃO;Provisório;1
+SP;GIBRALTAR;Residente;2
+SP;ILHAS BALEARES;Residente;1
+SP;ANTÍGUA;Provisório;1
+SP;MÔNACO;Residente;1
+SP;COMORES;Residente;1
+SP;VATICANO;Provisório;1
+RJ;ITÁLIA;Residente;6928
+RJ;ESPANHA;Residente;6699
+RJ;PERU;Residente;2885
+RJ;TURQUIA;Residente;142
+RJ;DINAMARCA;Temporário;103
+RJ;ESTADOS UNIDOS;Residente;5496
+RJ;ARGENTINA;Residente;15802
+RJ;PORTUGAL;Residente;57093
+RJ;CHILE;Residente;2829
+RJ;FRANÇA;Residente;5394
+RJ;REINO UNIDO;Residente;2414
+RJ;VENEZUELA;Temporário;1381
+RJ;ALEMANHA;Residente;3433
+RJ;NIGÉRIA;Residente;226
+RJ;NORUEGA;Residente;609
+RJ;PARAGUAI;Residente;666
+RJ;JAPÃO;Residente;2120
+RJ;COLÔMBIA;Temporário;1739
+RJ;CHINA;Residente;5677
+RJ;VENEZUELA;Residente;4447
+RJ;ESTADOS UNIDOS;Temporário;1126
+RJ;NORUEGA;Temporário;432
+RJ;ANGOLA;Residente;2440
+RJ;AUSTRIA;Residente;448
+RJ;AUSTRÁLIA;Residente;286
+RJ;FILIPINAS;Residente;185
+RJ;CHILE;Temporário;777
+RJ;GRÉCIA;Residente;233
+RJ;EQUADOR;Temporário;627
+RJ;FRANÇA;Temporário;1028
+RJ;SENEGAL;Residente;344
+RJ;CUBA;Residente;809
+RJ;ANGOLA;Temporário;518
+RJ;RÚSSIA;Residente;1052
+RJ;ARGENTINA;Temporário;1614
+RJ;COLÔMBIA;Residente;3169
+RJ;CANADÁ;Residente;571
+RJ;EQUADOR;Residente;663
+RJ;MOÇAMBIQUE;Temporário;122
+RJ;EGITO;Residente;105
+RJ;CONGO;Residente;257
+RJ;HONDURAS;Residente;47
+RJ;SÍRIA;Residente;573
+RJ;LÍBANO;Residente;561
+RJ;REPÚBLICA DEMOCRÁTICA DO CONGO;Residente;168
+RJ;MOLDOVA;Residente;8
+RJ;HAITI;Temporário;165
+RJ;POLÔNIA;Residente;410
+RJ;URUGUAI;Residente;2243
+RJ;SUÍCA;Residente;1127
+RJ;HAITI;Residente;1384
+RJ;CHINA;Temporário;514
+RJ;MÉXICO;Temporário;482
+RJ;PAÍSES BAIXOS;Residente;1051
+RJ;REP. DOMINICANA;Residente;78
+RJ;IRLANDA;Residente;156
+RJ;ANGOLA;Provisório;34
+RJ;BULGÁRIA;Residente;31
+RJ;CUBA;Provisório;304
+RJ;SENEGAL;Temporário;12
+RJ;SUÉCIA;Residente;460
+RJ;LETÔNIA;Residente;15
+RJ;FILIPINAS;Provisório;9
+RJ;REP. DOMINICANA;Temporário;167
+RJ;FILIPINAS;Temporário;1295
+RJ;MÉXICO;Residente;800
+RJ;BELARUS;Residente;42
+RJ;COSTA RICA;Residente;90
+RJ;INDIA;Temporário;656
+RJ;DINAMARCA;Residente;317
+RJ;AUSTRÁLIA;Temporário;50
+RJ;POLÔNIA;Temporário;478
+RJ;ISRAEL;Provisório;5
+RJ;MARROCOS;Residente;130
+RJ;REP. MONTENEGRO;Temporário;5
+RJ;GANA;Residente;111
+RJ;AFRICA DO SUL;Residente;152
+RJ;ITÁLIA;Temporário;345
+RJ;INDIA;Residente;340
+RJ;CROÁCIA;Residente;37
+RJ;TOGO;Residente;31
+RJ;BOLÍVIA;Temporário;397
+RJ;BOLÍVIA;Residente;1515
+RJ;TURQUIA;Temporário;187
+RJ;GRÉCIA;Temporário;22
+RJ;REINO UNIDO;Temporário;884
+RJ;ALEMANHA;Temporário;381
+RJ;PARAGUAI;Temporário;193
+RJ;COLÔMBIA;Provisório;188
+RJ;GUATEMALA;Residente;58
+RJ;GUINÉ BISSAU;Residente;76
+RJ;PERU;Temporário;942
+RJ;JAPÃO;Temporário;91
+RJ;TUNÍSIA;Residente;44
+RJ;PORTUGAL;Temporário;567
+RJ;CINGAPURA;Temporário;65
+RJ;CANADÁ;Temporário;126
+RJ;CABO VERDE;Residente;122
+RJ;BÉLGICA;Residente;512
+RJ;VENEZUELA;Provisório;243
+RJ;RÚSSIA;Provisório;86
+RJ;UCRÂNIA;Residente;90
+RJ;MAURÍCIO;Residente;6
+RJ;ISRAEL;Residente;234
+RJ;SENEGAL;Provisório;8
+RJ;COSTA DO MARFIM;Residente;24
+RJ;ESLOVÊNIA;Residente;15
+RJ;URUGUAI;Provisório;5
+RJ;FINLÂNDIA;Residente;122
+RJ;HUNGRIA;Residente;132
+RJ;PALESTINA;Residente;26
+RJ;BENIN;Temporário;27
+RJ;UCRÂNIA;Temporário;218
+RJ;GABÃO;Temporário;22
+RJ;BENIN;Residente;50
+RJ;COSTA DO MARFIM;Temporário;8
+RJ;ESPANHA;Temporário;168
+RJ;RÚSSIA;Temporário;220
+RJ;PAQUISTÃO;Residente;86
+RJ;TOGO;Provisório;3
+RJ;INDONÉSIA;Residente;51
+RJ;AFRICA DO SUL;Temporário;126
+RJ;REPÚBLICA DEMOCRÁTICA DO CONGO;Temporário;10
+RJ;MALÁSIA;Temporário;205
+RJ;IRÃ;Temporário;30
+RJ;NÍGER;Residente;4
+RJ;GUATEMALA;Temporário;11
+RJ;JORDÂNIA;Residente;56
+RJ;ESLOVÁQUIA;Residente;17
+RJ;TAILÂNDIA;Residente;36
+RJ;ARGENTINA;Provisório;24
+RJ;COSTA DO MARFIM;Provisório;1
+RJ;BULGÁRIA;Temporário;94
+RJ;RUANDA;Residente;2
+RJ;CUBA;Temporário;68
+RJ;ROMÊNIA;Temporário;154
+RJ;ARMÊNIA;Residente;15
+RJ;SRI LANKA;Residente;9
+RJ;CABO VERDE;Temporário;40
+RJ;NOVA ZELÂNDIA;Residente;77
+RJ;IRAQUE;Residente;62
+RJ;UGANDA;Residente;7
+RJ;PAQUISTÃO;Temporário;20
+RJ;MÉXICO;Provisório;10
+RJ;PORTO RICO;Residente;6
+RJ;PANAMÁ;Residente;98
+RJ;CORÉIA DO SUL;Provisório;3
+RJ;PAÍSES BAIXOS;Temporário;129
+RJ;GRANADA;Residente;3
+RJ;MOÇAMBIQUE;Residente;69
+RJ;REP. DOMINICANA;Provisório;24
+RJ;INDONÉSIA;Temporário;120
+RJ;CORÉIA DO SUL;Temporário;40
+RJ;NIGÉRIA;Temporário;66
+RJ;QUIRGUISTÃO;Residente;6
+RJ;CONGO;Provisório;7
+RJ;NICARÁGUA;Residente;78
+RJ;CROÁCIA;Temporário;140
+RJ;IRÃ;Residente;100
+RJ;BÉLGICA;Temporário;61
+RJ;HONDURAS;Temporário;16
+RJ;SAO TOMÉ E PRÍNCIPE;Residente;30
+RJ;ESLOVÊNIA;Temporário;3
+RJ;TUNÍSIA;Provisório;18
+RJ;SERRA LEOA;Residente;14
+RJ;REPÚBLICA TCHECA;Temporário;14
+RJ;RUANDA;Temporário;2
+RJ;LITUÂNIA;Temporário;36
+RJ;UZBEQUISTÃO;Temporário;1
+RJ;MALÁSIA;Residente;63
+RJ;CAMARÕES;Residente;48
+RJ;APÁTRIDA;Residente;90
+RJ;VIETINA;Temporário;9
+RJ;CAMARÕES;Provisório;2
+RJ;JAMAICA;Residente;5
+RJ;ALBÂNIA;Residente;6
+RJ;LITUÂNIA;Residente;63
+RJ;SRI LANKA;Temporário;2
+RJ;SUAZILÂNDIA;Residente;1
+RJ;MARROCOS;Provisório;28
+RJ;EQUADOR;Provisório;13
+RJ;GUINÉ BISSAU;Temporário;36
+RJ;TAIWAN, PROVINCIA DA CHINA;Residente;13
+RJ;AUSTRIA;Temporário;28
+RJ;GANA;Temporário;49
+RJ;ESTÔNIA;Residente;27
+RJ;ARGÉLIA;Residente;34
+RJ;CONGO;Temporário;33
+RJ;ANDORRA;Residente;2
+RJ;ROMÊNIA;Residente;165
+RJ;REPÚBLICA TCHECA;Residente;55
+RJ;IRLANDA;Temporário;40
+RJ;MALÁSIA;Provisório;2
+RJ;FINLÂNDIA;Temporário;29
+RJ;TRINIDAD E TOBAGO;Temporário;27
+RJ;BANGLADESH;Provisório;14
+RJ;GUIANA;Residente;5
+RJ;ISLÂNDIA;Residente;6
+RJ;MACEDÔNIA;Residente;2
+RJ;SÉRVIA;Residente;35
+RJ;CORÉIA DO SUL;Residente;239
+RJ;PALESTINA;Provisório;1
+RJ;LETÔNIA;Temporário;59
+RJ;AFEGANISTÃO;Residente;24
+RJ;EGITO;Temporário;17
+RJ;BANGLADESH;Temporário;16
+RJ;URUGUAI;Temporário;8
+RJ;GABÃO;Residente;7
+RJ;BURKINA FASO;Temporário;1
+RJ;INDIA;Provisório;3
+RJ;QUÊNIA;Residente;13
+RJ;EL SALVADOR;Residente;71
+RJ;VIETINA;Residente;21
+RJ;COSTA RICA;Temporário;12
+RJ;ISRAEL;Temporário;12
+RJ;EL SALVADOR;Temporário;2
+RJ;HONG-KONG (R.A.E.);Residente;5
+RJ;CAZAQUISTÃO;Residente;27
+RJ;NIGÉRIA;Provisório;8
+RJ;NAMÍBIA;Residente;3
+RJ;REPÚBLICA DEMOCRÁTICA DO CONGO;Provisório;15
+RJ;UCRÂNIA;Provisório;3
+RJ;ARÁBIA SAUDITA;Residente;8
+RJ;SUÉCIA;Temporário;48
+RJ;TUNÍSIA;Temporário;11
+RJ;BOLÍVIA;Provisório;3
+RJ;SUÍCA;Temporário;51
+RJ;GUINÉ;Provisório;6
+RJ;SAO TOMÉ E PRÍNCIPE;Temporário;16
+RJ;CINGAPURA;Residente;51
+RJ;NOVA ZELÂNDIA;Temporário;17
+RJ;LÍBIA;Residente;21
+RJ;TURQUIA;Provisório;12
+RJ;MALI;Residente;8
+RJ;PARAGUAI;Provisório;3
+RJ;PANAMÁ;Temporário;21
+RJ;MOÇAMBIQUE;Provisório;2
+RJ;REP. CENTRO AFRICANA;Residente;2
+RJ;SÉRVIA;Temporário;6
+RJ;LÍBANO;Temporário;8
+RJ;QUÊNIA;Temporário;15
+RJ;GANA;Provisório;11
+RJ;GUINÉ;Residente;27
+RJ;BELARUS;Provisório;6
+RJ;AZERBAIJÃO;Residente;2
+RJ;TRINIDAD E TOBAGO;Residente;38
+RJ;UZBEQUISTÃO;Residente;16
+RJ;TCHECOSLOVAQUIA;Residente;40
+RJ;SÍRIA;Temporário;15
+RJ;VIETNAM DO NORTE;Residente;6
+RJ;BURKINA FASO;Residente;9
+RJ;SUDÃO;Residente;6
+RJ;JAMAICA;Temporário;10
+RJ;DOMINICA;Temporário;1
+RJ;PERU;Provisório;10
+RJ;SERVIA E MONTENEGRO;Residente;83
+RJ;PAÍSES BAIXOS;Provisório;4
+RJ;ARGÉLIA;Temporário;5
+RJ;IRÃ;Provisório;12
+RJ;MALTA;Residente;5
+RJ;FRANÇA;Provisório;9
+RJ;MARROCOS;Temporário;6
+RJ;MALTA;Temporário;5
+RJ;SAMOA OCIDENTAL;Residente;2
+RJ;GUIANA FRANCESA;Residente;38
+RJ;ESTADOS UNIDOS;Provisório;16
+RJ;ZÂMBIA;Residente;7
+RJ;ZIMBÁBUE;Temporário;1
+RJ;CHILE;Provisório;2
+RJ;AZERBAIJÃO;Temporário;13
+RJ;ALEMANHA;Provisório;3
+RJ;GEÓRGIA;Temporário;7
+RJ;LUXEMBURGO;Temporário;3
+RJ;HUNGRIA;Temporário;8
+RJ;ISLÂNDIA;Temporário;7
+RJ;BENIN;Provisório;7
+RJ;DOMINICA;Residente;5
+RJ;LUXEMBURGO;Residente;9
+RJ;GEÓRGIA;Residente;7
+RJ;IUGUSLAVIA;Residente;1
+RJ;MYANMAR;Temporário;73
+RJ;FIJI, ILHAS;Residente;1
+RJ;GUINÉ BISSAU;Provisório;2
+RJ;TURCOMENISTÃO;Residente;1
+RJ;SÍRIA;Provisório;7
+RJ;IÊMEN;Residente;9
+RJ;GUATEMALA;Provisório;1
+RJ;TAILÂNDIA;Provisório;3
+RJ;HAITI;Provisório;2
+RJ;MACEDÔNIA;Provisório;1
+RJ;ESLOVÁQUIA;Temporário;4
+RJ;ETIÓPIA;Residente;2
+RJ;LIBÉRIA;Residente;20
+RJ;JORDÂNIA;Provisório;1
+RJ;FEROES, IS;Residente;2
+RJ;PAQUISTÃO;Provisório;7
+RJ;NICARÁGUA;Provisório;1
+RJ;TREGUA, ESTADO;Residente;1
+RJ;POLÔNIA;Provisório;4
+RJ;LIECHTENSTEIN;Residente;8
+RJ;ILHAS CAYMAN;Provisório;1
+RJ;NAMÍBIA;Temporário;6
+RJ;ROMÊNIA;Provisório;1
+RJ;ZIMBÁBUE;Provisório;1
+RJ;SURINAME;Residente;3
+RJ;SAN MARINO;Residente;2
+RJ;BÓSNIA-HERZEGOVINA;Residente;3
+RJ;AUSTRIA;Provisório;1
+RJ;BURUNDI;Residente;2
+RJ;AFEGANISTÃO;Temporário;14
+RJ;CAZAQUISTÃO;Provisório;7
+RJ;GUADALUPE;Residente;1
+RJ;PORTUGAL;Provisório;3
+RJ;KUAITE;Residente;2
+RJ;UNIÃO SOVIÉTICA;Residente;16
+RJ;CHINA;Provisório;7
+RJ;BAHAMA,IS;Residente;3
+RJ;SANTA HELENA;Residente;1
+RJ;PANAMÁ, ZONA DO CANAL;Residente;1
+RJ;TANZÂNIA;Temporário;6
+RJ;GABÃO;Provisório;1
+RJ;TAILÂNDIA;Temporário;45
+RJ;BARBADOS;Residente;4
+RJ;GUIANA;Temporário;10
+RJ;MONGÓLIA;Residente;1
+RJ;ARMÊNIA;Temporário;1
+RJ;CAZAQUISTÃO;Temporário;14
+RJ;AFRICA DO SUL;Provisório;7
+RJ;TURCOMENISTÃO;Temporário;1
+RJ;ITÁLIA;Provisório;4
+RJ;TAIWAN, PROVINCIA DA CHINA;Temporário;4
+RJ;ESTÔNIA;Temporário;6
+RJ;HONDURAS;Provisório;1
+RJ;ARGÉLIA;Provisório;1
+RJ;BANGLADESH;Residente;20
+RJ;ZIMBÁBUE;Residente;10
+RJ;ETIÓPIA;Temporário;2
+RJ;GUINÉ EQUATORIAL;Temporário;9
+RJ;POLINÉSIA FRANCESA;Residente;1
+RJ;CAMARÕES;Temporário;7
+RJ;BAREINE;Residente;1
+RJ;SOMÁLIA;Residente;1
+RJ;TURCAS E CAICOS;Residente;1
+RJ;TOGO;Temporário;1
+RJ;MASCATE;Residente;1
+RJ;GUINÉ EQUATORIAL;Residente;1
+RJ;BHUTAN;Residente;1
+RJ;SURINAME;Temporário;1
+RJ;EGITO;Provisório;1
+RJ;REINO UNIDO;Provisório;1
+RJ;CHIPRE;Residente;1
+RJ;ESPANHA;Provisório;1
+RJ;MADAGASCAR;Residente;3
+RJ;LÍBANO;Provisório;2
+RJ;POLÔNIA;Residente;1
+RJ;BÓSNIA-HERZEGOVINA;Temporário;2
+RJ;ANTÍGUA;Residente;1
+RJ;MOLDOVA;Provisório;1
+RJ;TERRIT. BRIT. DO OCEANO INDICO;Residente;1
+RJ;APÁTRIDA;Provisório;1
+RJ;PANAMÁ;Provisório;1
+PR;PARAGUAI;Residente;12426
+PR;PARAGUAI;Temporário;6669
+PR;ARGENTINA;Residente;7153
+PR;VENEZUELA;Residente;47042
+PR;LÍBANO;Residente;3199
+PR;PERU;Temporário;700
+PR;COLÔMBIA;Temporário;2104
+PR;VENEZUELA;Temporário;45779
+PR;PARAGUAI;Fronteiriço;2869
+PR;JAPÃO;Residente;2835
+PR;COLÔMBIA;Residente;2990
+PR;CUBA;Provisório;15974
+PR;HAITI;Temporário;2862
+PR;FRANÇA;Residente;747
+PR;SÍRIA;Residente;810
+PR;CHINA;Residente;3135
+PR;HAITI;Residente;18597
+PR;COSTA RICA;Temporário;14
+PR;PORTUGAL;Residente;3632
+PR;SENEGAL;Residente;833
+PR;BANGLADESH;Residente;621
+PR;MOÇAMBIQUE;Temporário;150
+PR;LÍBANO;Provisório;236
+PR;BOLÍVIA;Residente;1020
+PR;JORDÂNIA;Residente;122
+PR;ESTADOS UNIDOS;Residente;1384
+PR;BÉLGICA;Residente;152
+PR;URUGUAI;Residente;1011
+PR;PERU;Residente;1633
+PR;BOLÍVIA;Provisório;17
+PR;URUGUAI;Temporário;25
+PR;RÚSSIA;Provisório;43
+PR;GUINÉ BISSAU;Temporário;120
+PR;IRAQUE;Residente;40
+PR;CUBA;Residente;1799
+PR;ITÁLIA;Residente;1639
+PR;ARGENTINA;Temporário;350
+PR;MARROCOS;Provisório;124
+PR;CANADÁ;Residente;230
+PR;PALESTINA;Residente;93
+PR;CHILE;Temporário;210
+PR;VENEZUELA;Provisório;1665
+PR;CORÉIA DO SUL;Residente;486
+PR;MÉXICO;Temporário;94
+PR;REINO UNIDO;Residente;453
+PR;LÍBANO;Temporário;30
+PR;COLÔMBIA;Provisório;153
+PR;TUNÍSIA;Provisório;48
+PR;TAIWAN, PROVINCIA DA CHINA;Residente;61
+PR;CHILE;Residente;1594
+PR;ARGENTINA;Fronteiriço;200
+PR;ESTADOS UNIDOS;Temporário;249
+PR;EGITO;Residente;276
+PR;POLÔNIA;Residente;677
+PR;GUINÉ BISSAU;Residente;161
+PR;INDIA;Residente;320
+PR;RÚSSIA;Residente;320
+PR;MALÁSIA;Residente;16
+PR;SENEGAL;Provisório;23
+PR;ALEMANHA;Residente;1527
+PR;AFRICA DO SUL;Residente;55
+PR;EQUADOR;Temporário;180
+PR;ESPANHA;Residente;1237
+PR;APÁTRIDA;Residente;119
+PR;CHINA;Temporário;122
+PR;PAQUISTÃO;Residente;124
+PR;EQUADOR;Provisório;20
+PR;CUBA;Temporário;246
+PR;PAQUISTÃO;Provisório;14
+PR;MÉXICO;Residente;334
+PR;BOLÍVIA;Temporário;291
+PR;HAITI;Provisório;22
+PR;UCRÂNIA;Residente;170
+PR;INDIA;Temporário;129
+PR;GRÉCIA;Residente;51
+PR;BANGLADESH;Provisório;57
+PR;ALEMANHA;Temporário;65
+PR;CHINA;Provisório;20
+PR;INDONÉSIA;Residente;46
+PR;SÍRIA;Provisório;19
+PR;ANGOLA;Residente;434
+PR;BURKINA FASO;Residente;8
+PR;FRANÇA;Temporário;126
+PR;ANGOLA;Temporário;455
+PR;RÚSSIA;Temporário;6
+PR;LIBÉRIA;Provisório;1
+PR;TURQUIA;Residente;106
+PR;FILIPINAS;Residente;138
+PR;NORUEGA;Residente;34
+PR;LITUÂNIA;Residente;32
+PR;TUNÍSIA;Residente;78
+PR;MOÇAMBIQUE;Residente;48
+PR;ITÁLIA;Temporário;51
+PR;BOLÍVIA;Fronteiriço;3
+PR;SUÍCA;Residente;276
+PR;IRÃ;Residente;80
+PR;REP. DOMINICANA;Temporário;15
+PR;PAÍSES BAIXOS;Residente;540
+PR;PANAMÁ;Residente;39
+PR;EL SALVADOR;Temporário;22
+PR;LÍBANO;Fronteiriço;2
+PR;SÍRIA;Temporário;25
+PR;NICARÁGUA;Provisório;9
+PR;EQUADOR;Residente;269
+PR;CONGO;Residente;47
+PR;GABÃO;Temporário;8
+PR;SERVIA E MONTENEGRO;Residente;49
+PR;ROMÊNIA;Residente;102
+PR;EL SALVADOR;Residente;65
+PR;PERU;Provisório;33
+PR;HONG-KONG (R.A.E.);Residente;5
+PR;HONDURAS;Temporário;34
+PR;IÊMEN;Residente;95
+PR;PANAMÁ;Temporário;13
+PR;AUSTRIA;Residente;143
+PR;GUATEMALA;Temporário;11
+PR;ARGÉLIA;Residente;25
+PR;MARROCOS;Residente;225
+PR;PAQUISTÃO;Fronteiriço;2
+PR;GUIANA;Temporário;16
+PR;FRANÇA;Provisório;2
+PR;SUÉCIA;Residente;126
+PR;SURINAME;Provisório;3
+PR;GUINÉ;Provisório;19
+PR;REP. DOMINICANA;Residente;80
+PR;AUSTRÁLIA;Residente;79
+PR;NICARÁGUA;Residente;22
+PR;GANA;Temporário;14
+PR;TOGO;Provisório;36
+PR;PALESTINA;Provisório;9
+PR;EGITO;Provisório;27
+PR;ETIÓPIA;Residente;2
+PR;UCRÂNIA;Provisório;3
+PR;IRAQUE;Provisório;1
+PR;NICARÁGUA;Temporário;9
+PR;GUIANA;Provisório;3
+PR;COSTA DO MARFIM;Residente;12
+PR;MYANMAR;Residente;1
+PR;ROMÊNIA;Provisório;5
+PR;SÉRVIA;Residente;17
+PR;TOGO;Temporário;18
+PR;GANA;Residente;92
+PR;GANA;Provisório;75
+PR;HUNGRIA;Residente;41
+PR;BELARUS;Residente;26
+PR;MARROCOS;Temporário;5
+PR;MALI;Residente;14
+PR;CONGO;Provisório;14
+PR;UCRÂNIA;Temporário;72
+PR;LÍBIA;Residente;168
+PR;HONDURAS;Residente;23
+PR;REP. DOMINICANA;Provisório;59
+PR;ARGENTINA;Provisório;31
+PR;LETÔNIA;Residente;14
+PR;ISRAEL;Provisório;2
+PR;PARAGUAI;Provisório;26
+PR;IRLANDA;Residente;34
+PR;VIETNAM DO NORTE;Residente;2
+PR;GUINÉ EQUATORIAL;Residente;6
+PR;NIGÉRIA;Residente;140
+PR;ESPANHA;Provisório;11
+PR;CABO VERDE;Residente;24
+PR;VIETINA;Residente;6
+PR;ISRAEL;Residente;53
+PR;CANADÁ;Temporário;10
+PR;ESPANHA;Temporário;17
+PR;MAURITÂNIA;Provisório;85
+PR;CHILE;Provisório;6
+PR;FINLÂNDIA;Residente;36
+PR;URUGUAI;Provisório;7
+PR;BENIN;Temporário;18
+PR;JORDÂNIA;Provisório;2
+PR;LIBÉRIA;Residente;2
+PR;AFEGANISTÃO;Residente;64
+PR;SERRA LEOA;Provisório;13
+PR;CORÉIA DO SUL;Provisório;2
+PR;QUÊNIA;Provisório;2
+PR;FILIPINAS;Temporário;10
+PR;NOVA ZELÂNDIA;Residente;30
+PR;BÉLGICA;Provisório;1
+PR;ALBÂNIA;Residente;3
+PR;COSTA RICA;Residente;29
+PR;BARBADOS;Residente;2
+PR;CORÉIA DO SUL;Temporário;22
+PR;TCHECOSLOVAQUIA;Residente;10
+PR;CHINA;Fronteiriço;1
+PR;TANZÂNIA;Provisório;2
+PR;SENEGAL;Temporário;108
+PR;URUGUAI;Fronteiriço;1
+PR;REPÚBLICA DEMOCRÁTICA DO CONGO;Residente;44
+PR;PORTUGAL;Temporário;74
+PR;CABO VERDE;Temporário;21
+PR;CINGAPURA;Residente;9
+PR;SAO TOMÉ E PRÍNCIPE;Residente;10
+PR;CABO VERDE;Provisório;1
+PR;ANGOLA;Provisório;20
+PR;DINAMARCA;Residente;72
+PR;SUDÃO;Residente;33
+PR;CROÁCIA;Residente;7
+PR;TANZÂNIA;Residente;6
+PR;HONDURAS;Provisório;5
+PR;EMIRADOS ÁRABES;Residente;1
+PR;CAMARÕES;Provisório;25
+PR;LÍBIA;Provisório;5
+PR;GUIANA;Residente;21
+PR;MAURITÂNIA;Residente;11
+PR;BENIN;Residente;49
+PR;AFEGANISTÃO;Temporário;15
+PR;JAPÃO;Temporário;45
+PR;NEPAL;Temporário;4
+PR;MONGÓLIA;Residente;2
+PR;BULGÁRIA;Residente;13
+PR;TAIWAN, PROVINCIA DA CHINA;Temporário;13
+PR;NEPAL;Residente;5
+PR;COSTA RICA;Provisório;9
+PR;PAÍSES BAIXOS;Temporário;14
+PR;QUÊNIA;Residente;10
+PR;GUIANA FRANCESA;Residente;10
+PR;INDONÉSIA;Temporário;3
+PR;POLÔNIA;Temporário;11
+PR;CAZAQUISTÃO;Residente;1
+PR;IRÃ;Temporário;9
+PR;GUATEMALA;Residente;22
+PR;BÉLGICA;Temporário;7
+PR;AUSTRIA;Temporário;4
+PR;GUINÉ;Residente;57
+PR;REPÚBLICA TCHECA;Residente;22
+PR;IRÃ;Provisório;6
+PR;GUINÉ BISSAU;Provisório;11
+PR;SURINAME;Temporário;4
+PR;UNIÃO SOVIÉTICA;Residente;7
+PR;TRINIDAD E TOBAGO;Provisório;4
+PR;SUÍCA;Temporário;20
+PR;TAILÂNDIA;Residente;7
+PR;COSTA DO MARFIM;Temporário;5
+PR;TAILÂNDIA;Temporário;2
+PR;NIGÉRIA;Temporário;40
+PR;RUANDA;Residente;3
+PR;CONGO;Temporário;61
+PR;SUÉCIA;Temporário;7
+PR;LÍBIA;Temporário;1
+PR;LUXEMBURGO;Residente;3
+PR;GABÃO;Residente;3
+PR;KUAITE;Residente;2
+PR;ISLÂNDIA;Residente;6
+PR;MALTA;Residente;20
+PR;SAO TOMÉ E PRÍNCIPE;Temporário;6
+PR;NORUEGA;Temporário;2
+PR;ESLOVÁQUIA;Temporário;1
+PR;TURQUIA;Provisório;5
+PR;FIJI, ILHAS;Residente;1
+PR;NOVA ZELÂNDIA;Temporário;1
+PR;ESTÔNIA;Residente;13
+PR;GRÉCIA;Temporário;1
+PR;JAPÃO;Provisório;2
+PR;IRLANDA;Temporário;1
+PR;ESLOVÁQUIA;Residente;15
+PR;GEÓRGIA;Residente;5
+PR;QUÊNIA;Temporário;3
+PR;NEPAL;Provisório;2
+PR;ESLOVÊNIA;Residente;5
+PR;TRINIDAD E TOBAGO;Residente;1
+PR;ARMÊNIA;Residente;1
+PR;CAMARÕES;Temporário;23
+PR;ARGÉLIA;Provisório;3
+PR;REPÚBLICA DEMOCRÁTICA DO CONGO;Temporário;9
+PR;ARÁBIA SAUDITA;Residente;3
+PR;DOMINICA;Provisório;3
+PR;SUÍCA;Provisório;2
+PR;INFNI;Residente;2
+PR;JORDÂNIA;Temporário;2
+PR;EL SALVADOR;Provisório;1
+PR;GUINÉ EQUATORIAL;Temporário;11
+PR;REINO UNIDO;Temporário;7
+PR;UGANDA;Residente;1
+PR;TOGO;Residente;25
+PR;ARÁBIA SAUDITA;Provisório;2
+PR;ANTÍGUA;Residente;2
+PR;BURUNDI;Temporário;2
+PR;BURUNDI;Residente;6
+PR;ANDORRA;Residente;2
+PR;CAMARÕES;Residente;9
+PR;ESTADOS UNIDOS;Provisório;1
+PR;BENIN;Provisório;13
+PR;BELARUS;Temporário;1
+PR;ETIÓPIA;Temporário;6
+PR;BUTÃO;Residente;2
+PR;BHUTAN;Residente;1
+PR;PAQUISTÃO;Temporário;7
+PR;MÉXICO;Provisório;4
+PR;SERRA LEOA;Residente;102
+PR;FILIPINAS;Provisório;2
+PR;QUIRGUISTÃO;Residente;5
+PR;ZÂMBIA;Residente;2
+PR;GRANADA;Residente;8
+PR;EMIRADOS ÁRABES;Provisório;1
+PR;BELARUS;Provisório;1
+PR;RUANDA;Temporário;1
+PR;AFRICA DO SUL;Provisório;4
+PR;SÉRVIA;Temporário;1
+PR;NIGÉRIA;Provisório;24
+PR;SURINAME;Residente;4
+PR;TURCAS E CAICOS;Residente;1
+PR;GRANADA;Provisório;1
+PR;REP. MONTENEGRO;Residente;1
+PR;BÓSNIA-HERZEGOVINA;Residente;2
+PR;TIMOR LESTE;Residente;5
+PR;ISRAEL;Temporário;4
+PR;BURKINA FASO;Temporário;1
+PR;MACAU (R.A.E.);Residente;1
+PR;PORTO RICO;Residente;2
+PR;FINLÂNDIA;Temporário;16
+PR;CROÁCIA;Temporário;2
+PR;ROMÊNIA;Temporário;4
+PR;TONGA;Residente;1
+PR;TURQUIA;Temporário;3
+PR;BOTSUANA;Provisório;1
+PR;TAILÂNDIA;Provisório;1
+PR;BANGLADESH;Temporário;174
+PR;MADAGASCAR;Residente;3
+PR;PORTUGAL;Provisório;4
+PR;SERRA LEOA;Temporário;8
+SP;MAURÍCIO;Temporário;53
+SP;REP. MONTENEGRO;Provisório;1
+SP;Montenegro;Residente;4
+SP;SAMOA AMERICANA;Temporário;10
+SP;MYANMAR;Temporário;2
+SP;QUIRGUISTÃO;Temporário;8
+SP;ANTÍGUA;Temporário;1
+SP;CAMBOJA;Temporário;2
+SP;GÂMBIA;Temporário;4
+SP;REP. MONTENEGRO;Temporário;6
+SP;ANDORRA;Residente;3
+SP;MOLDOVA;Temporário;1
+SP;RUANDA;Temporário;4
+SP;ARMÊNIA;Temporário;1
+PE;NICARÁGUA;Residente;16
+PE;COLÔMBIA;Temporário;942
+PE;VENEZUELA;Residente;1247
+PE;INDIA;Temporário;75
+PE;ALEMANHA;Residente;746
+PE;EQUADOR;Temporário;24
+PE;SUÍCA;Temporário;9
+PE;COLÔMBIA;Residente;1321
+PE;ESTADOS UNIDOS;Residente;683
+PE;ESPANHA;Residente;349
+PE;PORTUGAL;Residente;1897
+PE;CHINA;Residente;850
+PE;CUBA;Residente;530
+PE;FRANÇA;Temporário;35
+PE;CAMARÕES;Residente;7
+PE;VENEZUELA;Temporário;411
+PE;ARGENTINA;Residente;1182
+PE;ARGENTINA;Temporário;81
+PE;APÁTRIDA;Residente;4
+PE;BENIN;Temporário;14
+PE;ITÁLIA;Residente;807
+PE;SUÍCA;Residente;272
+PE;SENEGAL;Residente;131
+PE;ESTADOS UNIDOS;Temporário;140
+PE;REINO UNIDO;Residente;221
+PE;NORUEGA;Residente;30
+PE;BULGÁRIA;Temporário;1
+PE;RÚSSIA;Residente;341
+PE;TURQUIA;Residente;20
+PE;URUGUAI;Residente;236
+PE;FINLÂNDIA;Residente;15
+PE;POLÔNIA;Residente;30
+PE;PAÍSES BAIXOS;Residente;162
+PE;PERU;Residente;273
+PE;ANGOLA;Temporário;66
+PE;DINAMARCA;Residente;22
+PE;BÉLGICA;Residente;84
+PE;ARGÉLIA;Residente;7
+PE;FILIPINAS;Temporário;148
+PE;FRANÇA;Residente;422
+PE;BOLÍVIA;Temporário;26
+PE;JAPÃO;Residente;212
+PE;PARAGUAI;Residente;87
+PE;UCRÂNIA;Temporário;18
+PE;PERU;Temporário;75
+PE;CHILE;Residente;216
+PE;REP. DOMINICANA;Temporário;6
+PE;AUSTRIA;Residente;70
+PE;CANADÁ;Residente;108
+PE;EL SALVADOR;Residente;20
+PE;LETÔNIA;Temporário;12
+PE;PORTUGAL;Temporário;70
+PE;JAPÃO;Temporário;8
+PE;BÉLGICA;Temporário;9
+PE;PANAMÁ;Residente;16
+PE;LITUÂNIA;Residente;5
+PE;BOLÍVIA;Residente;163
+PE;MÉXICO;Temporário;14
+PE;NIGÉRIA;Temporário;21
+PE;MOÇAMBIQUE;Temporário;32
+PE;MARROCOS;Residente;16
+PE;REP. DOMINICANA;Residente;5
+PE;ROMÊNIA;Residente;9
+PE;ESPANHA;Temporário;28
+PE;VENEZUELA;Provisório;19
+PE;POLÔNIA;Temporário;20
+PE;GRÉCIA;Residente;53
+PE;ITÁLIA;Temporário;47
+PE;CORÉIA DO SUL;Residente;40
+PE;CUBA;Provisório;188
+PE;REINO UNIDO;Temporário;8
+PE;GUINÉ BISSAU;Residente;41
+PE;GRÉCIA;Temporário;7
+PE;SERVIA E MONTENEGRO;Residente;4
+PE;IRÃ;Residente;19
+PE;GUIANA FRANCESA;Residente;3
+PE;BELARUS;Residente;25
+PE;RÚSSIA;Provisório;6
+PE;CROÁCIA;Residente;11
+PE;AZERBAIJÃO;Residente;2
+PE;INDIA;Residente;26
+PE;REPÚBLICA DEMOCRÁTICA DO CONGO;Residente;2
+PE;CAMARÕES;Temporário;4
+PE;ANGOLA;Residente;74
+PE;ALEMANHA;Temporário;41
+PE;AUSTRÁLIA;Temporário;2
+PE;SENEGAL;Provisório;3
+PE;CHILE;Temporário;45
+PE;PAÍSES BAIXOS;Temporário;25
+PE;CHINA;Temporário;49
+PE;HAITI;Residente;19
+PE;IRLANDA;Residente;30
+PE;MÉXICO;Residente;67
+PE;AFRICA DO SUL;Residente;5
+PE;CUBA;Temporário;31
+PE;HONDURAS;Residente;12
+PE;CROÁCIA;Temporário;16
+PE;BARBADOS;Residente;5
+PE;EQUADOR;Residente;51
+PE;EGITO;Residente;11
+PE;TUNÍSIA;Residente;6
+PE;NORUEGA;Temporário;5
+PE;NOVA ZELÂNDIA;Residente;7
+PE;HUNGRIA;Temporário;1
+PE;SÍRIA;Residente;8
+PE;MOÇAMBIQUE;Residente;20
+PE;SAO TOMÉ E PRÍNCIPE;Residente;1
+PE;UCRÂNIA;Residente;9
+PE;FILIPINAS;Residente;7
+PE;LUXEMBURGO;Residente;3
+PE;CANADÁ;Temporário;9
+PE;COLÔMBIA;Provisório;4
+PE;CABO VERDE;Residente;26
+PE;FINLÂNDIA;Temporário;8
+PE;CABO VERDE;Temporário;22
+PE;GUINÉ BISSAU;Temporário;7
+PE;ISRAEL;Residente;13
+PE;SUÉCIA;Residente;30
+PE;PAQUISTÃO;Temporário;7
+PE;CONGO;Residente;5
+PE;COSTA RICA;Residente;16
+PE;TUNÍSIA;Temporário;1
+PE;CINGAPURA;Temporário;2
+PE;TCHECOSLOVAQUIA;Residente;1
+PE;HAITI;Temporário;12
+PE;ARMÊNIA;Residente;1
+PE;PAQUISTÃO;Residente;13
+PE;TAIWAN, PROVINCIA DA CHINA;Residente;3
+PE;BENIN;Residente;5
+PE;LÍBANO;Residente;13
+PE;RÚSSIA;Temporário;12
+PE;QUÊNIA;Residente;2
+PE;AFEGANISTÃO;Temporário;1
+PE;SAN MARINO;Residente;1
+PE;AUSTRIA;Temporário;2
+PE;SÍRIA;Temporário;1
+PE;GABÃO;Residente;1
+PE;ESLOVÁQUIA;Residente;8
+PE;GANA;Temporário;1
+PE;HUNGRIA;Residente;11
+PE;REPÚBLICA TCHECA;Residente;10
+PE;HONDURAS;Temporário;7
+PE;ETIÓPIA;Temporário;2
+PE;NIGÉRIA;Residente;13
+PE;PARAGUAI;Temporário;15
+PE;COSTA DO MARFIM;Residente;4
+PE;REPÚBLICA TCHECA;Temporário;3
+PE;BURKINA FASO;Temporário;1
+PE;SÉRVIA;Temporário;1
+PE;AFEGANISTÃO;Residente;1
+PE;TOGO;Residente;4
+PE;EGITO;Temporário;13
+PE;SAMOA OCIDENTAL;Residente;2
+PE;CONGO;Temporário;4
+PE;BULGÁRIA;Residente;2
+PE;AUSTRÁLIA;Residente;13
+PE;UZBEQUISTÃO;Residente;8
+PE;INDONÉSIA;Residente;3
+PE;GABÃO;Temporário;2
+PE;COSTA RICA;Temporário;5
+PE;LETÔNIA;Residente;3
+PE;EGITO;Provisório;3
+PE;IRAQUE;Residente;2
+PE;UGANDA;Residente;1
+PE;GUATEMALA;Residente;6
+PE;SRI LANKA;Temporário;1
+PE;LÍBIA;Residente;2
+PE;PANAMÁ;Temporário;3
+PE;GÂMBIA;Residente;2
+PE;URUGUAI;Temporário;2
+PE;ARÁBIA SAUDITA;Residente;1
+PE;BURUNDI;Temporário;1
+PE;ROMÊNIA;Temporário;4
+PE;GUATEMALA;Temporário;5
+PE;NAMÍBIA;Temporário;1
+PE;IRÃ;Temporário;1
+PE;ESLOVÊNIA;Residente;2
+PE;ESTÔNIA;Residente;1
+PE;SÉRVIA;Residente;3
+PE;SÍRIA;Provisório;4
+PE;BÓSNIA-HERZEGOVINA;Residente;1
+PE;TAILÂNDIA;Residente;2
+PE;GANA;Residente;1
+PE;eritréia;Residente;1
+PE;MALTA;Residente;4
+PE;BENIN;Provisório;1
+PE;SAO TOMÉ E PRÍNCIPE;Temporário;1
+PE;BERMUDAS;Residente;1
+PE;INDONÉSIA;Temporário;1
+PE;JAMAICA;Temporário;1
+PE;RUANDA;Residente;1
+PE;ISLÂNDIA;Residente;2
+PE;REPÚBLICA DEMOCRÁTICA DO CONGO;Temporário;6
+PE;LITUÂNIA;Temporário;1
+PE;MADAGASCAR;Temporário;3
+PE;GEÓRGIA;Temporário;1
+PE;MARROCOS;Provisório;1
+PE;PORTO RICO;Residente;1
+PE;TOGO;Temporário;1
+PE;CHILE;Provisório;1
+PE;GUINÉ;Provisório;1
+PE;MALI;Residente;1
+PE;SUDÃO;Temporário;1
+PE;INDIA;Provisório;1
+PE;BURUNDI;Provisório;1
+PE;POLÔNIA;Provisório;1
+PE;BANGLADESH;Residente;1
+PE;CINGAPURA;Residente;1
+PE;MALÁSIA;Residente;1
+PE;VIETINA;Residente;1
+PE;SURINAME;Residente;2
+PE;FRANÇA;Provisório;1
+PE;CAZAQUISTÃO;Residente;1
+PE;IÊMEN;Residente;1
+PE;MARROCOS;Temporário;1
+PE;NICARÁGUA;Temporário;1
+PE;BURKINA FASO;Residente;1
+RS;URUGUAI;Fronteiriço;7244
+RS;URUGUAI;Residente;34750
+RS;SÍRIA;Temporário;1
+RS;JAPÃO;Residente;792
+RS;ITÁLIA;Residente;1145
+RS;COLÔMBIA;Temporário;1248
+RS;COLÔMBIA;Residente;2351
+RS;CHILE;Residente;1269
+RS;VENEZUELA;Provisório;1300
+RS;VENEZUELA;Residente;30666
+RS;URUGUAI;Provisório;76
+RS;JORDÂNIA;Residente;443
+RS;ARGENTINA;Residente;11303
+RS;TUNÍSIA;Residente;36
+RS;VENEZUELA;Temporário;23933
+RS;BOLÍVIA;Provisório;1
+RS;ESPANHA;Residente;702
+RS;PALESTINA;Residente;162
+RS;LÍBANO;Residente;121
+RS;CUBA;Provisório;3562
+RS;ISRAEL;Residente;33
+RS;ARGENTINA;Provisório;45
+RS;CUBA;Residente;1405
+RS;PORTUGAL;Residente;1621
+RS;EQUADOR;Temporário;177
+RS;ESTADOS UNIDOS;Residente;909
+RS;CHINA;Residente;677
+RS;REINO UNIDO;Residente;275
+RS;POLÔNIA;Residente;242
+RS;IÊMEN;Residente;9
+RS;RÚSSIA;Residente;143
+RS;PAQUISTÃO;Temporário;40
+RS;TCHECOSLOVAQUIA;Residente;6
+RS;PANAMÁ;Residente;41
+RS;MÉXICO;Provisório;13
+RS;PARAGUAI;Residente;972
+RS;NICARÁGUA;Provisório;1
+RS;BOLÍVIA;Residente;376
+RS;FRANÇA;Residente;362
+RS;ANGOLA;Provisório;9
+RS;GRÉCIA;Residente;56
+RS;URUGUAI;Temporário;74
+RS;NICARÁGUA;Residente;48
+RS;ALEMANHA;Residente;1152
+RS;PARAGUAI;Temporário;464
+RS;SENEGAL;Temporário;69
+RS;AUSTRÁLIA;Residente;67
+RS;MARROCOS;Residente;72
+RS;COLÔMBIA;Provisório;94
+RS;SÍRIA;Provisório;3
+RS;APÁTRIDA;Residente;69
+RS;SÍRIA;Residente;74
+RS;ARÁBIA SAUDITA;Residente;2
+RS;EQUADOR;Residente;288
+RS;EGITO;Residente;40
+RS;MADAGASCAR;Temporário;3
+RS;JORDÂNIA;Temporário;1
+RS;JORDÂNIA;Provisório;8
+RS;PERU;Residente;921
+RS;SUDÃO;Residente;20
+RS;REP. DOMINICANA;Provisório;116
+RS;BOLÍVIA;Temporário;113
+RS;CORÉIA DO SUL;Residente;164
+RS;SENEGAL;Residente;3056
+RS;ANGOLA;Temporário;264
+RS;INFNI;Residente;1
+RS;MÉXICO;Residente;182
+RS;SERVIA E MONTENEGRO;Residente;15
+RS;ARGÉLIA;Residente;4
+RS;PERU;Temporário;371
+RS;HONDURAS;Residente;51
+RS;GUINÉ EQUATORIAL;Temporário;4
+RS;MARROCOS;Provisório;40
+RS;ANGOLA;Residente;126
+RS;EL SALVADOR;Residente;53
+RS;SUÍCA;Residente;104
+RS;CUBA;Temporário;112
+RS;HAITI;Residente;14625
+RS;PALESTINA;Provisório;10
+RS;TUNÍSIA;Provisório;13
+RS;AUSTRIA;Residente;78
+RS;HAITI;Temporário;1419
+RS;GUINÉ BISSAU;Residente;101
+RS;REP. DOMINICANA;Residente;165
+RS;ARGENTINA;Temporário;857
+RS;CANADÁ;Residente;130
+RS;SENEGAL;Provisório;69
+RS;PAÍSES BAIXOS;Residente;179
+RS;GUINÉ BISSAU;Temporário;143
+RS;TOGO;Residente;22
+RS;DINAMARCA;Temporário;2
+RS;ITÁLIA;Temporário;56
+RS;ESTADOS UNIDOS;Temporário;221
+RS;MALÁSIA;Residente;41
+RS;MOÇAMBIQUE;Temporário;180
+RS;ALBÂNIA;Residente;6
+RS;INDIA;Residente;45
+RS;FILIPINAS;Residente;60
+RS;NOVA ZELÂNDIA;Residente;25
+RS;AFRICA DO SUL;Residente;23
+RS;ROMÊNIA;Residente;47
+RS;BELARUS;Residente;8
+RS;AFEGANISTÃO;Residente;21
+RS;INDONÉSIA;Residente;15
+RS;CHILE;Temporário;166
+RS;MÉXICO;Temporário;48
+RS;CONGO;Provisório;14
+RS;NORUEGA;Residente;19
+RS;INDIA;Temporário;20
+RS;NEPAL;Residente;5
+RS;FRANÇA;Temporário;29
+RS;GRANADA;Residente;1
+RS;PERU;Provisório;26
+RS;BANGLADESH;Residente;247
+RS;AFEGANISTÃO;Temporário;10
+RS;PAQUISTÃO;Residente;55
+RS;CHINA;Temporário;66
+RS;RÚSSIA;Temporário;11
+RS;IRAQUE;Residente;14
+RS;CORÉIA DO SUL;Temporário;10
+RS;ARMÊNIA;Residente;3
+RS;GUINÉ;Residente;42
+RS;SUÉCIA;Residente;49
+RS;IRÃ;Residente;20
+RS;ESPANHA;Temporário;43
+RS;CABO VERDE;Temporário;41
+RS;AUSTRÁLIA;Temporário;4
+RS;CROÁCIA;Residente;8
+RS;BUTÃO;Residente;3
+RS;PORTUGAL;Temporário;41
+RS;SURINAME;Residente;3
+RS;REINO UNIDO;Temporário;6
+RS;MOÇAMBIQUE;Residente;37
+RS;BOTSUANA;Temporário;1
+RS;BENIN;Residente;18
+RS;NIGÉRIA;Temporário;60
+RS;UCRÂNIA;Residente;31
+RS;CABO VERDE;Residente;34
+RS;EQUADOR;Provisório;12
+RS;RÚSSIA;Provisório;5
+RS;ALEMANHA;Temporário;50
+RS;GANA;Residente;220
+RS;UCRÂNIA;Temporário;6
+RS;FINLÂNDIA;Residente;9
+RS;HAITI;Provisório;22
+RS;NIGÉRIA;Residente;41
+RS;IRLANDA;Residente;33
+RS;CONGO;Residente;22
+RS;COSTA DO MARFIM;Residente;14
+RS;VIETINA;Residente;4
+RS;MARROCOS;Temporário;3
+RS;SURINAME;Temporário;4
+RS;GANA;Temporário;27
+RS;ESTADOS UNIDOS;Provisório;2
+RS;GUATEMALA;Residente;29
+RS;CINGAPURA;Residente;3
+RS;BÉLGICA;Residente;58
+RS;HONDURAS;Provisório;1
+RS;SÉRVIA;Residente;6
+RS;REPÚBLICA DEMOCRÁTICA DO CONGO;Temporário;4
+RS;COSTA DO MARFIM;Temporário;5
+RS;CHINA;Provisório;7
+RS;LETÔNIA;Residente;8
+RS;TAIWAN, PROVINCIA DA CHINA;Residente;17
+RS;CONGO;Temporário;50
+RS;AFRICA DO SUL;Temporário;3
+RS;SUÉCIA;Temporário;9
+RS;BENIN;Temporário;25
+RS;MALI;Residente;10
+RS;POLÔNIA;Temporário;4
+RS;EL SALVADOR;Provisório;4
+RS;DINAMARCA;Residente;24
+RS;ISRAEL;Temporário;3
+RS;GUATEMALA;Temporário;8
+RS;HONDURAS;Temporário;14
+RS;BURKINA FASO;Residente;3
+RS;MONGÓLIA;Temporário;2
+RS;BANGLADESH;Temporário;14
+RS;GANA;Provisório;69
+RS;BULGÁRIA;Residente;9
+RS;COSTA RICA;Temporário;9
+RS;HONG-KONG (R.A.E.);Residente;13
+RS;PARAGUAI;Provisório;2
+RS;PANAMÁ;Temporário;7
+RS;ALEMANHA;Provisório;5
+RS;TOGO;Provisório;11
+RS;TANZÂNIA;Residente;1
+RS;REPÚBLICA DEMOCRÁTICA DO CONGO;Residente;13
+RS;MAURITÂNIA;Provisório;6
+RS;TURQUIA;Residente;63
+RS;COSTA RICA;Residente;38
+RS;AUSTRIA;Temporário;5
+RS;TRINIDAD E TOBAGO;Residente;3
+RS;CAMARÕES;Residente;9
+RS;ESLOVÁQUIA;Residente;5
+RS;REP. DOMINICANA;Temporário;8
+RS;UNIÃO SOVIÉTICA;Residente;11
+RS;ESTÔNIA;Residente;4
+RS;JAMAICA;Provisório;1
+RS;LITUÂNIA;Residente;9
+RS;HUNGRIA;Residente;16
+RS;GÂMBIA;Residente;21
+RS;GUATEMALA;Provisório;2
+RS;EMIRADOS ÁRABES;Temporário;1
+RS;REPÚBLICA TCHECA;Residente;12
+RS;GUIANA;Temporário;4
+RS;QUIRGUISTÃO;Temporário;1
+RS;ESPANHA;Provisório;3
+RS;SAO TOMÉ E PRÍNCIPE;Temporário;6
+RS;MALTA;Residente;1
+RS;GABÃO;Temporário;5
+RS;MAURITÂNIA;Residente;3
+RS;GABÃO;Residente;1
+RS;BANGLADESH;Provisório;10
+RS;TRINIDAD E TOBAGO;Temporário;1
+RS;BÉLGICA;Temporário;6
+RS;SOMÁLIA;Residente;2
+RS;NAMÍBIA;Temporário;2
+RS;UGANDA;Temporário;1
+RS;BAHAMA,IS;Residente;1
+RS;FINLÂNDIA;Temporário;3
+RS;BHUTAN;Residente;2
+RS;TAILÂNDIA;Residente;9
+RS;SERRA LEOA;Residente;7
+RS;MAURÍCIO;Residente;1
+RS;INDIA;Provisório;1
+RS;JAPÃO;Temporário;7
+RS;EL SALVADOR;Temporário;4
+RS;LIBÉRIA;Residente;1
+RS;PAÍSES BAIXOS;Temporário;10
+RS;FILIPINAS;Provisório;11
+RS;NORUEGA;Temporário;4
+RS;BARBADOS;Residente;1
+RS;ISLÂNDIA;Residente;1
+RS;BENIN;Provisório;3
+RS;BÓSNIA-HERZEGOVINA;Residente;1
+RS;CAMBOJA;Residente;1
+RS;TAIWAN, PROVINCIA DA CHINA;Temporário;2
+RS;REP. MONTENEGRO;Residente;1
+RS;FILIPINAS;Temporário;8
+RS;SAO TOMÉ E PRÍNCIPE;Residente;4
+RS;VIETNAM DO NORTE;Residente;1
+RS;JAMAICA;Temporário;5
+RS;VIETINA;Temporário;1
+RS;TURQUIA;Temporário;4
+RS;ZIMBÁBUE;Residente;3
+RS;REPÚBLICA TCHECA;Temporário;1
+RS;ROMÊNIA;Temporário;1
+RS;GÂMBIA;Provisório;6
+RS;ETIÓPIA;Residente;1
+RS;LÍBANO;Temporário;2
+RS;SUAZILÂNDIA;Residente;1
+RS;LUXEMBURGO;Residente;4
+RS;SANTA LÚCIA;Residente;1
+RS;LÍBIA;Residente;4
+RS;CANADÁ;Temporário;4
+RS;SUÍCA;Temporário;6
+RS;LÍBANO;Provisório;3
+RS;GUINÉ;Provisório;7
+RS;SÉRVIA;Temporário;5
+RS;QUIRGUISTÃO;Residente;1
+RS;GUINÉ EQUATORIAL;Residente;1
+RJ;TANZÂNIA;Residente;2
+RJ;NAMÍBIA;Provisório;2
+RJ;GÂMBIA;Residente;2
+RJ;NICARÁGUA;Temporário;1
+RJ;ANTILHAS HOLÂNDESAS;Residente;1
+RJ;EMIRADOS ÁRABES;Residente;2
+PF;PORTUGAL;Residente;1160
+PF;ESPANHA;Residente;419
+PF;ARGENTINA;Residente;150
+PF;JAPÃO;Residente;485
+PF;URUGUAI;Residente;129
+PF;POLÔNIA;Residente;73
+PF;AUSTRIA;Residente;28
+PF;JORDÂNIA;Residente;21
+PF;ESTADOS UNIDOS;Residente;128
+PF;CHILE;Residente;70
+PF;VENEZUELA;Residente;6
+PF;BOLÍVIA;Residente;43
+PF;CHINA;Residente;42
+PF;PARAGUAI;Residente;49
+PF;SERVIA E MONTENEGRO;Residente;45
+PF;PAÍSES BAIXOS;Residente;28
+PF;ITÁLIA;Residente;359
+PF;REINO UNIDO;Residente;38
+PF;SÍRIA;Residente;54
+PF;ALEMANHA;Residente;191
+PF;FRANÇA;Residente;56
+PF;ISRAEL;Residente;7
+PF;LÍBANO;Residente;73
+PF;PANAMÁ;Residente;2
+PF;RÚSSIA;Residente;20
+PF;CANADÁ;Residente;10
+PF;SUÍCA;Residente;26
+PF;LITUÂNIA;Residente;41
+PF;ROMÊNIA;Residente;57
+PF;UCRÂNIA;Residente;13
+PF;HUNGRIA;Residente;24
+PF;CORÉIA DO SUL;Residente;33
+PF;TREGUA, ESTADO;Residente;1
+PF;MÉXICO;Residente;5
+PF;COSTA DO MARFIM;Residente;1
+PF;COSTA RICA;Residente;1
+PF;FINLÂNDIA;Residente;5
+PF;BÉLGICA;Residente;12
+PF;PERU;Residente;12
+PF;FILIPINAS;Residente;1
+PF;APÁTRIDA;Residente;16
+PF;DINAMARCA;Residente;3
+PF;ARÁBIA SAUDITA;Residente;1
+PF;GRÉCIA;Residente;18
+PF;IRÃ;Residente;4
+PF;AUSTRÁLIA;Residente;7
+PF;ANGOLA;Residente;14
+PF;SURINAME;Residente;2
+PF;EGITO;Residente;3
+PF;TCHECOSLOVAQUIA;Residente;2
+PF;LETÔNIA;Residente;4
+PF;IRLANDA;Residente;2
+PF;NORUEGA;Residente;3
+PF;INDONÉSIA;Residente;2
+PF;CUBA;Residente;1
+PF;MALI;Residente;1
+PF;SUÉCIA;Residente;4
+PF;INDIA;Residente;2
+PF;TERRAS AUSTRAIS;Residente;1
+PF;UNIÃO SOVIÉTICA;Residente;11
+PF;CINGAPURA;Residente;1
+PF;NIGÉRIA;Residente;1
+PF;EL SALVADOR;Residente;2
+PF;TURQUIA;Residente;1
+PF;MARROCOS;Residente;2
+PF;ILHAS SERRANAS;Residente;1
+PF;MALTA;Residente;1
+PF;GUIANA FRANCESA;Residente;1
+PF;NICARÁGUA;Residente;2
+PF;JAMAICA;Residente;1
+PF;CABO VERDE;Residente;2
+PF;ESTÔNIA;Residente;2
+PF;HONG-KONG (R.A.E.);Residente;3
+PF;AFRICA DO SUL;Residente;2
+PF;ARMÊNIA;Residente;1
+PF;COLÔMBIA;Residente;1
+PF;CORÉIA DO NORTE;Residente;1
+PF;VIETINA;Residente;1
+PF;CEUTA E MELILLA;Residente;1
+PF;BULGÁRIA;Residente;1
+PF;EQUADOR;Residente;1
+PF;TERRIT. BRIT. DO OCEANO INDICO;Residente;1
+SP;TIMOR LESTE;Residente;1
+CE;ANGOLA;Temporário;432
+CE;FRANÇA;Residente;1023
+CE;ITÁLIA;Residente;1951
+CE;VENEZUELA;Temporário;765
+CE;VENEZUELA;Residente;931
+CE;GUINÉ BISSAU;Temporário;742
+CE;EQUADOR;Temporário;30
+CE;VENEZUELA;Provisório;29
+CE;SAO TOMÉ E PRÍNCIPE;Temporário;59
+CE;ESPANHA;Residente;478
+CE;MOÇAMBIQUE;Temporário;294
+CE;CHINA;Temporário;76
+CE;PORTUGAL;Residente;1687
+CE;PAÍSES BAIXOS;Residente;395
+CE;NORUEGA;Residente;139
+CE;HAITI;Residente;44
+CE;ESTADOS UNIDOS;Residente;717
+CE;AUSTRIA;Residente;107
+CE;COLÔMBIA;Residente;804
+CE;ALEMANHA;Residente;634
+CE;SUÍCA;Residente;429
+CE;FINLÂNDIA;Residente;17
+CE;CABO VERDE;Residente;103
+CE;BÉLGICA;Temporário;13
+CE;COLÔMBIA;Temporário;908
+CE;ARGENTINA;Residente;1231
+CE;UCRÂNIA;Temporário;2
+CE;BÉLGICA;Residente;124
+CE;CHINA;Residente;574
+CE;CUBA;Residente;464
+CE;EL SALVADOR;Residente;20
+CE;CORÉIA DO SUL;Residente;285
+CE;URUGUAI;Residente;176
+CE;SUÉCIA;Temporário;3
+CE;PORTUGAL;Temporário;182
+CE;ESTADOS UNIDOS;Temporário;164
+CE;FRANÇA;Temporário;78
+CE;GUINÉ BISSAU;Residente;488
+CE;CHILE;Residente;217
+CE;MÉXICO;Residente;55
+CE;NORUEGA;Temporário;12
+CE;CUBA;Provisório;281
+CE;LÍBANO;Residente;21
+CE;ARGÉLIA;Residente;7
+CE;ANGOLA;Residente;88
+CE;PARAGUAI;Residente;52
+CE;REINO UNIDO;Residente;188
+CE;DINAMARCA;Residente;54
+CE;SUÍCA;Temporário;23
+CE;POLÔNIA;Residente;51
+CE;REINO UNIDO;Temporário;16
+CE;PERU;Residente;195
+CE;CANADÁ;Residente;98
+CE;PAQUISTÃO;Residente;22
+CE;PERU;Temporário;49
+CE;EL SALVADOR;Temporário;2
+CE;MOÇAMBIQUE;Residente;22
+CE;ISRAEL;Residente;15
+CE;AFRICA DO SUL;Residente;5
+CE;FILIPINAS;Temporário;3
+CE;CUBA;Temporário;24
+CE;NIGÉRIA;Residente;13
+CE;SUÉCIA;Residente;66
+CE;IRLANDA;Residente;28
+CE;CHILE;Temporário;81
+CE;REPÚBLICA TCHECA;Residente;26
+CE;BOLÍVIA;Temporário;40
+CE;JAPÃO;Residente;59
+CE;BOLÍVIA;Residente;106
+CE;EQUADOR;Residente;73
+CE;ESLOVÁQUIA;Residente;5
+CE;SAO TOMÉ E PRÍNCIPE;Residente;18
+CE;ARGENTINA;Temporário;45
+CE;RÚSSIA;Residente;40
+CE;ESPANHA;Temporário;24
+CE;MARROCOS;Residente;35
+CE;ALEMANHA;Temporário;59
+CE;INDIA;Residente;42
+CE;HUNGRIA;Residente;23
+CE;COSTA RICA;Residente;31
+CE;CABO VERDE;Temporário;92
+CE;IRAQUE;Residente;3
+CE;PAÍSES BAIXOS;Temporário;19
+CE;ITÁLIA;Temporário;69
+CE;SÍRIA;Residente;9
+CE;LUXEMBURGO;Residente;10
+CE;PARAGUAI;Temporário;26
+CE;MÉXICO;Temporário;23
+CE;HONDURAS;Residente;18
+CE;PERU;Provisório;3
+CE;REP. DOMINICANA;Residente;6
+CE;GRÉCIA;Residente;19
+CE;IRÃ;Residente;8
+CE;GUIANA FRANCESA;Residente;8
+CE;TUNÍSIA;Provisório;2
+CE;TURQUIA;Temporário;1
+CE;HUNGRIA;Temporário;6
+CE;SENEGAL;Residente;72
+CE;ESLOVÊNIA;Residente;10
+CE;MARROCOS;Provisório;7
+CE;SERVIA E MONTENEGRO;Residente;2
+CE;COLÔMBIA;Provisório;12
+CE;AUSTRIA;Temporário;10
+CE;ROMÊNIA;Residente;12
+CE;GÂMBIA;Temporário;1
+CE;TUNÍSIA;Temporário;1
+CE;FILIPINAS;Residente;12
+CE;REPÚBLICA DEMOCRÁTICA DO CONGO;Temporário;7
+CE;EGITO;Residente;10
+CE;URUGUAI;Temporário;5
+CE;PANAMÁ;Residente;13
+CE;ALBÂNIA;Residente;7
+CE;GUINÉ;Residente;3
+CE;POLÔNIA;Temporário;5
+CE;GÂMBIA;Residente;2
+CE;IRÃ;Temporário;3
+CE;RÚSSIA;Temporário;6
+CE;CROÁCIA;Residente;2
+CE;CORÉIA DO SUL;Temporário;5
+CE;LITUÂNIA;Residente;19
+CE;GUATEMALA;Residente;11
+CE;HONDURAS;Temporário;12
+CE;TAILÂNDIA;Residente;3
+CE;INDONÉSIA;Residente;4
+CE;TURQUIA;Residente;13
+CE;NOVA ZELÂNDIA;Residente;11
+CE;REP. MONTENEGRO;Residente;1
+CE;QUÊNIA;Temporário;4
+CE;JAMAICA;Residente;1
+CE;CHINA;Provisório;7
+CE;JAMAICA;Temporário;7
+CE;PAQUISTÃO;Temporário;3
+CE;ANGOLA;Provisório;2
+CE;BELARUS;Temporário;4
+CE;MAURÍCIO;Temporário;1
+CE;CONGO;Residente;9
+CE;CONGO;Temporário;20
+CE;CAMARÕES;Residente;8
+CE;AUSTRÁLIA;Residente;19
+CE;MACAU (R.A.E.);Residente;1
+CE;REPÚBLICA TCHECA;Temporário;4
+CE;BULGÁRIA;Residente;4
+CE;HAITI;Temporário;11
+CE;GABÃO;Temporário;8
+CE;TRINIDAD E TOBAGO;Residente;3
+CE;BENIN;Residente;5
+CE;PANAMÁ;Temporário;4
+CE;GUINÉ EQUATORIAL;Temporário;1
+CE;SENEGAL;Provisório;3
+CE;TUNÍSIA;Residente;10
+CE;GANA;Temporário;4
+CE;UCRÂNIA;Residente;5
+CE;LETÔNIA;Residente;2
+CE;BELARUS;Residente;3
+CE;BARBADOS;Residente;2
+CE;ARÁBIA SAUDITA;Residente;1
+CE;NICARÁGUA;Residente;9
+CE;BURKINA FASO;Residente;2
+CE;GABÃO;Residente;1
+CE;ESPANHA;Provisório;2
+CE;VIETINA;Temporário;1
+CE;BENIN;Temporário;7
+CE;CAMARÕES;Temporário;5
+CE;PALESTINA;Residente;3
+CE;BOTSUANA;Temporário;1
+CE;TOGO;Temporário;3
+CE;EL SALVADOR;Provisório;3
+CE;RÚSSIA;Provisório;8
+CE;SURINAME;Residente;2
+CE;NIGÉRIA;Temporário;3
+CE;CANADÁ;Temporário;4
+CE;CORÉIA DO SUL;Provisório;1
+CE;NICARÁGUA;Temporário;4
+CE;ESLOVÊNIA;Temporário;2
+CE;JORDÂNIA;Residente;1
+CE;BANGLADESH;Residente;5
+CE;GANA;Residente;3
+CE;TAILÂNDIA;Temporário;1
+CE;SENEGAL;Temporário;3
+CE;MALÁSIA;Residente;2
+CE;COSTA RICA;Temporário;3
+CE;GEÓRGIA;Residente;1
+CE;ESLOVÁQUIA;Temporário;1
+CE;CONGO;Provisório;2
+CE;GUINÉ BISSAU;Provisório;1
+CE;SRI LANKA;Residente;1
+CE;NIGÉRIA;Provisório;1
+CE;ZIMBÁBUE;Residente;1
+CE;REP. DOMINICANA;Temporário;2
+CE;LITUÂNIA;Temporário;2
+CE;AFEGANISTÃO;Residente;1
+CE;GUIANA;Residente;2
+CE;MAURÍCIO;Residente;1
+CE;BANGLADESH;Temporário;1
+CE;UCRÂNIA;Provisório;1
+CE;INDIA;Provisório;1
+CE;PORTO RICO;Residente;1
+CE;ISLÂNDIA;Residente;2
+CE;REPÚBLICA DEMOCRÁTICA DO CONGO;Residente;2
+CE;FILIPINAS;Provisório;2
+CE;TANZÂNIA;Provisório;2
+CE;COSTA DO MARFIM;Residente;3
+CE;ZÂMBIA;Residente;2
+CE;TCHECOSLOVAQUIA;Residente;4
+CE;SÉRVIA;Residente;3
+CE;EGITO;Provisório;2
+CE;CHILE;Provisório;2
+CE;MAURITÂNIA;Residente;1
+CE;NORUEGA;Provisório;1
+CE;QUÊNIA;Residente;1
+CE;QUIRGUISTÃO;Residente;1
+CE;MARROCOS;Temporário;1
+CE;MALÁSIA;Temporário;1
+CE;UNIÃO SOVIÉTICA;Residente;1
+CE;SUÉCIA;Provisório;1
+CE;TIMOR LESTE;Residente;1
+CE;ARGENTINA;Provisório;2
+CE;SÍRIA;Provisório;1
+CE;DINAMARCA;Temporário;1
+CE;ARMÊNIA;Residente;1
+CE;FRANÇA;Provisório;1
+CE;ISRAEL;Temporário;1
+CE;ESTADOS UNIDOS;Provisório;1
+CE;CABO VERDE;Provisório;1
+ES;BÓSNIA-HERZEGOVINA;Residente;4
+ES;ITÁLIA;Residente;767
+ES;ARGENTINA;Residente;538
+ES;CHINA;Residente;324
+ES;BANGLADESH;Residente;52
+ES;CUBA;Residente;270
+ES;ALEMANHA;Residente;283
+ES;VENEZUELA;Temporário;852
+ES;PORTUGAL;Residente;1168
+ES;ANGOLA;Residente;74
+ES;BOLÍVIA;Residente;187
+ES;COLÔMBIA;Temporário;488
+ES;ESPANHA;Residente;232
+ES;GUINÉ BISSAU;Temporário;22
+ES;JAPÃO;Residente;200
+ES;COLÔMBIA;Residente;689
+ES;LÍBANO;Residente;60
+ES;UCRÂNIA;Residente;13
+ES;PERU;Residente;251
+ES;ESTADOS UNIDOS;Residente;414
+ES;VENEZUELA;Residente;1193
+ES;REINO UNIDO;Residente;124
+ES;SUÍCA;Residente;88
+ES;ARGÉLIA;Residente;21
+ES;URUGUAI;Residente;145
+ES;FRANÇA;Provisório;1
+ES;BÉLGICA;Residente;43
+ES;REINO UNIDO;Temporário;88
+ES;CHILE;Residente;321
+ES;AUSTRIA;Residente;37
+ES;HAITI;Temporário;16
+ES;PERU;Temporário;57
+ES;PARAGUAI;Residente;63
+ES;LÍBIA;Residente;94
+ES;RÚSSIA;Residente;59
+ES;PANAMÁ;Residente;14
+ES;NICARÁGUA;Residente;12
+ES;CUBA;Provisório;165
+ES;IRLANDA;Residente;9
+ES;TAILÂNDIA;Temporário;2
+ES;ESPANHA;Temporário;18
+ES;BANGLADESH;Temporário;9
+ES;SENEGAL;Residente;50
+ES;CABO VERDE;Residente;19
+ES;POLÔNIA;Temporário;20
+ES;EQUADOR;Residente;60
+ES;FILIPINAS;Residente;40
+ES;PAÍSES BAIXOS;Residente;72
+ES;GUINÉ BISSAU;Residente;52
+ES;GANA;Provisório;1
+ES;JORDÂNIA;Residente;9
+ES;REP. DOMINICANA;Residente;5
+ES;MÉXICO;Temporário;10
+ES;MÉXICO;Residente;62
+ES;ARGENTINA;Temporário;47
+ES;COSTA RICA;Residente;8
+ES;INDIA;Temporário;65
+ES;NORUEGA;Residente;31
+ES;AFEGANISTÃO;Residente;7
+ES;FILIPINAS;Temporário;28
+ES;ITÁLIA;Temporário;23
+ES;DINAMARCA;Residente;20
+ES;POLÔNIA;Residente;48
+ES;MAURITÂNIA;Provisório;2
+ES;INDIA;Residente;42
+ES;ISRAEL;Residente;8
+ES;CUBA;Temporário;26
+ES;VENEZUELA;Provisório;85
+ES;CINGAPURA;Residente;12
+ES;HONDURAS;Residente;6
+ES;QUÊNIA;Residente;4
+ES;ANGOLA;Temporário;20
+ES;PAQUISTÃO;Residente;7
+ES;UZBEQUISTÃO;Residente;4
+ES;CORÉIA DO SUL;Residente;63
+ES;JAPÃO;Temporário;1
+ES;ROMÊNIA;Residente;9
+ES;CONGO;Temporário;18
+ES;HAITI;Residente;52
+ES;EGITO;Temporário;2
+ES;HUNGRIA;Residente;6
+ES;CROÁCIA;Temporário;5
+ES;SERVIA E MONTENEGRO;Residente;2
+ES;SUÉCIA;Residente;23
+ES;CROÁCIA;Residente;10
+ES;CHILE;Temporário;36
+ES;PAQUISTÃO;Temporário;2
+ES;AFRICA DO SUL;Residente;12
+ES;CHINA;Temporário;25
+ES;SAMOA OCIDENTAL;Residente;1
+ES;PALESTINA;Residente;20
+ES;CANADÁ;Residente;62
+ES;GRÉCIA;Residente;32
+ES;MOÇAMBIQUE;Temporário;38
+ES;UCRÂNIA;Temporário;9
+ES;ESTADOS UNIDOS;Temporário;70
+ES;FRANÇA;Residente;188
+ES;PARAGUAI;Temporário;16
+ES;NORUEGA;Temporário;9
+ES;FINLÂNDIA;Residente;11
+ES;SUÉCIA;Temporário;10
+ES;LIBÉRIA;Residente;1
+ES;MALÁSIA;Residente;8
+ES;NOVA ZELÂNDIA;Residente;9
+ES;GUATEMALA;Residente;1
+ES;PORTUGAL;Temporário;79
+ES;ALEMANHA;Temporário;19
+ES;REPÚBLICA DEMOCRÁTICA DO CONGO;Residente;2
+ES;MALÁSIA;Temporário;2
+ES;FRANÇA;Temporário;10
+ES;COSTA DO MARFIM;Residente;3
+ES;CAMARÕES;Temporário;6
+ES;BOLÍVIA;Temporário;38
+ES;EL SALVADOR;Residente;9
+ES;GUIANA;Residente;2
+ES;PAÍSES BAIXOS;Temporário;30
+ES;MARROCOS;Residente;19
+ES;INDONÉSIA;Temporário;11
+ES;MALTA;Residente;2
+ES;AUSTRÁLIA;Residente;26
+ES;RÚSSIA;Temporário;8
+ES;TUNÍSIA;Residente;10
+ES;NIGÉRIA;Residente;7
+ES;SÍRIA;Residente;40
+ES;COSTA DO MARFIM;Temporário;2
+ES;GANA;Temporário;6
+ES;BENIN;Residente;6
+ES;ESLOVÊNIA;Residente;1
+ES;DINAMARCA;Temporário;2
+ES;AFRICA DO SUL;Temporário;13
+ES;RÚSSIA;Provisório;2
+ES;ROMÊNIA;Temporário;4
+ES;CABO VERDE;Temporário;8
+ES;APÁTRIDA;Residente;3
+ES;EQUADOR;Temporário;19
+ES;TURQUIA;Residente;24
+ES;IRLANDA;Temporário;2
+ES;ETIÓPIA;Residente;3
+ES;MOÇAMBIQUE;Residente;15
+ES;CONGO;Residente;5
+ES;INDONÉSIA;Residente;8
+ES;GUINÉ EQUATORIAL;Temporário;2
+ES;FINLÂNDIA;Temporário;7
+ES;COLÔMBIA;Provisório;8
+ES;GABÃO;Temporário;5
+ES;BENIN;Temporário;5
+ES;REP. DOMINICANA;Temporário;3
+ES;SAO TOMÉ E PRÍNCIPE;Residente;3
+ES;LITUÂNIA;Residente;2
+ES;CANADÁ;Temporário;8
+ES;REPÚBLICA TCHECA;Residente;7
+ES;ARMÊNIA;Residente;3
+ES;ZIMBÁBUE;Residente;2
+ES;EGITO;Residente;25
+ES;GRÉCIA;Temporário;2
+ES;GUIANA FRANCESA;Residente;2
+ES;ISLÂNDIA;Residente;3
+ES;TUNÍSIA;Provisório;2
+ES;ARÁBIA SAUDITA;Residente;3
+ES;REPÚBLICA DEMOCRÁTICA DO CONGO;Temporário;3
+ES;LETÔNIA;Residente;3
+ES;GÂMBIA;Residente;2
+ES;ESTADOS UNIDOS;Provisório;2
+ES;MALAVI;Temporário;1
+ES;ARGENTINA;Provisório;2
+ES;TURQUIA;Temporário;1
+ES;HONDURAS;Temporário;4
+ES;CAMBOJA;Residente;1
+ES;CONGO;Provisório;1
+ES;GANA;Residente;3
+ES;LETÔNIA;Temporário;1
+ES;MARROCOS;Provisório;7
+ES;BULGÁRIA;Residente;7
+ES;BANGLADESH;Provisório;11
+ES;SENEGAL;Temporário;2
+ES;URUGUAI;Temporário;4
+ES;NIGÉRIA;Temporário;3
+ES;MARROCOS;Temporário;1
+ES;PANAMÁ;Temporário;1
+ES;CAZAQUISTÃO;Residente;3
+ES;SENEGAL;Provisório;1
+ES;TOGO;Temporário;1
+ES;BARBADOS;Residente;1
+ES;CAMARÕES;Residente;3
+ES;BAHAMA,IS;Residente;1
+ES;CINGAPURA;Temporário;6
+ES;ESLOVÁQUIA;Residente;3
+ES;NOVA ZELÂNDIA;Temporário;1
+ES;SÉRVIA;Residente;6
+ES;ZÂMBIA;Residente;1
+ES;QUÊNIA;Temporário;3
+ES;TAILÂNDIA;Residente;2
+ES;LITUÂNIA;Temporário;3
+ES;SUDÃO;Residente;2
+ES;IÊMEN;Residente;1
+ES;REPÚBLICA DEMOCRÁTICA DO CONGO;Provisório;1
+ES;CAZAQUISTÃO;Temporário;1
+ES;LUXEMBURGO;Residente;1
+ES;AUSTRÁLIA;Temporário;1
+ES;BELARUS;Residente;3
+ES;AFEGANISTÃO;Temporário;1
+ES;GUATEMALA;Temporário;1
+ES;IRAQUE;Residente;2
+ES;AUSTRIA;Temporário;1
+ES;SRI LANKA;Residente;1
+ES;SAO TOMÉ E PRÍNCIPE;Temporário;1
+ES;BURKINA FASO;Temporário;1
+ES;MÉXICO;Provisório;1
+ES;TRINIDAD E TOBAGO;Residente;1
+ES;ESTÔNIA;Temporário;1
+ES;MYANMAR;Residente;1
+ES;ESTÔNIA;Residente;1
+ES;HONG-KONG (R.A.E.);Residente;1
+ES;BURUNDI;Temporário;1
+ES;VIETINA;Residente;3
+ES;IRÃ;Residente;1
+ES;ISLÂNDIA;Temporário;1
+ES;MAURITÂNIA;Residente;1
+ES;GEÓRGIA;Residente;2
+ES;ZÂMBIA;Temporário;1
+ES;REP. MONTENEGRO;Temporário;1
+ES;ITÁLIA;Provisório;2
+ES;TCHECOSLOVAQUIA;Residente;1
+ES;SUÍCA;Temporário;1
+ES;MAURÍCIO;Residente;1
+ES;UNIÃO SOVIÉTICA;Residente;1
+BA;PERU;Residente;539
+BA;ESPANHA;Residente;2263
+BA;ESTADOS UNIDOS;Residente;1240
+BA;FRANÇA;Residente;1197
+BA;RÚSSIA;Residente;77
+BA;LÍBANO;Residente;84
+BA;NOVA ZELÂNDIA;Residente;30
+BA;ITÁLIA;Residente;3267
+BA;MÉXICO;Residente;151
+BA;PORTUGAL;Residente;2394
+BA;CHINA;Temporário;800
+BA;REINO UNIDO;Residente;390
+BA;HAITI;Residente;47
+BA;PARAGUAI;Residente;144
+BA;ARGENTINA;Residente;4563
+BA;COLÔMBIA;Residente;1632
+BA;INDONÉSIA;Residente;19
+BA;MOÇAMBIQUE;Temporário;170
+BA;SUÍCA;Residente;771
+BA;VENEZUELA;Residente;1763
+BA;LETÔNIA;Residente;6
+BA;CHINA;Residente;1096
+BA;SAO TOMÉ E PRÍNCIPE;Temporário;7
+BA;ANGOLA;Temporário;213
+BA;ALEMANHA;Residente;1345
+BA;EQUADOR;Residente;71
+BA;CHILE;Residente;834
+BA;CUBA;Residente;761
+BA;JAPÃO;Residente;528
+BA;VENEZUELA;Temporário;765
+BA;PAÍSES BAIXOS;Residente;299
+BA;HUNGRIA;Residente;20
+BA;COLÔMBIA;Temporário;998
+BA;CUBA;Temporário;68
+BA;CHINA;Provisório;29
+BA;TURQUIA;Residente;51
+BA;REPÚBLICA DEMOCRÁTICA DO CONGO;Residente;4
+BA;ESTADOS UNIDOS;Temporário;199
+BA;BOLÍVIA;Residente;349
+BA;AUSTRÁLIA;Residente;60
+BA;GUINÉ BISSAU;Temporário;279
+BA;ANGOLA;Residente;129
+BA;BÉLGICA;Residente;267
+BA;NORUEGA;Residente;59
+BA;AFEGANISTÃO;Temporário;12
+BA;CANADÁ;Residente;159
+BA;GUINÉ BISSAU;Residente;71
+BA;TOGO;Temporário;10
+BA;BENIN;Residente;11
+BA;NIGÉRIA;Residente;67
+BA;URUGUAI;Residente;572
+BA;PORTUGAL;Temporário;119
+BA;CORÉIA DO SUL;Residente;408
+BA;MÉXICO;Temporário;26
+BA;FILIPINAS;Residente;65
+BA;CUBA;Provisório;181
+BA;AUSTRIA;Residente;154
+BA;ARGENTINA;Temporário;348
+BA;MOÇAMBIQUE;Residente;61
+BA;RÚSSIA;Temporário;11
+BA;CONGO;Temporário;33
+BA;DINAMARCA;Residente;51
+BA;HONDURAS;Residente;10
+BA;SUÉCIA;Residente;95
+BA;BURUNDI;Residente;8
+BA;GUIANA FRANCESA;Residente;6
+BA;CROÁCIA;Residente;19
+BA;NIGÉRIA;Provisório;1
+BA;GANA;Temporário;7
+BA;ITÁLIA;Temporário;95
+BA;IRLANDA;Residente;57
+BA;INDIA;Residente;88
+BA;POLÔNIA;Residente;112
+BA;GRÉCIA;Residente;36
+BA;ANTARTICO CHILENO;Residente;1
+BA;CHILE;Temporário;160
+BA;REP. DOMINICANA;Temporário;7
+BA;TAIWAN, PROVINCIA DA CHINA;Residente;4
+BA;SAO TOMÉ E PRÍNCIPE;Residente;6
+BA;SUÍCA;Temporário;26
+BA;UCRÂNIA;Residente;29
+BA;BENIN;Temporário;17
+BA;KUAITE;Residente;2
+BA;PERU;Temporário;105
+BA;REP. DOMINICANA;Residente;30
+BA;CABO VERDE;Residente;50
+BA;SENEGAL;Temporário;5
+BA;SERVIA E MONTENEGRO;Residente;9
+BA;REINO UNIDO;Temporário;20
+BA;GUATEMALA;Residente;10
+BA;PALESTINA;Residente;9
+BA;ISRAEL;Residente;51
+BA;REPÚBLICA DEMOCRÁTICA DO CONGO;Temporário;4
+BA;FRANÇA;Temporário;75
+BA;MALTA;Residente;1
+BA;CONGO;Residente;10
+BA;EQUADOR;Temporário;48
+BA;BANGLADESH;Temporário;4
+BA;INDIA;Temporário;12
+BA;UCRÂNIA;Temporário;6
+BA;SÍRIA;Temporário;7
+BA;GANA;Residente;7
+BA;BOLÍVIA;Temporário;67
+BA;CABO VERDE;Temporário;20
+BA;MARROCOS;Residente;19
+BA;NIGÉRIA;Temporário;39
+BA;NICARÁGUA;Residente;25
+BA;SURINAME;Temporário;1
+BA;AFRICA DO SUL;Residente;23
+BA;AUSTRÁLIA;Temporário;10
+BA;IRLANDA;Temporário;3
+BA;IRAQUE;Residente;4
+BA;DINAMARCA;Temporário;2
+BA;AFRICA DO SUL;Temporário;85
+BA;SENEGAL;Residente;57
+BA;HONDURAS;Temporário;9
+BA;LITUÂNIA;Residente;4
+BA;BULGÁRIA;Residente;4
+BA;ROMÊNIA;Provisório;6
+BA;COSTA DO MARFIM;Residente;6
+BA;ALEMANHA;Temporário;75
+BA;JAMAICA;Residente;2
+BA;EGITO;Residente;24
+BA;ROMÊNIA;Residente;35
+BA;EL SALVADOR;Residente;15
+BA;PAQUISTÃO;Residente;12
+BA;ESPANHA;Temporário;27
+BA;URUGUAI;Temporário;16
+BA;ALBÂNIA;Residente;6
+BA;LETÔNIA;Temporário;1
+BA;FRANÇA;Provisório;5
+BA;FINLÂNDIA;Residente;25
+BA;QUÊNIA;Residente;11
+BA;PARAGUAI;Temporário;60
+BA;SÍRIA;Residente;36
+BA;COSTA RICA;Residente;14
+BA;LUXEMBURGO;Residente;21
+BA;IRÃ;Residente;17
+BA;ROMÊNIA;Temporário;3
+BA;JAPÃO;Temporário;10
+BA;IÊMEN;Residente;1
+BA;PORTO RICO;Residente;1
+BA;REPÚBLICA TCHECA;Residente;14
+BA;MADAGASCAR;Residente;4
+BA;ESLOVÁQUIA;Temporário;3
+BA;MOLDOVA;Residente;3
+BA;BANGLADESH;Residente;22
+BA;POLÔNIA;Temporário;4
+BA;PAÍSES BAIXOS;Temporário;12
+BA;APÁTRIDA;Residente;3
+BA;QUÊNIA;Provisório;1
+BA;MALI;Temporário;2
+BA;CORÉIA DO SUL;Temporário;9
+BA;PANAMÁ;Residente;18
+BA;SUÍCA;Provisório;7
+BA;ITÁLIA;Provisório;17
+BA;ESLOVÊNIA;Residente;15
+BA;GABÃO;Temporário;10
+BA;CAMARÕES;Temporário;8
+BA;PAQUISTÃO;Temporário;5
+BA;GUINÉ;Residente;3
+BA;AUSTRIA;Temporário;7
+BA;SÉRVIA;Residente;13
+BA;TRINIDAD E TOBAGO;Residente;4
+BA;BÉLGICA;Temporário;8
+BA;JAMAICA;Temporário;5
+BA;ETIÓPIA;Temporário;4
+BA;NORUEGA;Temporário;2
+BA;CANADÁ;Temporário;12
+BA;TUNÍSIA;Residente;10
+BA;SAN MARINO;Residente;2
+BA;ARGÉLIA;Residente;6
+BA;NICARÁGUA;Provisório;1
+BA;BOLÍVIA;Provisório;3
+BA;TURQUIA;Temporário;2
+BA;TOGO;Residente;10
+BA;GEÓRGIA;Residente;2
+BA;REPÚBLICA TCHECA;Temporário;1
+BA;UNIÃO SOVIÉTICA;Residente;2
+BA;HAITI;Temporário;57
+BA;HONG-KONG (R.A.E.);Residente;3
+BA;ESLOVÁQUIA;Residente;13
+BA;CAMARÕES;Residente;5
+BA;CHADE;Temporário;1
+BA;CINGAPURA;Residente;2
+BA;MALÁSIA;Residente;3
+BA;LITUÂNIA;Temporário;1
+BA;BURUNDI;Temporário;9
+BA;BELARUS;Residente;3
+BA;IRÃ;Temporário;2
+BA;COSTA DO MARFIM;Temporário;3
+BA;NEPAL;Residente;1
+BA;BURKINA FASO;Temporário;2
+BA;VENEZUELA;Provisório;41
+BA;EGITO;Temporário;1
+BA;MAURÍCIO;Residente;1
+BA;LÍBIA;Residente;1
+BA;REP. CENTRO AFRICANA;Residente;1
+BA;CROÁCIA;Temporário;2
+BA;ESTADOS UNIDOS;Provisório;6
+BA;UZBEQUISTÃO;Residente;3
+BA;FILIPINAS;Temporário;5
+BA;JORDÂNIA;Residente;4
+BA;MARROCOS;Provisório;2
+BA;GRANADA;Residente;1
+BA;GÂMBIA;Residente;2
+BA;TURQUIA;Provisório;1
+BA;NOVA ZELÂNDIA;Temporário;1
+BA;ESTÔNIA;Temporário;1
+BA;SUDÃO;Residente;3
+BA;QUÊNIA;Temporário;3
+BA;HUNGRIA;Temporário;1
+BA;CAZAQUISTÃO;Temporário;3
+BA;CAZAQUISTÃO;Residente;2
+BA;ESTÔNIA;Residente;3
+BA;RÚSSIA;Provisório;9
+BA;SURINAME;Residente;2
+BA;BURKINA FASO;Residente;1
+BA;TANZÂNIA;Residente;5
+BA;ESPANHA;Provisório;6
+BA;AFEGANISTÃO;Residente;16
+BA;BENIN;Provisório;2
+BA;TCHECOSLOVAQUIA;Residente;1
+BA;TAIWAN, PROVINCIA DA CHINA;Temporário;1
+BA;GUATEMALA;Temporário;4
+BA;ZÂMBIA;Residente;1
+BA;GUIANA;Residente;1
+BA;EGITO;Provisório;1
+BA;COLÔMBIA;Provisório;3
+BA;GRÉCIA;Provisório;1
+BA;ALEMANHA;Provisório;23
+BA;GUINÉ EQUATORIAL;Temporário;3
+BA;SUÉCIA;Temporário;4
+BA;ISLÂNDIA;Residente;1
+BA;UGANDA;Temporário;1
+BA;INDONÉSIA;Temporário;1
+BA;COSTA RICA;Temporário;3
+BA;BÓSNIA-HERZEGOVINA;Residente;1
+BA;LÍBANO;Temporário;2
+BA;CANADÁ;Provisório;1
+BA;ARMÊNIA;Residente;1
+BA;MÔNACO;Residente;1
+BA;FIJI, ILHAS;Temporário;1
+BA;TANZÂNIA;Temporário;1
+BA;VIETINA;Residente;1
+PB;VENEZUELA;Temporário;443
+PB;COLÔMBIA;Temporário;331
+PB;PORTUGAL;Residente;634
+PB;COLÔMBIA;Residente;394
+PB;PAÍSES BAIXOS;Residente;91
+PB;SUÍCA;Residente;80
+PB;URUGUAI;Residente;72
+PB;CONGO;Temporário;63
+PB;CHINA;Residente;124
+PB;PARAGUAI;Residente;26
+PB;ARGENTINA;Residente;380
+PB;NICARÁGUA;Residente;5
+PB;SUÉCIA;Residente;42
+PB;VENEZUELA;Residente;1017
+PB;INDIA;Residente;48
+PB;ESTADOS UNIDOS;Temporário;72
+PB;ALEMANHA;Residente;189
+PB;MOÇAMBIQUE;Temporário;16
+PB;PERU;Residente;96
+PB;CABO VERDE;Residente;11
+PB;ITÁLIA;Residente;378
+PB;GUINÉ BISSAU;Temporário;52
+PB;IRLANDA;Residente;25
+PB;ESPANHA;Residente;131
+PB;CUBA;Residente;128
+PB;ANGOLA;Temporário;40
+PB;CAMARÕES;Residente;3
+PB;COSTA DO MARFIM;Temporário;7
+PB;ESTADOS UNIDOS;Residente;277
+PB;CHILE;Residente;93
+PB;CUBA;Provisório;86
+PB;BOLÍVIA;Residente;68
+PB;CAMARÕES;Temporário;13
+PB;EGITO;Residente;9
+PB;FINLÂNDIA;Residente;8
+PB;NIGÉRIA;Temporário;11
+PB;PORTUGAL;Temporário;76
+PB;BANGLADESH;Temporário;1
+PB;FRANÇA;Residente;157
+PB;REINO UNIDO;Temporário;2
+PB;BÉLGICA;Temporário;2
+PB;ARGENTINA;Temporário;43
+PB;SAO TOMÉ E PRÍNCIPE;Residente;2
+PB;CANADÁ;Residente;42
+PB;HAITI;Temporário;9
+PB;HAITI;Provisório;2
+PB;CHILE;Temporário;22
+PB;REPÚBLICA DEMOCRÁTICA DO CONGO;Temporário;7
+PB;PALESTINA;Residente;1
+PB;GANA;Temporário;4
+PB;REINO UNIDO;Residente;94
+PB;CUBA;Temporário;11
+PB;EQUADOR;Residente;13
+PB;BÉLGICA;Residente;43
+PB;MARROCOS;Residente;16
+PB;POLÔNIA;Residente;10
+PB;AUSTRIA;Residente;11
+PB;GABÃO;Temporário;6
+PB;PANAMÁ;Residente;7
+PB;CABO VERDE;Temporário;14
+PB;ESLOVÁQUIA;Residente;3
+PB;BENIN;Residente;10
+PB;GUINÉ BISSAU;Provisório;1
+PB;FILIPINAS;Residente;8
+PB;RÚSSIA;Residente;39
+PB;CANADÁ;Temporário;3
+PB;SÍRIA;Temporário;2
+PB;ANGOLA;Residente;25
+PB;SAO TOMÉ E PRÍNCIPE;Temporário;4
+PB;VENEZUELA;Provisório;153
+PB;UCRÂNIA;Residente;4
+PB;REPÚBLICA DEMOCRÁTICA DO CONGO;Provisório;1
+PB;PAÍSES BAIXOS;Temporário;3
+PB;AFEGANISTÃO;Temporário;2
+PB;LUXEMBURGO;Residente;3
+PB;NOVA ZELÂNDIA;Residente;4
+PB;CONGO;Residente;5
+PB;EL SALVADOR;Residente;7
+PB;GUINÉ EQUATORIAL;Temporário;13
+PB;MÉXICO;Residente;27
+PB;NORUEGA;Residente;23
+PB;PERU;Temporário;27
+PB;SURINAME;Residente;3
+PB;KUAITE;Temporário;1
+PB;SENEGAL;Temporário;4
+PB;GUINÉ BISSAU;Residente;17
+PB;ESLOVÊNIA;Residente;3
+PB;GEÓRGIA;Residente;1
+PB;ALEMANHA;Temporário;8
+PB;GRÉCIA;Residente;6
+PB;CORÉIA DO SUL;Residente;14
+PB;TAILÂNDIA;Provisório;1
+PB;JAMAICA;Temporário;5
+PB;BOLÍVIA;Temporário;8
+PB;HONDURAS;Temporário;6
+PB;MARROCOS;Temporário;1
+PB;BENIN;Temporário;14
+PB;GUIANA;Temporário;1
+PB;ARGÉLIA;Residente;3
+PB;BOTSUANA;Temporário;1
+PB;GANA;Residente;5
+PB;TUNÍSIA;Residente;7
+PB;IRÃ;Residente;9
+PB;JAPÃO;Residente;23
+PB;PAQUISTÃO;Residente;2
+PB;LITUÂNIA;Residente;1
+PB;ESPANHA;Temporário;10
+PB;INDIA;Temporário;1
+PB;REPÚBLICA DEMOCRÁTICA DO CONGO;Residente;2
+PB;CHINA;Temporário;6
+PB;ISRAEL;Temporário;1
+PB;COSTA RICA;Residente;8
+PB;QUÊNIA;Temporário;2
+PB;BURKINA FASO;Temporário;3
+PB;TANZÂNIA;Temporário;1
+PB;CONGO;Provisório;4
+PB;ARÁBIA SAUDITA;Residente;1
+PB;PARAGUAI;Temporário;17
+PB;SENEGAL;Residente;12
+PB;JAMAICA;Residente;2
+PB;TURQUIA;Residente;8
+PB;MÉXICO;Temporário;11
+PB;COSTA RICA;Temporário;2
+SP;BOTSUANA;Temporário;3
+SP;REP. MONTENEGRO;Residente;3
+SP;ANTARTICO BRITANICO,TERRITORIO;Residente;1
+MG;VENEZUELA;Residente;7516
+MG;JAPÃO;Residente;1065
+MG;VENEZUELA;Provisório;659
+MG;HAITI;Residente;4349
+MG;VENEZUELA;Temporário;8714
+MG;ESTADOS UNIDOS;Temporário;231
+MG;ARGENTINA;Residente;2058
+MG;SENEGAL;Residente;134
+MG;COLÔMBIA;Residente;2137
+MG;AUSTRIA;Residente;131
+MG;TURQUIA;Residente;39
+MG;HAITI;Temporário;528
+MG;COLÔMBIA;Temporário;2199
+MG;CHILE;Residente;1027
+MG;FRANÇA;Residente;780
+MG;ESPANHA;Temporário;31
+MG;CUBA;Provisório;847
+MG;CABO VERDE;Temporário;76
+MG;PORTUGAL;Residente;3659
+MG;ESTADOS UNIDOS;Residente;1832
+MG;CHINA;Residente;1491
+MG;ITÁLIA;Residente;2506
+MG;PERU;Temporário;356
+MG;NOVA ZELÂNDIA;Residente;49
+MG;ESPANHA;Residente;919
+MG;BANGLADESH;Residente;143
+MG;ANGOLA;Temporário;202
+MG;SOMÁLIA;Provisório;1
+MG;BENIN;Temporário;63
+MG;CUBA;Residente;776
+MG;EQUADOR;Residente;181
+MG;EQUADOR;Temporário;161
+MG;INDIA;Residente;155
+MG;PERU;Residente;969
+MG;GUINÉ BISSAU;Temporário;88
+MG;ALEMANHA;Residente;1013
+MG;URUGUAI;Residente;523
+MG;BOLÍVIA;Temporário;594
+MG;AFRICA DO SUL;Residente;63
+MG;TUNÍSIA;Residente;28
+MG;SÍRIA;Residente;226
+MG;MÉXICO;Residente;221
+MG;BOLÍVIA;Residente;1141
+MG;GANA;Temporário;27
+MG;CHILE;Temporário;147
+MG;IRAQUE;Residente;21
+MG;HAITI;Provisório;10
+MG;IRLANDA;Residente;69
+MG;SÉRVIA;Residente;16
+MG;AFEGANISTÃO;Residente;70
+MG;LÍBANO;Residente;377
+MG;CANADÁ;Residente;196
+MG;GUINÉ EQUATORIAL;Temporário;25
+MG;FINLÂNDIA;Residente;26
+MG;ARÁBIA SAUDITA;Residente;3
+MG;TUNÍSIA;Provisório;30
+MG;QUÊNIA;Residente;14
+MG;AFEGANISTÃO;Temporário;49
+MG;PORTUGAL;Temporário;134
+MG;SUÉCIA;Residente;65
+MG;ITÁLIA;Temporário;84
+MG;PAÍSES BAIXOS;Residente;468
+MG;SUÍCA;Residente;273
+MG;EL SALVADOR;Residente;34
+MG;GÂMBIA;Residente;26
+MG;ANGOLA;Residente;255
+MG;MOÇAMBIQUE;Residente;81
+MG;REINO UNIDO;Residente;466
+MG;NORUEGA;Residente;42
+MG;PAQUISTÃO;Residente;33
+MG;CHINA;Temporário;250
+MG;SAO TOMÉ E PRÍNCIPE;Temporário;24
+MG;SAO TOMÉ E PRÍNCIPE;Provisório;1
+MG;IRÃ;Temporário;13
+MG;HUNGRIA;Residente;40
+MG;PARAGUAI;Temporário;80
+MG;BANGLADESH;Provisório;20
+MG;MOÇAMBIQUE;Temporário;292
+MG;NICARÁGUA;Residente;53
+MG;REPÚBLICA DEMOCRÁTICA DO CONGO;Temporário;25
+MG;TRINIDAD E TOBAGO;Residente;5
+MG;FRANÇA;Temporário;316
+MG;BENIN;Residente;34
+MG;CORÉIA DO SUL;Residente;133
+MG;VIETINA;Residente;4
+MG;BÉLGICA;Residente;219
+MG;QUÊNIA;Temporário;13
+MG;REP. DOMINICANA;Provisório;18
+MG;EGITO;Residente;59
+MG;GANA;Residente;20
+MG;REP. DOMINICANA;Temporário;12
+MG;RÚSSIA;Residente;103
+MG;NIGÉRIA;Residente;27
+MG;GUATEMALA;Residente;18
+MG;CONGO;Temporário;76
+MG;PANAMÁ;Temporário;76
+MG;CAMARÕES;Residente;27
+MG;PARAGUAI;Residente;283
+MG;LITUÂNIA;Residente;16
+MG;REP. DOMINICANA;Residente;44
+MG;ESPANHA;Provisório;4
+MG;MARROCOS;Provisório;23
+MG;FILIPINAS;Residente;84
+MG;CUBA;Temporário;83
+MG;UCRÂNIA;Residente;27
+MG;TAILÂNDIA;Residente;8
+MG;INDONÉSIA;Residente;37
+MG;ALEMANHA;Temporário;65
+MG;POLÔNIA;Residente;118
+MG;HONDURAS;Temporário;50
+MG;FIJI, ILHAS;Residente;4
+MG;ZIMBÁBUE;Residente;4
+MG;GUINÉ BISSAU;Residente;92
+MG;AUSTRÁLIA;Residente;136
+MG;MÉXICO;Temporário;91
+MG;GEÓRGIA;Residente;1
+MG;COSTA RICA;Temporário;26
+MG;REP. CENTRO AFRICANA;Temporário;2
+MG;SENEGAL;Temporário;18
+MG;ZÂMBIA;Temporário;4
+MG;GRÉCIA;Residente;74
+MG;JAPÃO;Temporário;49
+MG;BURKINA FASO;Residente;3
+MG;LUXEMBURGO;Residente;35
+MG;NIGÉRIA;Temporário;108
+MG;MARROCOS;Residente;68
+MG;CORÉIA DO SUL;Temporário;7
+MG;COSTA RICA;Residente;35
+MG;GABÃO;Temporário;26
+MG;AFRICA DO SUL;Temporário;19
+MG;ESLOVÁQUIA;Residente;24
+MG;APÁTRIDA;Residente;10
+MG;REPÚBLICA DEMOCRÁTICA DO CONGO;Residente;19
+MG;ARGÉLIA;Residente;15
+MG;JORDÂNIA;Residente;16
+MG;DINAMARCA;Residente;60
+MG;REPÚBLICA TCHECA;Temporário;6
+MG;ROMÊNIA;Residente;50
+MG;ZIMBÁBUE;Temporário;3
+MG;FILIPINAS;Temporário;17
+MG;PANAMÁ;Residente;47
+MG;TURQUIA;Provisório;5
+MG;COSTA DO MARFIM;Temporário;7
+MG;CROÁCIA;Residente;12
+MG;SUÍCA;Temporário;9
+MG;INDIA;Provisório;1
+MG;MALAVI;Temporário;1
+MG;CABO VERDE;Residente;29
+MG;CAMARÕES;Temporário;14
+MG;REPÚBLICA TCHECA;Residente;14
+MG;RÚSSIA;Temporário;20
+MG;BANGLADESH;Temporário;19
+MG;REPÚBLICA DEMOCRÁTICA DO CONGO;Provisório;2
+MG;UCRÂNIA;Temporário;20
+MG;ESTADOS UNIDOS;Provisório;4
+MG;ARGENTINA;Temporário;134
+MG;COLÔMBIA;Provisório;28
+MG;ISRAEL;Residente;47
+MG;IRÃ;Residente;37
+MG;REINO UNIDO;Temporário;16
+MG;ZÂMBIA;Residente;3
+MG;UGANDA;Temporário;3
+MG;ANGOLA;Provisório;3
+MG;NAMÍBIA;Residente;2
+MG;INDONÉSIA;Temporário;9
+MG;GUATEMALA;Temporário;7
+MG;MACEDÔNIA;Residente;1
+MG;TAIWAN, PROVINCIA DA CHINA;Residente;1
+MG;MOLDOVA;Residente;9
+MG;JAMAICA;Temporário;3
+MG;IRÃ;Provisório;8
+MG;EL SALVADOR;Temporário;5
+MG;SÉRVIA;Temporário;3
+MG;UGANDA;Residente;2
+MG;ARGÉLIA;Provisório;1
+MG;LÍBIA;Residente;32
+MG;AUSTRÁLIA;Temporário;15
+MG;HONDURAS;Residente;39
+MG;CONGO;Residente;37
+MG;PORTUGAL;Provisório;1
+MG;PAQUISTÃO;Temporário;44
+MG;TIMOR LESTE;Residente;5
+MG;JAMAICA;Residente;3
+MG;BULGÁRIA;Residente;6
+MG;UZBEQUISTÃO;Temporário;1
+MG;IRLANDA;Temporário;5
+MG;LETÔNIA;Residente;13
+MG;URUGUAI;Temporário;5
+MG;INDIA;Temporário;28
+MG;COSTA DO MARFIM;Residente;8
+MG;MALÁSIA;Residente;5
+MG;GABÃO;Residente;3
+MG;MALTA;Residente;3
+MG;NEPAL;Residente;3
+MG;UNIÃO SOVIÉTICA;Residente;5
+MG;LÍBANO;Provisório;4
+MG;CANADÁ;Temporário;8
+MG;SÍRIA;Temporário;8
+MG;ARMÊNIA;Residente;5
+MG;REINO UNIDO;Provisório;1
+MG;SUDÃO;Provisório;3
+MG;PALESTINA;Residente;18
+MG;GANA;Provisório;7
+MG;ARGÉLIA;Temporário;2
+MG;SAO TOMÉ E PRÍNCIPE;Residente;15
+MG;AUSTRIA;Temporário;10
+MG;BUTÃO;Residente;1
+MG;ETIÓPIA;Temporário;16
+MG;TCHECOSLOVAQUIA;Residente;6
+MG;SRI LANKA;Residente;3
+MG;TANZÂNIA;Residente;3
+MG;GUIANA;Residente;2
+MG;TOGO;Residente;6
+MG;BÉLGICA;Temporário;21
+MG;TUNÍSIA;Temporário;4
+MG;ETIÓPIA;Residente;1
+MG;BELARUS;Temporário;2
+MG;BURUNDI;Residente;1
+MG;PAÍSES BAIXOS;Temporário;13
+MG;QUÊNIA;Provisório;7
+MG;ISLÂNDIA;Temporário;1
+MG;PERU;Provisório;11
+MG;NORUEGA;Temporário;3
+MG;HUNGRIA;Temporário;2
+MG;PORTO RICO;Temporário;2
+MG;BENIN;Provisório;12
+MG;SERVIA E MONTENEGRO;Residente;24
+MG;BURKINA FASO;Temporário;3
+MG;ESTÔNIA;Residente;10
+MG;ALBÂNIA;Residente;10
+MG;TAIWAN, PROVINCIA DA CHINA;Temporário;3
+MG;ROMÊNIA;Temporário;8
+MG;CHINA;Provisório;5
+MG;SUÉCIA;Temporário;4
+MG;DINAMARCA;Temporário;7
+MG;SURINAME;Residente;3
+MG;PALESTINA;Provisório;3
+MG;BELARUS;Residente;4
+MG;ESLOVÁQUIA;Temporário;5
+MG;MALI;Temporário;3
+MG;GUINÉ BISSAU;Provisório;2
+MG;GUINÉ;Temporário;3
+MG;GUATEMALA;Provisório;1
+MG;POLÔNIA;Temporário;7
+MG;ANDORRA;Residente;1
+MG;CONGO;Provisório;1
+MG;UCRÂNIA;Provisório;2
+MG;MARROCOS;Temporário;8
+MG;IRÃ;Residente;1
+MG;KUAITE;Residente;2
+MG;MOÇAMBIQUE;Provisório;2
+MG;MACEDÔNIA;Temporário;1
+MG;SAMOA OCIDENTAL;Residente;1
+MG;PARAGUAI;Fronteiriço;1
+MG;PORTO RICO;Residente;2
+MG;MONGÓLIA;Residente;1
+MG;RÚSSIA;Provisório;3
+MG;MAURÍCIO;Temporário;1
+MG;IÊMEN;Residente;4
+MG;MADAGASCAR;Temporário;3
+MG;ITÁLIA;Provisório;1
+MG;SÍRIA;Provisório;1
+MG;EQUADOR;Provisório;1
+MG;FINLÂNDIA;Temporário;3
+MG;EMIRADOS ÁRABES;Residente;1
+MG;CINGAPURA;Residente;5
+MG;CROÁCIA;Temporário;14
+MG;GUAM;Residente;1
+MG;PAQUISTÃO;Provisório;6
+MG;NICARÁGUA;Temporário;4
+MG;ESLOVÊNIA;Residente;5
+MG;CORÉIA DO SUL;Provisório;1
+MG;BULGÁRIA;Temporário;4
+MG;SENEGAL;Provisório;8
+MG;NAMÍBIA;Temporário;1
+MG;MYANMAR;Residente;3
+MG;GUIANA FRANCESA;Residente;4
+MG;DOMINICA;Temporário;1
+PA;FRANÇA;Residente;388
+PA;COLÔMBIA;Temporário;940
+PA;ESTADOS UNIDOS;Residente;643
+PA;ITÁLIA;Residente;410
+PA;REINO UNIDO;Residente;121
+PA;ESTADOS UNIDOS;Temporário;86
+PA;JAPÃO;Residente;1793
+PA;SUÍCA;Residente;109
+PA;VENEZUELA;Temporário;1018
+PA;HAITI;Temporário;46
+PA;COLÔMBIA;Residente;1431
+PA;VENEZUELA;Provisório;250
+PA;PORTUGAL;Residente;1398
+PA;CUBA;Provisório;319
+PA;ESPANHA;Residente;181
+PA;CUBA;Residente;531
+PA;CHILE;Residente;108
+PA;TRINIDAD E TOBAGO;Residente;3
+PA;VENEZUELA;Residente;1827
+PA;FILIPINAS;Temporário;92
+PA;CHIPRE;Temporário;1
+PA;ANGOLA;Temporário;35
+PA;GUATEMALA;Residente;6
+PA;CORÉIA DO SUL;Residente;32
+PA;POLÔNIA;Residente;20
+PA;CHINA;Residente;506
+PA;ALEMANHA;Residente;164
+PA;PERU;Residente;452
+PA;IRÃ;Residente;11
+PA;INDONÉSIA;Residente;22
+PA;SÍRIA;Residente;29
+PA;PAÍSES BAIXOS;Residente;162
+PA;BENIN;Temporário;19
+PA;SENEGAL;Residente;88
+PA;MOÇAMBIQUE;Temporário;42
+PA;ARGENTINA;Residente;198
+PA;INDIA;Residente;50
+PA;EL SALVADOR;Residente;16
+PA;FRANÇA;Temporário;21
+PA;EGITO;Residente;13
+PA;NIGÉRIA;Residente;8
+PA;LÍBANO;Residente;104
+PA;COLÔMBIA;Provisório;20
+PA;CORÉIA DO SUL;Provisório;1
+PA;GUINÉ BISSAU;Temporário;10
+PA;LIBÉRIA;Residente;1
+PA;PARAGUAI;Temporário;31
+PA;SURINAME;Temporário;161
+PA;BÉLGICA;Residente;38
+PA;GUINÉ BISSAU;Residente;16
+PA;PORTUGAL;Temporário;33
+PA;SURINAME;Residente;84
+PA;CAMARÕES;Temporário;5
+PA;MÉXICO;Residente;46
+PA;NORUEGA;Temporário;20
+PA;PERU;Temporário;218
+PA;MALI;Temporário;1
+PA;URUGUAI;Residente;53
+PA;REINO UNIDO;Temporário;29
+PA;CANADÁ;Residente;78
+PA;INFNI;Residente;4
+PA;HONDURAS;Residente;9
+PA;RÚSSIA;Residente;15
+PA;PAQUISTÃO;Temporário;5
+PA;ARGENTINA;Temporário;30
+PA;FILIPINAS;Residente;19
+PA;PANAMÁ;Residente;15
+PA;GUIANA FRANCESA;Residente;51
+PA;SENEGAL;Provisório;3
+PA;HONDURAS;Temporário;46
+PA;JAMAICA;Residente;4
+PA;JAPÃO;Temporário;20
+PA;ITÁLIA;Temporário;45
+PA;SAO TOMÉ E PRÍNCIPE;Temporário;21
+PA;REPÚBLICA TCHECA;Residente;6
+PA;MÉXICO;Temporário;14
+PA;REPÚBLICA DEMOCRÁTICA DO CONGO;Residente;5
+PA;BURKINA FASO;Temporário;1
+PA;CHINA;Temporário;35
+PA;DINAMARCA;Temporário;3
+PA;REP. DOMINICANA;Residente;15
+PA;TAIWAN, PROVINCIA DA CHINA;Residente;2
+PA;CONGO;Temporário;11
+PA;COSTA RICA;Residente;14
+PA;PARAGUAI;Residente;65
+PA;GUATEMALA;Temporário;1
+PA;URUGUAI;Temporário;5
+PA;SUÉCIA;Residente;20
+PA;HAITI;Residente;38
+PA;EQUADOR;Temporário;28
+PA;ARGENTINA;Provisório;4
+PA;BOLÍVIA;Temporário;43
+PA;GÂMBIA;Provisório;1
+PA;RÚSSIA;Temporário;2
+PA;CABO VERDE;Residente;14
+PA;SAO TOMÉ E PRÍNCIPE;Residente;24
+PA;CHILE;Temporário;22
+PA;LIBÉRIA;Provisório;1
+PA;CABO VERDE;Temporário;19
+PA;AUSTRIA;Residente;16
+PA;NIGÉRIA;Temporário;12
+PA;BENIN;Residente;16
+PA;UCRÂNIA;Temporário;15
+PA;REP. DOMINICANA;Provisório;3
+PA;DINAMARCA;Residente;15
+PA;AUSTRÁLIA;Residente;20
+PA;POLÔNIA;Temporário;19
+PA;SENEGAL;Temporário;3
+PA;GRÉCIA;Residente;10
+PA;HUNGRIA;Residente;4
+PA;GUIANA;Temporário;4
+PA;BOLÍVIA;Residente;172
+PA;EQUADOR;Residente;29
+PA;BULGÁRIA;Temporário;18
+PA;NOVA ZELÂNDIA;Residente;7
+PA;MARROCOS;Provisório;13
+PA;PANAMÁ;Temporário;4
+PA;GABÃO;Residente;2
+PA;PAQUISTÃO;Residente;5
+PA;PAÍSES BAIXOS;Temporário;5
+PA;ANGOLA;Residente;27
+PA;GABÃO;Temporário;10
+PA;QUIRGUISTÃO;Temporário;2
+PA;MALTA;Residente;1
+PA;BANGLADESH;Residente;11
+PA;CROÁCIA;Temporário;23
+PA;GUINÉ;Provisório;3
+PA;ISRAEL;Residente;9
+PA;NICARÁGUA;Residente;11
+PA;CUBA;Temporário;21
+PA;FINLÂNDIA;Residente;5
+PA;EL SALVADOR;Temporário;12
+PA;CONGO;Residente;14
+PA;ESPANHA;Temporário;9
+PA;ROMÊNIA;Temporário;5
+PA;BÉLGICA;Temporário;2
+PA;MOÇAMBIQUE;Residente;15
+PA;AFRICA DO SUL;Temporário;20
+PA;PERU;Provisório;14
+PA;MADAGASCAR;Temporário;18
+PA;NORUEGA;Residente;15
+PA;JORDÂNIA;Residente;5
+PA;LÍBANO;Temporário;1
+PA;CABO VERDE;Provisório;1
+PA;GANA;Temporário;13
+PA;INDONÉSIA;Temporário;6
+PA;MARROCOS;Residente;20
+PA;BELIZE;Residente;1
+PA;IRLANDA;Residente;6
+PA;BENIN;Provisório;2
+PA;SANTA LÚCIA;Residente;4
+PA;ANTILHAS HOLÂNDESAS;Residente;2
+PA;ARGÉLIA;Residente;4
+PA;REP. CENTRO AFRICANA;Temporário;1
+PA;AFRICA DO SUL;Residente;7
+PA;GUIANA;Residente;5
+PA;MOLDOVA;Temporário;1
+PA;TUNÍSIA;Residente;4
+PA;ROMÊNIA;Residente;6
+PA;REPÚBLICA DEMOCRÁTICA DO CONGO;Temporário;4
+PA;PORTUGAL;Provisório;1
+PA;TURQUIA;Residente;6
+PA;EQUADOR;Provisório;1
+PA;LETÔNIA;Temporário;1
+PA;NICARÁGUA;Temporário;3
+PA;REP. DOMINICANA;Temporário;2
+PA;AUSTRIA;Temporário;4
+PA;CAMARÕES;Residente;5
+PA;CROÁCIA;Residente;1
+PA;SRI LANKA;Residente;1
+PA;ZIMBÁBUE;Temporário;4
+PA;QUÊNIA;Temporário;11
+PA;TOGO;Residente;4
+PA;BANGLADESH;Temporário;3
+PA;AUSTRÁLIA;Temporário;2
+PA;MOLDOVA;Residente;2
+PA;COSTA DO MARFIM;Temporário;1
+PA;SUÉCIA;Temporário;2
+PA;GUINÉ EQUATORIAL;Residente;1
+PA;TANZÂNIA;Residente;1
+PA;CAZAQUISTÃO;Residente;1
+PA;ANGOLA;Provisório;1
+PA;FRANÇA;Provisório;4
+PA;SAMOA AMERICANA;Temporário;1
+PA;ESTADOS ASSOC. DAS ANTILHAS;Residente;1
+PA;NIGÉRIA;Provisório;3
+PA;GRÉCIA;Temporário;3
+PA;SUÍCA;Temporário;1
+PA;TUNÍSIA;Provisório;3
+PA;GUINÉ;Residente;1
+PA;ZÂMBIA;Residente;1
+PA;GUINÉ EQUATORIAL;Temporário;3
+PA;RUANDA;Residente;2
+PA;TURQUIA;Temporário;3
+PA;EGITO;Temporário;1
+PA;COSTA DO MARFIM;Residente;1
+PA;TCHECOSLOVAQUIA;Residente;2
+PA;MALÁSIA;Temporário;2
+PA;ANTÍGUA;Temporário;1
+PA;BULGÁRIA;Residente;3
+PA;CANADÁ;Temporário;11
+PA;MOÇAMBIQUE;Provisório;2
+PA;HAITI;Provisório;1
+PA;MAURÍCIO;Temporário;2
+PA;BURUNDI;Temporário;1
+PA;TAILÂNDIA;Residente;1
+PA;BURUNDI;Residente;1
+PA;ALEMANHA;Temporário;4
+PA;UCRÂNIA;Residente;3
+PA;COSTA RICA;Temporário;2
+PA;TUNÍSIA;Temporário;1
+PA;INDIA;Temporário;7
+PA;QUÊNIA;Residente;1
+PA;CONGO;Provisório;2
+PA;NEPAL;Temporário;1
+PA;SAMOA OCIDENTAL;Temporário;1
+PA;CINGAPURA;Residente;1
+PA;GUIANA;Provisório;2
+PA;ESLOVÁQUIA;Residente;3
+PA;MÉXICO;Provisório;1
+PA;MALÁSIA;Residente;1
+PA;VIETINA;Residente;1
+PA;NAMÍBIA;Residente;1
+PA;ESLOVÁQUIA;Temporário;2
+SP;LÍBIA;Provisório;1
+PR;ESLOVÊNIA;Temporário;1
+PR;GÂMBIA;Residente;13
+PR;JAMAICA;Temporário;6
+PR;IÊMEN;Provisório;3
+PR;IUGUSLAVIA;Residente;1
+PR;JAMAICA;Residente;1
+PR;DINAMARCA;Temporário;5
+PR;MOLDOVA;Residente;3
+PR;INDIA;Provisório;1
+PR;MAURÍCIO;Residente;2
+PR;ZÂMBIA;Temporário;1
+PR;EGITO;Temporário;6
+PR;MOÇAMBIQUE;Provisório;2
+GO;CUBA;Provisório;1411
+GO;VENEZUELA;Residente;4944
+GO;VENEZUELA;Temporário;4236
+GO;COLÔMBIA;Temporário;498
+GO;LÍBANO;Residente;255
+GO;COLÔMBIA;Residente;871
+GO;PAQUISTÃO;Residente;30
+GO;ESPANHA;Residente;701
+GO;HAITI;Residente;1667
+GO;PARAGUAI;Residente;137
+GO;ALEMANHA;Residente;238
+GO;ITÁLIA;Residente;555
+GO;MARROCOS;Provisório;26
+GO;BENIN;Provisório;6
+GO;ESTADOS UNIDOS;Residente;1010
+GO;REINO UNIDO;Residente;181
+GO;LUXEMBURGO;Residente;3
+GO;GANA;Residente;10
+GO;PERU;Residente;443
+GO;AFEGANISTÃO;Residente;20
+GO;PORTUGAL;Residente;1361
+GO;DINAMARCA;Residente;11
+GO;JAPÃO;Residente;258
+GO;CHINA;Residente;294
+GO;PAÍSES BAIXOS;Residente;122
+GO;CANADÁ;Residente;77
+GO;ANGOLA;Provisório;7
+GO;LÍBIA;Residente;57
+GO;PERU;Temporário;95
+GO;BOLÍVIA;Residente;395
+GO;SUÍCA;Residente;231
+GO;CORÉIA DO SUL;Residente;28
+GO;URUGUAI;Residente;131
+GO;AUSTRÁLIA;Residente;32
+GO;CUBA;Residente;285
+GO;REP. DOMINICANA;Provisório;10
+GO;FRANÇA;Residente;206
+GO;REP. DOMINICANA;Residente;19
+GO;MARROCOS;Residente;40
+GO;LITUÂNIA;Residente;13
+GO;ARGENTINA;Residente;377
+GO;HAITI;Temporário;158
+GO;ESTADOS UNIDOS;Temporário;79
+GO;REPÚBLICA TCHECA;Residente;7
+GO;MOÇAMBIQUE;Temporário;39
+GO;URUGUAI;Temporário;14
+GO;GRÉCIA;Residente;17
+GO;SUÍCA;Temporário;11
+GO;BOLÍVIA;Temporário;113
+GO;SÍRIA;Residente;113
+GO;CHINA;Temporário;61
+GO;EQUADOR;Residente;37
+GO;NICARÁGUA;Residente;15
+GO;CHILE;Residente;171
+GO;VENEZUELA;Provisório;282
+GO;BÉLGICA;Residente;89
+GO;GUIANA;Residente;2
+GO;RÚSSIA;Residente;34
+GO;GUINÉ BISSAU;Residente;82
+GO;UCRÂNIA;Residente;12
+GO;POLÔNIA;Residente;63
+GO;AUSTRIA;Residente;46
+GO;ANGOLA;Residente;68
+GO;NIGÉRIA;Residente;24
+GO;FILIPINAS;Temporário;5
+GO;MÉXICO;Residente;80
+GO;IRLANDA;Residente;37
+GO;TURQUIA;Residente;16
+GO;MÉXICO;Temporário;17
+GO;PORTUGAL;Temporário;78
+GO;LÍBANO;Provisório;10
+GO;COSTA RICA;Temporário;3
+GO;INDIA;Residente;29
+GO;IRÃ;Residente;10
+GO;NICARÁGUA;Temporário;1
+GO;SURINAME;Residente;4
+GO;ARGENTINA;Temporário;27
+GO;NIGÉRIA;Temporário;15
+GO;AFEGANISTÃO;Temporário;37
+GO;AUSTRIA;Temporário;1
+GO;GUATEMALA;Residente;11
+GO;JORDÂNIA;Residente;48
+GO;GUINÉ BISSAU;Temporário;139
+GO;PARAGUAI;Temporário;26
+GO;ANGOLA;Temporário;72
+GO;NORUEGA;Residente;18
+GO;BANGLADESH;Residente;8
+GO;SURINAME;Temporário;9
+GO;HONDURAS;Residente;18
+GO;EGITO;Residente;28
+GO;ISRAEL;Provisório;5
+GO;SÉRVIA;Residente;5
+GO;PORTUGAL;Provisório;1
+GO;CABO VERDE;Residente;7
+GO;FRANÇA;Temporário;11
+GO;MOÇAMBIQUE;Residente;17
+GO;SENEGAL;Residente;181
+GO;EQUADOR;Temporário;22
+GO;HUNGRIA;Residente;12
+GO;BULGÁRIA;Residente;5
+GO;PANAMÁ;Residente;8
+GO;CUBA;Temporário;7
+GO;CABO VERDE;Temporário;8
+GO;EL SALVADOR;Residente;19
+GO;MACAU (R.A.E.);Residente;1
+GO;REINO UNIDO;Temporário;5
+GO;GUIANA FRANCESA;Residente;3
+GO;GUIANA;Temporário;3
+GO;COLÔMBIA;Provisório;21
+GO;GEÓRGIA;Residente;1
+GO;IRÃ;Residente;1
+GO;NEPAL;Residente;1
+GO;REPÚBLICA DEMOCRÁTICA DO CONGO;Temporário;2
+GO;PALESTINA;Residente;15
+GO;CONGO;Residente;4
+GO;INDONÉSIA;Residente;8
+GO;ARGÉLIA;Residente;7
+GO;ISLÂNDIA;Residente;1
+GO;SENEGAL;Provisório;7
+GO;MOLDOVA;Residente;2
+GO;FINLÂNDIA;Residente;9
+GO;ROMÊNIA;Residente;25
+GO;APÁTRIDA;Residente;7
+GO;CANADÁ;Temporário;1
+GO;EQUADOR;Provisório;2
+GO;COSTA RICA;Residente;6
+GO;ITÁLIA;Temporário;12
+GO;GUINÉ;Residente;12
+GO;LETÔNIA;Residente;10
+GO;TCHECOSLOVAQUIA;Residente;4
+GO;ARÁBIA SAUDITA;Provisório;1
+GO;ZIMBÁBUE;Residente;1
+GO;SERVIA E MONTENEGRO;Residente;4
+GO;GÂMBIA;Residente;3
+GO;JAPÃO;Temporário;2
+GO;SAO TOMÉ E PRÍNCIPE;Temporário;2
+GO;BENIN;Residente;8
+GO;TUNÍSIA;Residente;7
+GO;SUÉCIA;Residente;13
+GO;CHADE;Residente;3
+GO;CINGAPURA;Residente;1
+GO;SUDÃO;Residente;6
+GO;HONDURAS;Provisório;1
+GO;QUÊNIA;Residente;5
+GO;ETIÓPIA;Temporário;2
+GO;CHINA;Provisório;1
+GO;BELARUS;Residente;1
+GO;MALÁSIA;Residente;3
+GO;BENIN;Temporário;13
+GO;CHILE;Temporário;15
+GO;HONDURAS;Temporário;4
+GO;UCRÂNIA;Temporário;3
+GO;BANGLADESH;Provisório;4
+GO;ESLOVÁQUIA;Residente;6
+GO;TAIWAN, PROVINCIA DA CHINA;Residente;8
+GO;LÍBANO;Temporário;1
+GO;PERU;Provisório;2
+GO;MÉXICO;Provisório;2
+GO;AFRICA DO SUL;Temporário;6
+GO;AFRICA DO SUL;Residente;9
+GO;BOLÍVIA;Provisório;2
+GO;ESPANHA;Temporário;4
+GO;ESTÔNIA;Residente;3
+GO;COSTA DO MARFIM;Residente;3
+GO;FILIPINAS;Residente;35
+GO;HONG-KONG (R.A.E.);Residente;2
+GO;SAO TOMÉ E PRÍNCIPE;Residente;3
+GO;TOGO;Temporário;3
+GO;TAIWAN, PROVINCIA DA CHINA;Provisório;5
+GO;UZBEQUISTÃO;Residente;1
+GO;SENEGAL;Temporário;9
+GO;MALAVI;Residente;1
+GO;ESLOVÊNIA;Residente;5
+GO;CAMARÕES;Residente;5
+GO;TOGO;Residente;5
+GO;PANAMÁ;Temporário;1
+GO;IRAQUE;Residente;19
+GO;MAURÍCIO;Residente;2
+GO;NOVA ZELÂNDIA;Residente;12
+GO;MALI;Residente;2
+GO;CONGO;Temporário;11
+GO;MYANMAR;Temporário;2
+GO;GUINÉ;Provisório;1
+GO;ISRAEL;Residente;6
+GO;RÚSSIA;Temporário;1
+GO;URUGUAI;Provisório;1
+GO;ALEMANHA;Temporário;9
+GO;IRÃ;Provisório;1
+GO;ALBÂNIA;Residente;1
+GO;SRI LANKA;Residente;2
+GO;COSTA DO MARFIM;Temporário;2
+GO;ETIÓPIA;Residente;1
+GO;CROÁCIA;Residente;2
+GO;AFRICA DO SUL;Provisório;1
+GO;TAILÂNDIA;Residente;2
+GO;IÊMEN;Residente;1
+GO;HAITI;Provisório;3
+GO;BANGLADESH;Temporário;10
+GO;GABÃO;Residente;1
+GO;REPÚBLICA DEMOCRÁTICA DO CONGO;Residente;1
+GO;GRANADA;Residente;1
+GO;SERRA LEOA;Temporário;1
+GO;TOGO;Provisório;3
+GO;NAMÍBIA;Temporário;1
+GO;JAMAICA;Temporário;1
+DF;VENEZUELA;Residente;6069
+DF;HAITI;Residente;764
+DF;BOLÍVIA;Temporário;91
+DF;CUBA;Provisório;1403
+DF;PORTUGAL;Residente;1088
+DF;ESTADOS UNIDOS;Residente;1067
+DF;URUGUAI;Residente;234
+DF;SUÍCA;Residente;96
+DF;CUBA;Residente;671
+DF;NIGÉRIA;Residente;173
+DF;GRÉCIA;Residente;52
+DF;BOLÍVIA;Residente;337
+DF;VENEZUELA;Temporário;2665
+DF;REINO UNIDO;Residente;273
+DF;GUINÉ;Residente;13
+DF;IRÃ;Residente;64
+DF;CAMARÕES;Residente;77
+DF;CHINA;Residente;601
+DF;PERU;Residente;750
+DF;ESPANHA;Residente;499
+DF;VIETINA;Residente;8
+DF;APÁTRIDA;Residente;4
+DF;INDIA;Residente;84
+DF;PERU;Temporário;172
+DF;JAPÃO;Residente;493
+DF;PAÍSES BAIXOS;Residente;171
+DF;VENEZUELA;Provisório;219
+DF;ARGENTINA;Temporário;20
+DF;COLÔMBIA;Temporário;946
+DF;COLÔMBIA;Residente;1590
+DF;PAQUISTÃO;Residente;356
+DF;CHILE;Residente;418
+DF;EQUADOR;Residente;144
+DF;ITÁLIA;Residente;479
+DF;PARAGUAI;Temporário;112
+DF;MÉXICO;Residente;156
+DF;GUINÉ BISSAU;Residente;58
+DF;JAPÃO;Temporário;6
+DF;FILIPINAS;Residente;82
+DF;POLÔNIA;Residente;87
+DF;SÍRIA;Residente;190
+DF;FRANÇA;Residente;490
+DF;SUÉCIA;Residente;43
+DF;BANGLADESH;Provisório;54
+DF;JORDÂNIA;Residente;108
+DF;CORÉIA DO SUL;Residente;137
+DF;LÍBANO;Residente;250
+DF;ARGENTINA;Residente;858
+DF;SENEGAL;Residente;95
+DF;PORTUGAL;Temporário;38
+DF;ESTADOS UNIDOS;Temporário;141
+DF;PALESTINA;Residente;71
+DF;HONDURAS;Residente;29
+DF;ISRAEL;Residente;46
+DF;AUSTRÁLIA;Residente;71
+DF;PARAGUAI;Residente;265
+DF;BANGLADESH;Residente;282
+DF;GANA;Residente;320
+DF;PAQUISTÃO;Provisório;55
+DF;RÚSSIA;Residente;101
+DF;EGITO;Residente;65
+DF;ALEMANHA;Residente;352
+DF;AFEGANISTÃO;Temporário;6
+DF;RÚSSIA;Temporário;15
+DF;UCRÂNIA;Residente;69
+DF;BÉLGICA;Residente;77
+DF;REINO UNIDO;Temporário;26
+DF;TURQUIA;Temporário;45
+DF;FRANÇA;Temporário;30
+DF;IRLANDA;Residente;43
+DF;CABO VERDE;Residente;20
+DF;INDIA;Provisório;13
+DF;AFEGANISTÃO;Residente;47
+DF;BURKINA FASO;Residente;6
+DF;FILIPINAS;Provisório;35
+DF;EQUADOR;Temporário;44
+DF;ITÁLIA;Temporário;25
+DF;CABO VERDE;Temporário;4
+DF;REP. DOMINICANA;Residente;29
+DF;COSTA DO MARFIM;Residente;32
+DF;AUSTRIA;Residente;47
+DF;CHINA;Temporário;30
+DF;QUÊNIA;Provisório;6
+DF;ANGOLA;Temporário;51
+DF;PAQUISTÃO;Temporário;8
+DF;LÍBIA;Residente;129
+DF;NORUEGA;Residente;27
+DF;ANGOLA;Residente;104
+DF;FILIPINAS;Temporário;33
+DF;CHILE;Temporário;39
+DF;MÉXICO;Temporário;28
+DF;NEPAL;Residente;7
+DF;MARROCOS;Residente;64
+DF;CANADÁ;Residente;173
+DF;TURQUIA;Residente;47
+DF;SUDÃO;Residente;30
+DF;HAITI;Temporário;80
+DF;GANA;Provisório;85
+DF;REP. CENTRO AFRICANA;Provisório;1
+DF;COSTA RICA;Residente;24
+DF;CROÁCIA;Residente;4
+DF;REPÚBLICA DEMOCRÁTICA DO CONGO;Residente;30
+DF;GUATEMALA;Residente;21
+DF;EGITO;Provisório;4
+DF;ESLOVÊNIA;Residente;8
+DF;NICARÁGUA;Residente;21
+DF;AFRICA DO SUL;Residente;28
+DF;TOGO;Temporário;2
+DF;MARROCOS;Provisório;21
+DF;SERVIA E MONTENEGRO;Residente;6
+DF;ANGOLA;Provisório;6
+DF;TAILÂNDIA;Residente;7
+DF;FRANÇA;Provisório;3
+DF;EL SALVADOR;Residente;38
+DF;BULGÁRIA;Residente;11
+DF;ROMÊNIA;Residente;24
+DF;GUIANA FRANCESA;Residente;10
+DF;RÚSSIA;Provisório;8
+DF;ARGÉLIA;Residente;22
+DF;MOÇAMBIQUE;Temporário;54
+DF;GABÃO;Residente;17
+DF;NIGÉRIA;Temporário;16
+DF;PALESTINA;Provisório;5
+DF;GUINÉ;Provisório;2
+DF;BANGLADESH;Temporário;20
+DF;BENIN;Temporário;18
+DF;MARROCOS;Temporário;1
+DF;MÉXICO;Provisório;8
+DF;TOGO;Provisório;9
+DF;NOVA ZELÂNDIA;Residente;31
+DF;SÍRIA;Provisório;13
+DF;LÍBANO;Provisório;17
+DF;AFRICA DO SUL;Temporário;6
+DF;CAZAQUISTÃO;Residente;7
+DF;REPÚBLICA DEMOCRÁTICA DO CONGO;Temporário;8
+DF;SOMÁLIA;Provisório;2
+DF;IRAQUE;Provisório;1
+DF;GABÃO;Temporário;11
+DF;INDIA;Temporário;25
+DF;GANA;Temporário;11
+DF;SRI LANKA;Residente;3
+DF;GUINÉ BISSAU;Temporário;28
+DF;TOGO;Residente;25
+DF;SRI LANKA;Provisório;1
+DF;PANAMÁ;Residente;21
+DF;ARMÊNIA;Provisório;1
+DF;BAHAMA,IS;Residente;1
+DF;REPÚBLICA TCHECA;Residente;14
+DF;COLÔMBIA;Provisório;31
+DF;ARÁBIA SAUDITA;Residente;5
+DF;NIGÉRIA;Provisório;9
+DF;LITUÂNIA;Residente;6
+DF;HUNGRIA;Residente;19
+DF;IRAQUE;Residente;26
+DF;CANADÁ;Temporário;10
+DF;TUNÍSIA;Residente;22
+DF;UGANDA;Residente;6
+DF;ZIMBÁBUE;Residente;3
+DF;DINAMARCA;Residente;28
+DF;ALBÂNIA;Residente;2
+DF;MOÇAMBIQUE;Residente;38
+DF;FINLÂNDIA;Residente;13
+DF;CONGO;Residente;31
+DF;BENIN;Provisório;6
+DF;SUÍCA;Temporário;2
+DF;BURUNDI;Temporário;1
+DF;CONGO;Provisório;3
+DF;LETÔNIA;Residente;4
+DF;TURQUIA;Provisório;9
+DF;CAMARÕES;Provisório;6
+DF;MALÁSIA;Residente;10
+DF;HONDURAS;Temporário;6
+DF;ESPANHA;Temporário;11
+DF;COSTA DO MARFIM;Provisório;4
+DF;CUBA;Temporário;23
+DF;CONGO;Temporário;12
+DF;ISRAEL;Provisório;7
+DF;IRÃ;Provisório;5
+DF;ALEMANHA;Temporário;7
+DF;AFRICA DO SUL;Provisório;8
+DF;INDONÉSIA;Residente;15
+DF;TRINIDAD E TOBAGO;Residente;7
+DF;BAREINE;Provisório;1
+DF;REPÚBLICA DEMOCRÁTICA DO CONGO;Provisório;14
+DF;DINAMARCA;Temporário;9
+DF;SUÉCIA;Provisório;1
+DF;CORÉIA DO SUL;Temporário;6
+DF;JAMAICA;Residente;3
+DF;JORDÂNIA;Provisório;2
+DF;SAO TOMÉ E PRÍNCIPE;Residente;5
+DF;LUXEMBURGO;Residente;3
+DF;QUÊNIA;Temporário;7
+DF;HAITI;Provisório;21
+DF;SÍRIA;Temporário;10
+DF;SENEGAL;Provisório;4
+DF;GUATEMALA;Temporário;6
+DF;PAÍSES BAIXOS;Provisório;3
+DF;ARGÉLIA;Temporário;3
+DF;ARMÊNIA;Temporário;3
+DF;COSTA DO MARFIM;Temporário;7
+DF;SURINAME;Residente;3
+DF;MAURITÂNIA;Provisório;8
+DF;BURUNDI;Residente;1
+DF;TANZÂNIA;Provisório;1
+DF;SENEGAL;Temporário;8
+DF;SÉRVIA;Residente;10
+DF;CAMARÕES;Temporário;7
+DF;ITÁLIA;Provisório;1
+DF;GÂMBIA;Residente;3
+DF;INDONÉSIA;Temporário;3
+DF;SAO TOMÉ E PRÍNCIPE;Temporário;1
+DF;TADJIQUISTÃO;Residente;1
+DF;GUIANA;Residente;8
+DF;GUINÉ BISSAU;Provisório;4
+DF;MAURITÂNIA;Residente;3
+DF;EQUADOR;Provisório;9
+DF;PERU;Provisório;11
+DF;ESLOVÁQUIA;Residente;8
+DF;NORUEGA;Temporário;1
+DF;QUÊNIA;Residente;7
+DF;BENIN;Residente;17
+DF;HONG-KONG (R.A.E.);Residente;4
+DF;NICARÁGUA;Temporário;1
+DF;ESTADOS UNIDOS;Provisório;2
+DF;SUDÃO;Temporário;1
+DF;URUGUAI;Temporário;3
+DF;BÓSNIA-HERZEGOVINA;Residente;2
+DF;UCRÂNIA;Temporário;4
+DF;BOTSUANA;Provisório;1
+DF;TANZÂNIA;Residente;4
+DF;EMIRADOS ÁRABES;Residente;2
+DF;COSTA RICA;Provisório;1
+DF;IRÃ;Temporário;11
+DF;AZERBAIJÃO;Residente;1
+DF;COSTA RICA;Temporário;3
+DF;NOVA ZELÂNDIA;Temporário;4
+DF;PORTO RICO;Temporário;1
+DF;POLÔNIA;Temporário;3
+DF;ETIÓPIA;Temporário;2
+DF;ROMÊNIA;Temporário;1
+DF;LÍBIA;Provisório;2
+DF;eritréia;Residente;1
+DF;CAZAQUISTÃO;Provisório;1
+DF;UCRÂNIA;Provisório;1
+DF;NICARÁGUA;Provisório;2
+DF;TRINIDAD E TOBAGO;Provisório;1
+DF;HONG-KONG (R.A.E.);Provisório;1
+DF;BURKINA FASO;Provisório;1
+DF;BOTSUANA;Residente;2
+DF;BURUNDI;Provisório;1
+DF;TUNÍSIA;Provisório;4
+DF;MYANMAR;Residente;1
+DF;DOMINICA;Residente;3
+DF;REP. MONTENEGRO;Residente;1
+DF;BARBADOS;Temporário;1
+DF;LITUÂNIA;Temporário;1
+DF;ARMÊNIA;Residente;3
+DF;PANAMÁ;Temporário;1
+DF;TCHECOSLOVAQUIA;Residente;3
+DF;GUIANA;Temporário;3
+DF;LÍBANO;Temporário;1
+DF;GUINÉ EQUATORIAL;Temporário;4
+DF;MALI;Residente;4
+DF;JAMAICA;Temporário;2
+DF;BARBADOS;Provisório;1
+DF;SURINAME;Temporário;2
+DF;SURINAME;Provisório;2
+DF;REP. DOMINICANA;Temporário;3
+DF;URUGUAI;Provisório;1
+DF;ESTÔNIA;Residente;2
+DF;REP. CENTRO AFRICANA;Residente;2
+DF;MADAGASCAR;Temporário;1
+DF;BELARUS;Residente;5
+DF;CROÁCIA;Temporário;2
+DF;TANZÂNIA;Temporário;1
+DF;SERRA LEOA;Provisório;1
+DF;SANTA LÚCIA;Residente;1
+DF;REP. DOMINICANA;Provisório;4
+DF;MAURÍCIO;Residente;1
+DF;ESPANHA;Provisório;4
+DF;MOLDOVA;Residente;3
+DF;RUANDA;Residente;1
+DF;UGANDA;Provisório;1
+DF;CAZAQUISTÃO;Temporário;2
+DF;VIETINA;Temporário;2
+DF;GABÃO;Provisório;1
+DF;MACEDÔNIA;Temporário;1
+DF;ISLÂNDIA;Residente;1
+DF;AUSTRIA;Temporário;1
+DF;UZBEQUISTÃO;Residente;1
+DF;EL SALVADOR;Provisório;1
+DF;EL SALVADOR;Temporário;2
+DF;BÉLGICA;Temporário;2
+DF;HUNGRIA;Temporário;1
+DF;IÊMEN;Residente;2
+DF;HONDURAS;Provisório;1
+DF;NAMÍBIA;Residente;1
+DF;CORÉIA DO SUL;Provisório;1
+DF;ARGENTINA;Provisório;2
+DF;MACEDÔNIA;Residente;1
+DF;AFEGANISTÃO;Provisório;1
+DF;MONGÓLIA;Residente;1
+DF;REPÚBLICA TCHECA;Temporário;1
+DF;MALI;Provisório;1
+DF;ZÂMBIA;Residente;1
+DF;AUSTRÁLIA;Temporário;1
+DF;SERRA LEOA;Residente;1
+DF;REINO UNIDO;Provisório;1
+DF;PAÍSES BAIXOS;Temporário;1
+DF;NÍGER;Provisório;1
+MG;BURUNDI;Temporário;2
+MG;BÓSNIA-HERZEGOVINA;Temporário;1
+MG;MAURITÂNIA;Provisório;7
+MG;TOGO;Temporário;4
+MG;ANTÍGUA;Residente;1
+MG;MACAU (R.A.E.);Residente;1
+MG;LÍBANO;Temporário;2
+MG;TANZÂNIA;Temporário;1
+MG;GUIANA;Temporário;1
+MG;ISLÂNDIA;Residente;2
+MG;BELIZE;Temporário;1
+MG;DOMINICA;Residente;2
+MG;MAURÍCIO;Residente;2
+MG;MAURITÂNIA;Residente;2
+MG;TOGO;Provisório;3
+MG;POLINÉSIA FRANCESA;Residente;1
+SP;GEÓRGIA;Temporário;3
+SC;JAPÃO;Residente;317
+SC;VENEZUELA;Temporário;53510
+SC;HAITI;Temporário;3243
+SC;HAITI;Residente;26290
+SC;ARGENTINA;Residente;20827
+SC;EQUADOR;Residente;183
+SC;ARGENTINA;Temporário;3323
+SC;COLÔMBIA;Residente;1821
+SC;VENEZUELA;Residente;51050
+SC;URUGUAI;Residente;3876
+SC;CUBA;Residente;1394
+SC;VENEZUELA;Provisório;2476
+SC;PERU;Residente;1100
+SC;ISRAEL;Residente;93
+SC;PARAGUAI;Residente;1563
+SC;COLÔMBIA;Temporário;1218
+SC;CHILE;Temporário;553
+SC;PORTUGAL;Residente;1680
+SC;EQUADOR;Temporário;158
+SC;CUBA;Provisório;8277
+SC;CHILE;Residente;1286
+SC;ESTADOS UNIDOS;Residente;1047
+SC;REINO UNIDO;Residente;440
+SC;RÚSSIA;Provisório;55
+SC;CHINA;Residente;743
+SC;BOLÍVIA;Residente;538
+SC;PERU;Temporário;470
+SC;GANA;Residente;447
+SC;ITÁLIA;Residente;1115
+SC;ALEMANHA;Residente;1699
+SC;RÚSSIA;Residente;1524
+SC;REP. DOMINICANA;Provisório;170
+SC;PARAGUAI;Temporário;530
+SC;MÉXICO;Residente;170
+SC;LÍBANO;Residente;275
+SC;AUSTRIA;Residente;131
+SC;ESPANHA;Residente;573
+SC;INDIA;Temporário;10
+SC;ANGOLA;Temporário;482
+SC;CUBA;Temporário;101
+SC;CANADÁ;Temporário;15
+SC;ALEMANHA;Temporário;155
+SC;ESTADOS UNIDOS;Temporário;134
+SC;LITUÂNIA;Temporário;2
+SC;GUINÉ EQUATORIAL;Temporário;6
+SC;GUINÉ BISSAU;Temporário;234
+SC;SUÍCA;Residente;205
+SC;MOÇAMBIQUE;Residente;31
+SC;SÉRVIA;Residente;14
+SC;FRANÇA;Residente;425
+SC;BOLÍVIA;Provisório;23
+SC;BÉLGICA;Residente;80
+SC;MARROCOS;Residente;145
+SC;PORTUGAL;Temporário;106
+SC;TURQUIA;Residente;98
+SC;INDONÉSIA;Residente;9
+SC;PERU;Provisório;31
+SC;SENEGAL;Temporário;28
+SC;POLÔNIA;Residente;137
+SC;SÍRIA;Residente;308
+SC;NIGÉRIA;Residente;41
+SC;PAÍSES BAIXOS;Residente;189
+SC;EL SALVADOR;Residente;28
+SC;CORÉIA DO SUL;Residente;175
+SC;ARGÉLIA;Residente;16
+SC;ALBÂNIA;Residente;9
+SC;CHINA;Temporário;122
+SC;JORDÂNIA;Residente;113
+SC;CORÉIA DO SUL;Temporário;2
+SC;MONGÓLIA;Residente;4
+SC;BOLÍVIA;Temporário;196
+SC;HAITI;Provisório;117
+SC;GRÉCIA;Residente;39
+SC;ANGOLA;Residente;234
+SC;REP. DOMINICANA;Residente;214
+SC;BELARUS;Residente;47
+SC;COLÔMBIA;Provisório;175
+SC;HUNGRIA;Residente;27
+SC;INDIA;Residente;73
+SC;MYANMAR;Residente;3
+SC;EQUADOR;Provisório;28
+SC;EGITO;Residente;173
+SC;LÍBANO;Provisório;11
+SC;DOMINICA;Provisório;4
+SC;BENIN;Residente;26
+SC;FILIPINAS;Temporário;9
+SC;CAZAQUISTÃO;Residente;24
+SC;TUNÍSIA;Provisório;35
+SC;ROMÊNIA;Residente;48
+SC;CABO VERDE;Temporário;29
+SC;COSTA RICA;Temporário;6
+SC;CANADÁ;Residente;148
+SC;SENEGAL;Residente;285
+SC;PAQUISTÃO;Residente;73
+SC;LITUÂNIA;Residente;15
+SC;COSTA RICA;Residente;25
+SC;MÉXICO;Temporário;31
+SC;UCRÂNIA;Residente;85
+SC;NORUEGA;Temporário;19
+SC;FILIPINAS;Residente;136
+SC;SERVIA E MONTENEGRO;Residente;20
+SC;MALÁSIA;Residente;4
+SC;GUINÉ BISSAU;Residente;106
+SC;PAÍSES BAIXOS;Temporário;23
+SC;HONDURAS;Residente;14
+SC;GUATEMALA;Residente;19
+SC;ARÁBIA SAUDITA;Residente;7
+SC;TANZÂNIA;Provisório;3
+SC;ARGENTINA;Provisório;54
+SC;GANA;Temporário;4
+SC;ARMÊNIA;Residente;6
+SC;MOÇAMBIQUE;Temporário;58
+SC;REP. DOMINICANA;Temporário;13
+SC;QUÊNIA;Residente;13
+SC;MARROCOS;Provisório;74
+SC;PANAMÁ;Residente;16
+SC;ITÁLIA;Temporário;34
+SC;BULGÁRIA;Residente;16
+SC;ARMÊNIA;Provisório;2
+SC;EGITO;Provisório;10
+SC;IRÃ;Residente;143
+SC;SUÉCIA;Residente;61
+SC;TAIWAN, PROVINCIA DA CHINA;Residente;8
+SC;BÉLGICA;Temporário;16
+SC;MALÁSIA;Temporário;2
+SC;NOVA ZELÂNDIA;Residente;32
+SC;REINO UNIDO;Temporário;46
+SC;FINLÂNDIA;Residente;18
+SC;HONDURAS;Temporário;11
+SC;AUSTRÁLIA;Residente;74
+SC;IRLANDA;Residente;46
+SC;BENIN;Temporário;10
+SC;ROMÊNIA;Provisório;2
+SC;AFRICA DO SUL;Residente;33
+SC;TUNÍSIA;Residente;41
+SC;QUIRGUISTÃO;Residente;7
+SC;MACEDÔNIA;Residente;5
+SC;CAMARÕES;Residente;6
+SC;CROÁCIA;Residente;7
+SC;CAZAQUISTÃO;Provisório;7
+SC;IUGUSLAVIA;Residente;3
+SC;FRANÇA;Temporário;59
+SC;REPÚBLICA DEMOCRÁTICA DO CONGO;Temporário;4
+SC;ESLOVÁQUIA;Residente;10
+SC;IRAQUE;Residente;29
+SC;GUINÉ EQUATORIAL;Residente;2
+SC;NICARÁGUA;Residente;12
+SC;GUIANA;Residente;6
+SC;CABO VERDE;Residente;24
+SC;POLÔNIA;Temporário;5
+SC;BANGLADESH;Residente;83
+SC;CONGO;Provisório;18
+SC;PALESTINA;Residente;81
+SC;NICARÁGUA;Provisório;3
+SC;SUÍCA;Temporário;5
+SC;INDIA;Provisório;4
+SC;CONGO;Temporário;36
+SC;ESPANHA;Temporário;23
+SC;CONGO;Residente;18
+SC;JAPÃO;Temporário;2
+SC;REPÚBLICA TCHECA;Residente;23
+SC;UNIÃO SOVIÉTICA;Residente;4
+SC;ESTADOS UNIDOS;Provisório;10
+SC;AFEGANISTÃO;Temporário;10
+SC;TRINIDAD E TOBAGO;Residente;4
+SC;DINAMARCA;Temporário;7
+SC;MOLDOVA;Residente;5
+SC;SERRA LEOA;Residente;40
+SC;GÂMBIA;Residente;8
+SC;APÁTRIDA;Residente;16
+SC;GANA;Provisório;153
+SC;TOGO;Residente;157
+SC;URUGUAI;Temporário;50
+SC;SAMOA OCIDENTAL;Residente;2
+SC;SRI LANKA;Temporário;1
+SC;GUIANA FRANCESA;Residente;6
+SC;SENEGAL;Provisório;3
+SC;PARAGUAI;Provisório;17
+SC;ITÁLIA;Provisório;2
+SC;DINAMARCA;Residente;28
+SC;RÚSSIA;Temporário;106
+SC;SAO TOMÉ E PRÍNCIPE;Residente;5
+SC;UGANDA;Temporário;2
+SC;MYANMAR;Temporário;1
+SC;REPÚBLICA DEMOCRÁTICA DO CONGO;Residente;13
+SC;UCRÂNIA;Temporário;36
+SC;MÉXICO;Provisório;3
+SC;COSTA DO MARFIM;Provisório;2
+SC;ESPANHA;Provisório;4
+SC;KUAITE;Residente;2
+SC;NORUEGA;Residente;40
+SC;COSTA RICA;Provisório;4
+SC;PANAMÁ;Temporário;5
+SC;ALEMANHA;Provisório;4
+SC;ESTÔNIA;Residente;6
+SC;NAMÍBIA;Residente;2
+SC;FRANÇA;Provisório;1
+SC;GUIANA;Provisório;3
+SC;EL SALVADOR;Temporário;2
+SC;IÊMEN;Residente;59
+SC;ARMÊNIA;Temporário;2
+SC;ISRAEL;Provisório;1
+SC;GRÉCIA;Temporário;3
+SC;AUSTRIA;Temporário;3
+SC;PALESTINA;Provisório;5
+SC;TANZÂNIA;Residente;4
+SC;BANGLADESH;Temporário;10
+SC;FIJI, ILHAS;Residente;1
+SC;SUÉCIA;Temporário;10
+SC;TAILÂNDIA;Residente;6
+SC;LUXEMBURGO;Residente;3
+SC;GABÃO;Temporário;11
+SC;SAO TOMÉ E PRÍNCIPE;Temporário;6
+SC;JAPÃO;Provisório;1
+MS;COLÔMBIA;Residente;352
+MS;VENEZUELA;Residente;6890
+MS;EQUADOR;Provisório;14
+MS;BOLÍVIA;Temporário;1656
+MS;VENEZUELA;Temporário;7621
+MS;PARAGUAI;Residente;7620
+MS;CORÉIA DO SUL;Residente;86
+MS;BOLÍVIA;Residente;2595
+MS;PARAGUAI;Temporário;3679
+MS;PORTUGAL;Residente;543
+MS;ITÁLIA;Residente;168
+MS;CUBA;Provisório;329
+MS;JAPÃO;Residente;699
+MS;FRANÇA;Residente;62
+MS;VENEZUELA;Provisório;675
+MS;CHILE;Temporário;37
+MS;HAITI;Residente;1594
+MS;ANGOLA;Temporário;74
+MS;ESTADOS UNIDOS;Residente;162
+MS;ESPANHA;Residente;154
+MS;BÉLGICA;Residente;13
+MS;COLÔMBIA;Provisório;87
+MS;SÍRIA;Residente;58
+MS;SUÍCA;Residente;30
+MS;PERU;Residente;206
+MS;CHILE;Residente;85
+MS;CHINA;Residente;437
+MS;LÍBANO;Residente;286
+MS;ALEMANHA;Residente;125
+MS;GUIANA;Residente;3
+MS;COLÔMBIA;Temporário;297
+MS;INDIA;Temporário;4
+MS;BOLÍVIA;Provisório;16
+MS;ARGENTINA;Residente;302
+MS;PAÍSES BAIXOS;Residente;59
+MS;PAQUISTÃO;Residente;27
+MS;PERU;Temporário;84
+MS;APÁTRIDA;Residente;8
+MS;EQUADOR;Residente;37
+MS;REINO UNIDO;Residente;47
+MS;GUINÉ BISSAU;Temporário;53
+MS;SAO TOMÉ E PRÍNCIPE;Temporário;5
+MS;FILIPINAS;Residente;20
+MS;CUBA;Residente;144
+MS;HAITI;Temporário;456
+MS;EQUADOR;Temporário;28
+MS;REP. DOMINICANA;Residente;20
+MS;ARGENTINA;Temporário;15
+MS;MOÇAMBIQUE;Temporário;66
+MS;HUNGRIA;Residente;3
+MS;BELARUS;Residente;2
+MS;PANAMÁ;Residente;7
+MS;URUGUAI;Residente;97
+MS;ITÁLIA;Temporário;6
+MS;UNIÃO SOVIÉTICA;Residente;2
+MS;ALEMANHA;Temporário;8
+MS;INDIA;Residente;24
+MS;TURQUIA;Residente;2
+MS;ANGOLA;Residente;37
+MS;SENEGAL;Residente;26
+MS;PANAMÁ;Temporário;3
+MS;GUATEMALA;Residente;6
+MS;AUSTRIA;Temporário;5
+MS;TUNÍSIA;Residente;4
+MS;TANZÂNIA;Temporário;2
+MS;CHINA;Temporário;35
+MS;CHILE;Provisório;6
+MS;JORDÂNIA;Residente;41
+MS;GUINÉ BISSAU;Residente;27
+MS;IRLANDA;Residente;6
+MS;NÍGER;Residente;1
+MS;PALESTINA;Residente;7
+MS;BANGLADESH;Provisório;2
+MS;UCRÂNIA;Residente;6
+MS;EGITO;Residente;18
+MS;PORTUGAL;Temporário;18
+MS;IÊMEN;Residente;17
+MS;PERU;Provisório;18
+MS;REP. DOMINICANA;Provisório;23
+MS;HAITI;Provisório;9
+MS;MALÁSIA;Residente;14
+MS;FINLÂNDIA;Temporário;24
+MS;MÉXICO;Residente;13
+MS;ETIÓPIA;Temporário;3
+MS;POLÔNIA;Residente;22
+MS;PARAGUAI;Fronteiriço;260
+MS;CABO VERDE;Temporário;20
+MS;GUATEMALA;Provisório;6
+MS;ARGÉLIA;Residente;7
+MS;ESTADOS UNIDOS;Temporário;7
+MS;ESPANHA;Temporário;6
+MS;NIGÉRIA;Residente;12
+MS;CANADÁ;Residente;13
+MS;BANGLADESH;Residente;44
+MS;SUÉCIA;Temporário;9
+MS;NIGÉRIA;Temporário;9
+MS;MÉXICO;Temporário;5
+MS;MARROCOS;Residente;16
+MS;PAQUISTÃO;Temporário;6
+MS;AUSTRÁLIA;Residente;11
+MS;QUÊNIA;Temporário;4
+MS;COSTA RICA;Temporário;1
+MS;MOÇAMBIQUE;Residente;7
+MS;PORTUGAL;Provisório;1
+MS;RÚSSIA;Residente;12
+MS;BURUNDI;Temporário;2
+MS;SÍRIA;Temporário;3
+MS;HONDURAS;Provisório;1
+MS;AZERBAIJÃO;Residente;2
+MS;GUINÉ;Residente;10
+MS;ISRAEL;Residente;2
+MS;HONDURAS;Residente;6
+MS;SERVIA E MONTENEGRO;Residente;7
+MS;AUSTRIA;Residente;9
+MS;BULGÁRIA;Residente;4
+MS;TOGO;Residente;6
+MS;CABO VERDE;Residente;8
+MS;REPÚBLICA TCHECA;Residente;4
+MS;COSTA RICA;Residente;6
+MS;NICARÁGUA;Residente;2
+MS;GRÉCIA;Residente;8
+MS;REPÚBLICA DEMOCRÁTICA DO CONGO;Temporário;1
+MS;IUGUSLAVIA;Residente;2
+MS;SUÍCA;Temporário;1
+MS;EL SALVADOR;Residente;6
+MS;IRÃ;Temporário;3
+MS;RÚSSIA;Temporário;5
+MS;NOVA ZELÂNDIA;Residente;5
+MS;PARAGUAI;Provisório;5
+MS;GANA;Temporário;2
+MS;CONGO;Temporário;4
+MS;CONGO;Residente;2
+MS;MAURÍCIO;Residente;1
+MS;REPÚBLICA TCHECA;Temporário;1
+MS;FILIPINAS;Provisório;1
+MS;LUXEMBURGO;Temporário;1
+MS;ROMÊNIA;Residente;9
+MS;ARGENTINA;Provisório;2
+MS;IRÃ;Residente;14
+MS;CORÉIA DO SUL;Temporário;2
+MS;MALI;Residente;2
+MS;TAIWAN, PROVINCIA DA CHINA;Residente;19
+MS;SUÉCIA;Residente;3
+MS;SOMÁLIA;Provisório;1
+MS;URUGUAI;Temporário;2
+MS;VIETINA;Residente;2
+MS;CINGAPURA;Residente;2
+MS;SAO TOMÉ E PRÍNCIPE;Residente;4
+MS;GABÃO;Temporário;5
+MS;RUANDA;Residente;1
+MS;PAQUISTÃO;Provisório;3
+MS;HONDURAS;Temporário;4
+MS;CUBA;Temporário;28
+MS;TUNÍSIA;Provisório;3
+MS;REINO UNIDO;Temporário;1
+MS;NIGÉRIA;Provisório;2
+MS;AFRICA DO SUL;Residente;2
+MS;LETÔNIA;Residente;2
+MS;LÍBANO;Provisório;4
+MS;PALESTINA;Temporário;1
+MS;MARROCOS;Provisório;4
+MS;ALEMANHA;Provisório;1
+MS;CAMARÕES;Provisório;1
+MS;JAPÃO;Temporário;2
+MS;DINAMARCA;Residente;3
+MS;LUXEMBURGO;Residente;1
+MS;IRAQUE;Residente;4
+MS;IÊMEN;Temporário;1
+MS;FRANÇA;Temporário;3
+MS;INDONÉSIA;Residente;4
+MS;LITUÂNIA;Residente;5
+MS;ESTADOS UNIDOS;Provisório;1
+MS;ARÁBIA SAUDITA;Residente;2
+MS;CAMARÕES;Residente;2
+BA;CINGAPURA;Temporário;1
+BA;ISRAEL;Provisório;5
+BA;ESLOVÁQUIA;Provisório;1
+BA;URUGUAI;Provisório;1
+BA;REINO UNIDO;Provisório;2
+BA;PARAGUAI;Provisório;1
+BA;ESLOVÊNIA;Temporário;1
+BA;POLÔNIA;Provisório;1
+BA;MÉXICO;Provisório;2
+BA;ISRAEL;Temporário;2
+BA;ESLOVÊNIA;Provisório;1
+BA;SEYCHELLES;Residente;1
+BA;BÉLGICA;Provisório;1
+BA;SÍRIA;Provisório;1
+BA;BELARUS;Temporário;2
+GO;SUÉCIA;Temporário;73
+GO;TANZÂNIA;Residente;20
+GO;ESPANHA;Provisório;1
+GO;INDONÉSIA;Temporário;2
+GO;INDIA;Temporário;2
+GO;ANTILHAS HOLÂNDESAS;Provisório;1
+GO;CANADÁ;Provisório;1
+GO;REP. DOMINICANA;Temporário;2
+GO;SUDÃO;Provisório;4
+GO;TUNÍSIA;Provisório;2
+GO;MACEDÔNIA;Temporário;1
+GO;HUNGRIA;Temporário;1
+GO;UGANDA;Residente;1
+GO;FINLÂNDIA;Temporário;1
+GO;SÍRIA;Temporário;1
+GO;CHIPRE;Residente;1
+GO;BÉLGICA;Temporário;2
+GO;BOTSUANA;Residente;1
+MA;ARGENTINA;Residente;174
+MA;VENEZUELA;Residente;409
+MA;COLÔMBIA;Temporário;761
+MA;VENEZUELA;Provisório;67
+MA;PORTUGAL;Temporário;15
+MA;VENEZUELA;Temporário;263
+MA;ANGOLA;Temporário;57
+MA;COLÔMBIA;Residente;1007
+MA;JAMAICA;Residente;3
+MA;BOLÍVIA;Residente;111
+MA;ITÁLIA;Residente;342
+MA;DINAMARCA;Residente;6
+MA;CHINA;Residente;252
+MA;VIETINA;Temporário;1
+MA;PORTUGAL;Residente;449
+MA;JAPÃO;Residente;70
+MA;ALEMANHA;Residente;155
+MA;FRANÇA;Temporário;13
+MA;PERU;Temporário;23
+MA;ESPANHA;Residente;124
+MA;NIGÉRIA;Residente;7
+MA;CUBA;Residente;292
+MA;ESTADOS UNIDOS;Residente;168
+MA;MOÇAMBIQUE;Residente;10
+MA;ITÁLIA;Temporário;6
+MA;SUÉCIA;Residente;8
+MA;PARAGUAI;Residente;48
+MA;PERU;Residente;146
+MA;FRANÇA;Residente;111
+MA;SAO TOMÉ E PRÍNCIPE;Residente;2
+MA;CHILE;Residente;61
+MA;SUÍCA;Residente;53
+MA;ARGENTINA;Temporário;14
+MA;REP. DOMINICANA;Residente;13
+MA;URUGUAI;Residente;39
+MA;MÉXICO;Residente;20
+MA;GUINÉ BISSAU;Temporário;11
+MA;MÉXICO;Temporário;9
+MA;CUBA;Temporário;38
+MA;GUIANA FRANCESA;Residente;8
+MA;REINO UNIDO;Residente;42
+MA;CHINA;Temporário;49
+MA;HAITI;Residente;8
+MA;HONDURAS;Residente;5
+MA;EQUADOR;Temporário;15
+MA;AUSTRIA;Temporário;1
+MA;PAÍSES BAIXOS;Residente;48
+MA;RÚSSIA;Residente;11
+MA;SUÍCA;Temporário;1
+MA;SENEGAL;Residente;58
+MA;AUSTRÁLIA;Residente;6
+MA;GUIANA;Temporário;1
+MA;ALEMANHA;Temporário;12
+MA;BÉLGICA;Residente;19
+MA;EGITO;Residente;5
+MA;CUBA;Provisório;120
+MA;AUSTRIA;Residente;11
+MA;LÍBANO;Residente;32
+MA;GUINÉ BISSAU;Residente;13
+MA;FINLÂNDIA;Residente;3
+MA;CANADÁ;Temporário;4
+MA;NICARÁGUA;Temporário;1
+MA;CANADÁ;Residente;65
+MA;INDONÉSIA;Residente;5
+MA;REINO UNIDO;Temporário;2
+MA;BOLÍVIA;Temporário;23
+MA;DINAMARCA;Temporário;2
+MA;QUÊNIA;Residente;3
+MA;APÁTRIDA;Residente;1
+MA;COSTA RICA;Temporário;1
+MA;IRLANDA;Residente;6
+MA;ANGOLA;Residente;28
+MA;GANA;Residente;2
+MA;INDIA;Residente;8
+MA;BANGLADESH;Residente;2
+MA;HONDURAS;Temporário;2
+MA;GRÉCIA;Residente;9
+MA;CABO VERDE;Residente;5
+MA;TOGO;Temporário;1
+MA;COLÔMBIA;Provisório;2
+MA;CHILE;Temporário;8
+MA;MOÇAMBIQUE;Temporário;6
+MA;EQUADOR;Residente;14
+MA;GANA;Temporário;1
+MA;PANAMÁ;Residente;4
+MA;ESPANHA;Temporário;3
+MA;SURINAME;Temporário;1
+MA;ROMÊNIA;Temporário;1
+MA;LUXEMBURGO;Residente;1
+MA;CABO VERDE;Temporário;9
+MA;TURQUIA;Residente;8
+MA;CONGO;Temporário;7
+MA;FILIPINAS;Temporário;4
+MA;EL SALVADOR;Residente;10
+MA;NORUEGA;Temporário;1
+MA;POLÔNIA;Temporário;1
+MA;ARGENTINA;Provisório;1
+MA;PAQUISTÃO;Residente;6
+MA;CAMARÕES;Residente;4
+MA;GUINÉ BISSAU;Provisório;1
+MA;POLÔNIA;Residente;9
+MA;BENIN;Residente;2
+MA;ESTADOS UNIDOS;Temporário;6
+MA;MARROCOS;Residente;7
+MA;MACAU (R.A.E.);Residente;1
+MA;GUIANA;Residente;2
+MA;UCRÂNIA;Residente;1
+MA;GUINÉ EQUATORIAL;Temporário;1
+MA;MARROCOS;Provisório;1
+MA;LIECHTENSTEIN;Residente;1
+MA;COSTA RICA;Residente;6
+MA;CORÉIA DO SUL;Residente;10
+MA;FILIPINAS;Residente;1
+MA;PARAGUAI;Temporário;5
+MA;HUNGRIA;Residente;2
+MA;SURINAME;Residente;5
+MA;TUNÍSIA;Residente;5
+MA;QUÊNIA;Temporário;1
+MA;GRÉCIA;Temporário;1
+MA;ESLOVÁQUIA;Temporário;1
+MA;REP. DOMINICANA;Temporário;1
+MA;CONGO;Residente;2
+MA;JORDÂNIA;Residente;1
+MA;CROÁCIA;Residente;1
+MA;NORUEGA;Residente;3
+MA;SUÉCIA;Temporário;1
+MA;NIGÉRIA;Provisório;1
+MA;HAITI;Provisório;1
+MA;ROMÊNIA;Residente;2
+MA;SÉRVIA;Residente;1
+MA;LETÔNIA;Residente;1
+MA;PORTUGAL;Provisório;1
+MA;NICARÁGUA;Residente;5
+MA;ARGÉLIA;Residente;3
+MA;ESLOVÊNIA;Residente;1
+MA;JAMAICA;Temporário;1
+MA;EQUADOR;Provisório;2
+MA;MOLDOVA;Residente;1
+MA;GUINÉ;Residente;1
+MA;RUANDA;Residente;1
+MA;MASCATE;Residente;1
+MA;REP. DOMINICANA;Provisório;2
+MA;NIGÉRIA;Temporário;1
+MA;ESPANHA;Provisório;1
+MA;SÍRIA;Residente;12
+MA;BENIN;Temporário;1
+MA;REPÚBLICA TCHECA;Residente;1
+MA;PAQUISTÃO;Provisório;1
+MA;REPÚBLICA DEMOCRÁTICA DO CONGO;Temporário;2
+MA;eritréia;Residente;1
+MA;AFRICA DO SUL;Residente;1
+MA;GABÃO;Temporário;1
+MA;NOVA ZELÂNDIA;Residente;1
+MA;MADAGASCAR;Residente;1
+MA;SERRA LEOA;Residente;1
+MA;RÚSSIA;Temporário;1
+MA;FINLÂNDIA;Temporário;1
+MA;IRÃ;Residente;2
+RJ;CHADE;Temporário;2
+RJ;HONG-KONG (R.A.E.);Temporário;1
+RJ;CANADÁ;Provisório;1
+RJ;ZÂMBIA;Temporário;1
+RJ;IRAQUE;Temporário;1
+RJ;NACIONALIDADE INDEFINIDA;Residente;1
+RJ;REP. MONTENEGRO;Residente;2
+RJ;OMÃ, SULTANATO DE;Temporário;1
+RJ;GRANADA;Temporário;1
+PR;SRI LANKA;Residente;1
+PR;SOMÁLIA;Residente;2
+MS;BENIN;Residente;1
+MS;GUIANA FRANCESA;Provisório;2
+MS;MALTA;Residente;3
+MS;TCHECOSLOVAQUIA;Residente;1
+MS;DINAMARCA;Temporário;1
+MS;CONGO;Provisório;2
+MS;BENIN;Temporário;4
+MS;PAÍSES BAIXOS;Provisório;1
+MS;TAILÂNDIA;Residente;1
+MS;SUDÃO;Residente;4
+MS;AFEGANISTÃO;Residente;1
+MS;TAIWAN, PROVINCIA DA CHINA;Temporário;3
+MS;AUSTRÁLIA;Temporário;1
+MS;SENEGAL;Temporário;7
+MS;FINLÂNDIA;Residente;2
+MS;GUINÉ EQUATORIAL;Temporário;1
+MS;IRÃ;Provisório;1
+MS;EGITO;Temporário;1
+MS;BOLÍVIA;Fronteiriço;95
+MS;GÂMBIA;Residente;1
+MS;ESLOVÊNIA;Residente;1
+MT;VENEZUELA;Temporário;9905
+MT;BOLÍVIA;Residente;1813
+MT;HAITI;Residente;4330
+MT;VENEZUELA;Residente;10544
+MT;CUBA;Provisório;913
+MT;FRANÇA;Residente;86
+MT;COLÔMBIA;Temporário;251
+MT;MOÇAMBIQUE;Temporário;14
+MT;PANAMÁ;Residente;6
+MT;BOLÍVIA;Provisório;81
+MT;ITÁLIA;Residente;199
+MT;CHINA;Residente;80
+MT;BOLÍVIA;Temporário;1059
+MT;HAITI;Temporário;478
+MT;COLÔMBIA;Residente;410
+MT;PARAGUAI;Temporário;172
+MT;REP. DOMINICANA;Provisório;60
+MT;PERU;Residente;258
+MT;GUIANA FRANCESA;Residente;7
+MT;PORTUGAL;Residente;454
+MT;CUBA;Residente;207
+MT;ESTADOS UNIDOS;Residente;280
+MT;COLÔMBIA;Provisório;104
+MT;LÍBANO;Residente;107
+MT;VENEZUELA;Provisório;866
+MT;ESPANHA;Provisório;1
+MT;ESPANHA;Residente;150
+MT;REINO UNIDO;Residente;53
+MT;JAPÃO;Residente;177
+MT;CABO VERDE;Residente;7
+MT;PARAGUAI;Provisório;5
+MT;TUNÍSIA;Residente;8
+MT;BÉLGICA;Temporário;5
+MT;BOLÍVIA;Fronteiriço;35
+MT;PARAGUAI;Residente;566
+MT;SUDÃO;Residente;17
+MT;URUGUAI;Residente;64
+MT;EQUADOR;Residente;36
+MT;ARGENTINA;Residente;225
+MT;INDIA;Residente;23
+MT;PERU;Temporário;94
+MT;PORTUGAL;Temporário;27
+MT;PERU;Provisório;21
+MT;MÉXICO;Temporário;13
+MT;SENEGAL;Residente;68
+MT;BÉLGICA;Residente;17
+MT;ARGENTINA;Temporário;56
+MT;CHILE;Residente;88
+MT;ANGOLA;Temporário;19
+MT;GUINÉ BISSAU;Temporário;15
+MT;ANGOLA;Residente;17
+MT;TRINIDAD E TOBAGO;Residente;1
+MT;NIGÉRIA;Residente;3
+MT;CANADÁ;Residente;28
+MT;ESTÔNIA;Residente;2
+MT;MÉXICO;Residente;22
+MT;POLÔNIA;Residente;16
+MT;EQUADOR;Provisório;22
+MT;AUSTRIA;Residente;14
+MT;PAÍSES BAIXOS;Residente;27
+MT;UCRÂNIA;Residente;3
+MT;NICARÁGUA;Temporário;3
+MT;GUATEMALA;Residente;2
+MT;CHILE;Temporário;22
+MT;REP. DOMINICANA;Residente;20
+MT;MADAGASCAR;Residente;3
+MT;ESTADOS UNIDOS;Temporário;57
+MT;ISRAEL;Residente;2
+MT;CHINA;Temporário;13
+MT;ARGENTINA;Provisório;14
+MT;GUINÉ BISSAU;Residente;11
+MT;EQUADOR;Temporário;19
+MT;ALEMANHA;Residente;99
+MT;IRLANDA;Residente;6
+MT;CORÉIA DO SUL;Residente;22
+MT;GANA;Residente;4
+MT;SUÍCA;Residente;28
+MT;MARROCOS;Residente;15
+MT;FINLÂNDIA;Residente;2
+MT;TIMOR LESTE;Residente;1
+MT;EGITO;Residente;15
+MT;MARROCOS;Provisório;13
+MT;HUNGRIA;Residente;4
+MT;GUINÉ;Temporário;4
+MT;EL SALVADOR;Residente;11
+MT;AUSTRÁLIA;Residente;8
+MT;SÍRIA;Residente;9
+MT;HUNGRIA;Temporário;1
+MT;FRANÇA;Temporário;4
+MT;BANGLADESH;Residente;2
+MT;JORDÂNIA;Residente;20
+MT;DOMINICA;Provisório;7
+MT;RÚSSIA;Residente;9
+MT;ROMÊNIA;Temporário;2
+MT;IRÃ;Residente;8
+MT;MAURITÂNIA;Residente;1
+MT;REPÚBLICA DEMOCRÁTICA DO CONGO;Temporário;2
+MT;BANGLADESH;Temporário;2
+MT;FILIPINAS;Residente;9
+MT;BURKINA FASO;Residente;6
+MT;SUÍCA;Provisório;1
+MT;FILIPINAS;Provisório;8
+MT;MOÇAMBIQUE;Residente;7
+MT;REPÚBLICA DEMOCRÁTICA DO CONGO;Residente;3
+MT;CONGO;Provisório;4
+MT;HAITI;Provisório;8
+MT;TRINIDAD E TOBAGO;Provisório;1
+MT;REP. DOMINICANA;Temporário;5
+MT;URUGUAI;Provisório;5
+MT;BÉLGICA;Provisório;1
+MT;PANAMÁ;Temporário;4
+MT;GUINÉ;Residente;16
+MT;CUBA;Temporário;17
+MT;ESPANHA;Temporário;3
+MT;GRÉCIA;Residente;2
+MT;TOGO;Provisório;2
+MT;REPÚBLICA DEMOCRÁTICA DO CONGO;Provisório;3
+MT;MÉXICO;Provisório;2
+MT;GUIANA;Residente;3
+MT;HONDURAS;Residente;4
+MT;TURQUIA;Residente;5
+MT;PALESTINA;Residente;5
+MT;DINAMARCA;Residente;3
+MT;CHILE;Provisório;12
+MT;COSTA DO MARFIM;Temporário;1
+MT;GUINÉ BISSAU;Provisório;2
+MT;PAQUISTÃO;Residente;2
+MT;INDIA;Provisório;2
+MT;GUINÉ;Provisório;5
+MT;HONDURAS;Temporário;3
+MT;IÊMEN;Residente;1
+MT;URUGUAI;Temporário;2
+MT;ARGÉLIA;Provisório;1
+MT;AFRICA DO SUL;Provisório;2
+MT;GUIANA FRANCESA;Provisório;2
+MT;MALÁSIA;Temporário;2
+MT;SUÉCIA;Residente;2
+MT;APÁTRIDA;Residente;25
+MT;COSTA RICA;Residente;2
+MT;NORUEGA;Residente;3
+MT;PAQUISTÃO;Temporário;2
+MT;ROMÊNIA;Residente;8
+MT;AFRICA DO SUL;Residente;3
+MT;ITÁLIA;Provisório;1
+MT;ARGÉLIA;Residente;3
+MT;SERVIA E MONTENEGRO;Residente;2
+MT;LITUÂNIA;Residente;2
+MT;VATICANO;Temporário;1
+MT;IRAQUE;Residente;4
+MT;AUSTRÁLIA;Temporário;2
+MT;COSTA RICA;Provisório;1
+MT;CORÉIA DO SUL;Temporário;5
+MT;CABO VERDE;Provisório;2
+MT;MAURITÂNIA;Provisório;1
+MT;FRANÇA;Provisório;1
+MT;ITÁLIA;Temporário;19
+MT;SENEGAL;Temporário;1
+MT;TUNÍSIA;Provisório;7
+MT;RÚSSIA;Temporário;2
+MT;FILIPINAS;Temporário;1
+MT;INDIA;Temporário;3
+MT;ALEMANHA;Temporário;8
+MT;JORDÂNIA;Provisório;3
+MT;SAMOA OCIDENTAL;Temporário;1
+MT;CAMARÕES;Residente;1
+MT;RUANDA;Residente;1
+MT;CAZAQUISTÃO;Residente;1
+MT;CONGO;Residente;2
+MT;HUNGRIA;Provisório;1
+MT;MOÇAMBIQUE;Provisório;1
+MT;VIETINA;Residente;1
+MT;SURINAME;Provisório;1
+MT;ESLOVÊNIA;Residente;1
+MT;JAPÃO;Temporário;1
+MT;MALTA;Residente;1
+MG;EGITO;Provisório;5
+MG;CAZAQUISTÃO;Residente;1
+MG;ARGENTINA;Provisório;6
+MG;GUINÉ;Residente;4
+MG;SUDÃO;Residente;3
+MG;PARAGUAI;Provisório;2
+MG;EGITO;Temporário;3
+SC;PAQUISTÃO;Provisório;5
+SC;AFRICA DO SUL;Provisório;6
+SC;IRÃ;Provisório;27
+SC;IRÃ;Temporário;12
+SC;SUDÃO;Residente;5
+SC;TURCOMENISTÃO;Residente;1
+SC;REPÚBLICA TCHECA;Temporário;5
+SC;LIBÉRIA;Residente;2
+SC;TRINIDAD E TOBAGO;Provisório;7
+SC;AUSTRÁLIA;Temporário;7
+SC;BULGÁRIA;Temporário;1
+SC;BÓSNIA-HERZEGOVINA;Residente;1
+SC;LETÔNIA;Residente;9
+SC;CHILE;Provisório;15
+SC;NAMÍBIA;Provisório;3
+SC;LÍBIA;Residente;18
+SC;SUDÃO;Provisório;1
+SC;AFEGANISTÃO;Residente;26
+SC;AZERBAIJÃO;Residente;3
+SC;TURQUIA;Provisório;2
+SC;GEÓRGIA;Residente;4
+SC;TUNÍSIA;Temporário;4
+SC;TURQUIA;Temporário;2
+SC;EGITO;Temporário;4
+SC;BERMUDAS;Residente;1
+SC;LÍBANO;Temporário;4
+SC;CINGAPURA;Residente;2
+SC;TCHECOSLOVAQUIA;Residente;5
+SC;ALBÂNIA;Temporário;1
+SC;FINLÂNDIA;Provisório;2
+SC;HUNGRIA;Temporário;2
+SC;SURINAME;Temporário;11
+SC;HONDURAS;Provisório;1
+SC;ESLOVÁQUIA;Temporário;3
+SC;TOGO;Provisório;74
+SC;ANDORRA;Residente;1
+SC;ISRAEL;Temporário;6
+SC;BARBADOS;Residente;1
+SC;UGANDA;Residente;4
+SC;AFRICA DO SUL;Temporário;2
+SC;QUÊNIA;Provisório;1
+SC;GUINÉ;Residente;41
+SC;NIGÉRIA;Temporário;7
+SC;FILIPINAS;Provisório;6
+SC;UZBEQUISTÃO;Residente;10
+SC;SÍRIA;Temporário;8
+SC;MARROCOS;Temporário;4
+SC;GUIANA;Temporário;10
+SC;PAQUISTÃO;Temporário;3
+SC;UCRÂNIA;Provisório;3
+SC;JAMAICA;Residente;4
+SC;REP. MONTENEGRO;Residente;1
+SC;SÃO CRISTOVÃO E NEVIS;Residente;2
+SC;URUGUAI;Provisório;6
+SC;SÍRIA;Provisório;3
+SC;ROMÊNIA;Temporário;1
+SC;QUIRGUISTÃO;Provisório;1
+SC;GUATEMALA;Temporário;2
+SC;NICARÁGUA;Temporário;1
+SC;JORDÂNIA;Provisório;1
+SC;MOÇAMBIQUE;Provisório;1
+SC;CATAR;Residente;1
+SC;COSTA DO MARFIM;Residente;11
+SC;IÊMEN;Provisório;2
+SC;DOMINICA;Temporário;2
+SC;TADJIQUISTÃO;Provisório;1
+SC;MAURITÂNIA;Residente;5
+SC;MALTA;Provisório;1
+SC;EL SALVADOR;Provisório;1
+SC;ESLOVÊNIA;Residente;3
+SC;PORTO RICO;Temporário;1
+SC;ANGOLA;Provisório;9
+SC;BELARUS;Provisório;4
+SC;GUIANA FRANCESA;Provisório;8
+SC;SÉRVIA;Temporário;1
+SC;IRLANDA;Temporário;1
+SC;ZÂMBIA;Residente;2
+SC;NEPAL;Residente;1
+SC;BÉLGICA;Provisório;1
+SC;FINLÂNDIA;Temporário;1
+SC;MAURÍCIO;Residente;1
+SC;ARGÉLIA;Provisório;1
+SC;VIETINA;Residente;4
+SC;SURINAME;Provisório;1
+SC;CAMARÕES;Temporário;2
+SC;SAN MARINO;Residente;1
+MG;EL SALVADOR;Provisório;2
+MG;LUXEMBURGO;Temporário;1
+SC;ARGENTINA;Fronteiriço;5
+SC;VATICANO;Residente;2
+SC;INDONÉSIA;Temporário;2
+AL;ITÁLIA;Residente;554
+AL;COLÔMBIA;Temporário;298
+AL;ESTADOS UNIDOS;Residente;112
+AL;ESPANHA;Residente;99
+AL;ARGENTINA;Residente;514
+AL;COLÔMBIA;Residente;228
+AL;PORTUGAL;Temporário;22
+AL;BÉLGICA;Residente;20
+AL;SUÉCIA;Residente;13
+AL;CHILE;Residente;76
+AL;VENEZUELA;Residente;170
+AL;CUBA;Residente;111
+AL;MOÇAMBIQUE;Residente;4
+AL;IRLANDA;Residente;4
+AL;EQUADOR;Temporário;11
+AL;MÉXICO;Residente;7
+AL;PORTUGAL;Residente;380
+AL;CHINA;Residente;138
+AL;BOLÍVIA;Residente;55
+AL;CANADÁ;Residente;30
+AL;INDIA;Residente;5
+AL;SUÍCA;Residente;81
+AL;PERU;Temporário;37
+AL;LÍBANO;Residente;6
+AL;CHILE;Temporário;22
+AL;ESTADOS UNIDOS;Temporário;53
+AL;NICARÁGUA;Residente;5
+AL;GUINÉ BISSAU;Residente;11
+AL;ANGOLA;Residente;18
+AL;PAÍSES BAIXOS;Residente;43
+AL;ITÁLIA;Temporário;27
+AL;VENEZUELA;Temporário;116
+AL;URUGUAI;Residente;60
+AL;PERU;Residente;69
+AL;ALEMANHA;Residente;101
+AL;FRANÇA;Residente;110
+AL;CUBA;Temporário;12
+AL;ANGOLA;Temporário;5
+AL;VENEZUELA;Provisório;13
+AL;CABO VERDE;Temporário;11
+AL;REINO UNIDO;Residente;40
+AL;CUBA;Provisório;80
+AL;ARGENTINA;Temporário;28
+AL;BENIN;Residente;3
+AL;EGITO;Residente;5
+AL;DINAMARCA;Residente;8
+AL;PARAGUAI;Residente;11
+AL;AUSTRIA;Residente;11
+AL;BENIN;Temporário;6
+AL;SRI LANKA;Residente;1
+AL;REP. DOMINICANA;Temporário;1
+AL;POLÔNIA;Residente;8
+AL;ESLOVÊNIA;Temporário;1
+AL;TURQUIA;Residente;2
+AL;AUSTRÁLIA;Temporário;1
+AL;RÚSSIA;Residente;10
+AL;CHINA;Temporário;22
+AL;IÊMEN;Residente;1
+AL;NORUEGA;Residente;16
+AL;HAITI;Temporário;2
+AL;PARAGUAI;Temporário;6
+AL;SENEGAL;Residente;16
+AL;MOÇAMBIQUE;Temporário;6
+AL;EQUADOR;Residente;10
+AL;CABO VERDE;Residente;13
+AL;ARGÉLIA;Residente;3
+AL;ESLOVÊNIA;Residente;2
+AL;CORÉIA DO SUL;Residente;4
+AL;EL SALVADOR;Residente;5
+AL;GUATEMALA;Temporário;3
+AL;UCRÂNIA;Residente;3
+AL;BOLÍVIA;Temporário;13
+AL;NIGÉRIA;Temporário;3
+AL;GUIANA FRANCESA;Residente;2
+AL;MYANMAR;Temporário;1
+AL;AFRICA DO SUL;Residente;8
+AL;ALBÂNIA;Residente;1
+AL;CONGO;Residente;1
+AL;GUINÉ BISSAU;Temporário;8
+AL;PANAMÁ;Residente;2
+AL;GUINÉ EQUATORIAL;Temporário;1
+AL;JAPÃO;Residente;20
+AL;MÉXICO;Temporário;3
+AL;ALEMANHA;Temporário;2
+AL;GRÉCIA;Residente;6
+AL;INDONÉSIA;Temporário;1
+AL;ISRAEL;Residente;1
+AL;CONGO;Temporário;4
+AL;REPÚBLICA TCHECA;Residente;1
+AL;HAITI;Residente;3
+AL;ESPANHA;Temporário;9
+AL;GANA;Residente;1
+AL;BANGLADESH;Residente;2
+AL;BELARUS;Residente;1
+AL;CROÁCIA;Residente;2
+AL;COSTA RICA;Residente;2
+AL;EGITO;Provisório;1
+AL;CAMARÕES;Residente;2
+AL;MARROCOS;Provisório;1
+AL;QUÊNIA;Residente;1
+AL;REPÚBLICA DEMOCRÁTICA DO CONGO;Temporário;4
+AL;AUSTRÁLIA;Residente;2
+AL;NAMÍBIA;Temporário;1
+AL;PORTO RICO;Residente;1
+AL;SERVIA E MONTENEGRO;Residente;1
+AL;REP. DOMINICANA;Residente;3
+AL;CHILE;Provisório;1
+AL;TCHECOSLOVAQUIA;Residente;1
+AL;GUATEMALA;Residente;2
+AL;SAO TOMÉ E PRÍNCIPE;Residente;2
+AL;LUXEMBURGO;Residente;1
+AL;ROMÊNIA;Residente;3
+AL;NOVA ZELÂNDIA;Residente;4
+AL;MARROCOS;Residente;1
+AL;SAMOA OCIDENTAL;Residente;2
+AL;SÉRVIA;Residente;2
+AL;IRÃ;Residente;4
+AL;RÚSSIA;Provisório;2
+AL;FIJI, ILHAS;Residente;1
+AL;POLÔNIA;Temporário;1
+AL;ISRAEL;Provisório;1
+AL;SUÍCA;Temporário;1
+AL;CONGO;Provisório;1
+AL;HONDURAS;Residente;1
+AL;FINLÂNDIA;Residente;3
+AL;SAO TOMÉ E PRÍNCIPE;Temporário;4
+AL;BHUTAN;Residente;1
+AL;MALTA;Residente;2
+AL;HONDURAS;Temporário;1
+AL;COSTA DO MARFIM;Residente;1
+AL;ARGENTINA;Provisório;1
+AL;INDONÉSIA;Residente;1
+AL;ESLOVÁQUIA;Residente;1
+AL;CANADÁ;Temporário;1
+AL;GANA;Temporário;1
+AL;ARUBA;Residente;1
+AL;TUNÍSIA;Residente;1
+AL;JAMAICA;Temporário;1
+AL;RUANDA;Residente;1
+AL;URUGUAI;Temporário;1
+AL;GABÃO;Temporário;1
+AL;LETÔNIA;Residente;1
+AL;JORDÂNIA;Residente;1
+AL;MALÁSIA;Residente;1
+AM;CORÉIA DO SUL;Residente;539
+AM;VENEZUELA;Residente;8140
+AM;VENEZUELA;Temporário;507
+AM;PERU;Residente;3977
+AM;REP. DOMINICANA;Residente;22
+AM;CUBA;Residente;499
+AM;PORTUGAL;Residente;505
+AM;ESPANHA;Residente;134
+AM;PERU;Temporário;590
+AM;AUSTRIA;Residente;11
+AM;COLÔMBIA;Residente;3143
+AM;JAPÃO;Temporário;90
+AM;CANADÁ;Residente;55
+AM;COLÔMBIA;Temporário;802
+AM;HAITI;Residente;1414
+AM;GUIANA FRANCESA;Residente;55
+AM;VENEZUELA;Provisório;453
+AM;JAPÃO;Residente;1038
+AM;REPÚBLICA DEMOCRÁTICA DO CONGO;Temporário;7
+AM;ALEMANHA;Residente;130
+AM;BOLÍVIA;Residente;189
+AM;ESTADOS UNIDOS;Residente;796
+AM;SUÍCA;Residente;83
+AM;GRÉCIA;Residente;12
+AM;CHINA;Temporário;122
+AM;RÚSSIA;Residente;16
+AM;CUBA;Temporário;32
+AM;ITÁLIA;Residente;268
+AM;MÉXICO;Residente;82
+AM;ARGENTINA;Residente;172
+AM;INDIA;Residente;94
+AM;FRANÇA;Temporário;10
+AM;PAÍSES BAIXOS;Residente;56
+AM;PALESTINA;Residente;30
+AM;ESTADOS UNIDOS;Temporário;88
+AM;AUSTRÁLIA;Residente;5
+AM;EQUADOR;Residente;37
+AM;FRANÇA;Residente;127
+AM;MARROCOS;Residente;16
+AM;LÍBANO;Residente;35
+AM;CHILE;Residente;110
+AM;MÉXICO;Temporário;21
+AM;MAURÍCIO;Residente;1
+AM;CHINA;Residente;406
+AM;URUGUAI;Residente;65
+AM;SUÉCIA;Temporário;3
+AM;EGITO;Residente;13
+AM;HAITI;Temporário;124
+AM;PARAGUAI;Residente;32
+AM;CUBA;Provisório;116
+AM;REINO UNIDO;Residente;88
+AM;MOÇAMBIQUE;Temporário;35
+AM;SÍRIA;Residente;16
+AM;GUIANA;Residente;54
+AM;BENIN;Temporário;8
+AM;JORDÂNIA;Residente;44
+AM;IRÃ;Residente;8
+AM;CAMARÕES;Residente;2
+AM;NIGÉRIA;Residente;22
+AM;CORÉIA DO SUL;Temporário;16
+AM;GANA;Residente;13
+AM;FINLÂNDIA;Residente;20
+AM;PORTUGAL;Temporário;22
+AM;GUATEMALA;Residente;5
+AM;CABO VERDE;Temporário;4
+AM;BÉLGICA;Residente;23
+AM;HUNGRIA;Residente;7
+AM;TANZÂNIA;Residente;2
+AM;INDIA;Provisório;3
+AM;EL SALVADOR;Residente;13
+AM;CABO VERDE;Residente;4
+AM;ISRAEL;Residente;11
+AM;MOÇAMBIQUE;Residente;15
+AM;ROMÊNIA;Residente;9
+AM;PERU;Provisório;24
+AM;POLÔNIA;Residente;22
+AM;ARGENTINA;Temporário;12
+AM;COLÔMBIA;Provisório;67
+AM;BOLÍVIA;Temporário;23
+AM;NICARÁGUA;Residente;4
+AM;PAÍSES BAIXOS;Temporário;7
+AM;COSTA RICA;Residente;13
+AM;NORUEGA;Residente;3
+AM;SUÉCIA;Residente;6
+AM;HONDURAS;Residente;12
+AM;GABÃO;Temporário;2
+AM;BENIN;Residente;5
+AM;SENEGAL;Residente;10
+AM;GUIANA;Temporário;6
+AM;BELARUS;Residente;8
+AM;IRLANDA;Residente;12
+AM;BULGÁRIA;Residente;25
+AM;PARAGUAI;Temporário;5
+AM;QUÊNIA;Temporário;3
+AM;PANAMÁ;Residente;6
+AM;TOGO;Residente;3
+AM;NIGÉRIA;Temporário;11
+AM;HONDURAS;Temporário;2
+AM;AFRICA DO SUL;Residente;7
+AM;ANGOLA;Temporário;13
+AM;FINLÂNDIA;Temporário;2
+AM;VENEZUELA;Residente;1
+AM;CONGO;Temporário;9
+AM;TURQUIA;Residente;7
+AM;TERRIT. BRIT. DO OCEANO INDICO;Residente;1
+AM;DINAMARCA;Residente;9
+AM;INDIA;Temporário;7
+AM;COSTA RICA;Temporário;4
+AM;PAQUISTÃO;Residente;10
+AM;GUIANA;Provisório;3
+AM;CONGO;Residente;8
+AM;GANA;Temporário;1
+AM;LETÔNIA;Residente;1
+AM;QUÊNIA;Residente;4
+AM;ARGÉLIA;Residente;7
+AM;GUINÉ BISSAU;Residente;6
+AM;NIGÉRIA;Provisório;1
+AM;ALEMANHA;Temporário;10
+AM;FILIPINAS;Provisório;1
+AM;REINO UNIDO;Temporário;7
+AM;GUINÉ BISSAU;Temporário;7
+AM;FILIPINAS;Residente;23
+AM;EQUADOR;Temporário;11
+AM;PORTO RICO;Residente;2
+AM;CHILE;Temporário;14
+AM;ANGOLA;Residente;4
+AM;BANGLADESH;Temporário;2
+AM;LÍBANO;Provisório;1
+AM;CINGAPURA;Residente;1
+AM;TUNÍSIA;Residente;3
+AM;GUINÉ;Residente;1
+AM;TAIWAN, PROVINCIA DA CHINA;Residente;5
+AM;ARGENTINA;Provisório;1
+AM;TRINIDAD E TOBAGO;Residente;3
+AM;UCRÂNIA;Residente;5
+AM;GRANADA;Residente;1
+AM;BARBADOS;Residente;2
+AM;BURKINA FASO;Residente;2
+AM;TAIWAN, PROVINCIA DA CHINA;Temporário;4
+AM;INDONÉSIA;Residente;1
+AM;BANGLADESH;Residente;3
+AM;AFEGANISTÃO;Residente;1
+AM;RUANDA;Residente;1
+AM;GUINÉ BISSAU;Provisório;1
+AM;PAQUISTÃO;Provisório;1
+AM;VIETINA;Residente;4
+AM;HONG-KONG (R.A.E.);Temporário;1
+AM;MALÁSIA;Residente;2
+AM;REPÚBLICA DEMOCRÁTICA DO CONGO;Residente;2
+AM;ESPANHA;Temporário;5
+AM;HUNGRIA;Temporário;1
+AM;ITÁLIA;Temporário;6
+AM;NEPAL;Residente;2
+AM;LIBÉRIA;Residente;1
+AM;UGANDA;Residente;2
+AM;PAPUA, NOVA GUINÉ;Temporário;1
+AM;FRANÇA;Provisório;1
+AM;IÊMEN;Temporário;1
+AM;FILIPINAS;Temporário;3
+AM;UNIÃO SOVIÉTICA;Residente;1
+AM;SURINAME;Residente;2
+AM;ROMÊNIA;Temporário;1
+AM;TURQUIA;Provisório;1
+AM;BOLÍVIA;Provisório;2
+AM;MADAGASCAR;Temporário;1
+AM;ZÂMBIA;Temporário;1
+AM;SAO TOMÉ E PRÍNCIPE;Temporário;1
+AM;ESLOVÊNIA;Residente;2
+AM;UGANDA;Temporário;1
+AM;CANADÁ;Temporário;1
+AM;SENEGAL;Temporário;1
+AM;LITUÂNIA;Residente;1
+AM;TAILÂNDIA;Residente;27
+AM;CAMARÕES;Temporário;2
+AM;PORTUGAL;Provisório;1
+AM;ESTÔNIA;Residente;1
+AM;TRINIDAD E TOBAGO;Provisório;1
+AM;NOVA ZELÂNDIA;Residente;2
+AM;HONG-KONG (R.A.E.);Residente;1
+AM;ESLOVÁQUIA;Residente;2
+AM;CORÉIA DO SUL;Provisório;1
+AM;HAITI;Provisório;1
+AM;IRAQUE;Residente;1
+AM;GUINÉ;Temporário;1
+AM;PAPUA, NOVA GUINÉ;Residente;2
+AM;SRI LANKA;Residente;1
+AM;CROÁCIA;Residente;1
+AM;MALAVI;Temporário;1
+AM;NICARÁGUA;Temporário;1
+AM;JORDÂNIA;Provisório;1
+AM;BAHAMA,IS;Residente;1
+AM;POLÔNIA;Temporário;1
+AM;SENEGAL;Provisório;1
+AM;REP. DOMINICANA;Provisório;1
+AM;ESPANHA;Provisório;1
+AM;VATICANO;Residente;1
+AM;TIMOR LESTE;Residente;1
+AM;LUXEMBURGO;Residente;1
+RS;ARGENTINA;Fronteiriço;32
+AP;CUBA;Residente;168
+AP;COLÔMBIA;Residente;255
+AP;FRANÇA;Residente;369
+AP;COLÔMBIA;Temporário;119
+AP;PERU;Residente;56
+AP;NORUEGA;Residente;1
+AP;CUBA;Temporário;24
+AP;GUIANA FRANCESA;Residente;37
+AP;IUGUSLAVIA;Residente;1
+AP;CUBA;Provisório;173
+AP;ESPANHA;Residente;8
+AP;ARGENTINA;Temporário;2
+AP;HAITI;Residente;100
+AP;SUÍCA;Residente;2
+AP;VENEZUELA;Residente;99
+AP;GRÉCIA;Residente;2
+AP;VENEZUELA;Temporário;89
+AP;PERU;Temporário;5
+AP;SURINAME;Residente;4
+AP;JAPÃO;Residente;47
+AP;PAÍSES BAIXOS;Residente;5
+AP;GUINÉ BISSAU;Residente;106
+AP;ESTADOS UNIDOS;Temporário;7
+AP;CHILE;Residente;14
+AP;HONDURAS;Residente;4
+AP;PARAGUAI;Temporário;1
+AP;GUIANA;Residente;2
+AP;ITÁLIA;Residente;77
+AP;EL SALVADOR;Residente;3
+AP;ALEMANHA;Residente;7
+AP;HAITI;Temporário;56
+AP;INDIA;Residente;6
+AP;GUINÉ;Residente;2
+AP;CORÉIA DO SUL;Residente;3
+AP;EGITO;Provisório;1
+AP;POLÔNIA;Residente;4
+AP;COSTA DO MARFIM;Temporário;2
+AP;CHILE;Temporário;2
+AP;ARGENTINA;Residente;23
+AP;JAPÃO;Temporário;5
+AP;BENIN;Temporário;4
+AP;PORTUGAL;Residente;56
+AP;BOLÍVIA;Temporário;4
+AP;ESTADOS UNIDOS;Residente;14
+AP;CHINA;Residente;22
+AP;TOGO;Residente;1
+AP;SÍRIA;Residente;4
+AP;REP. CENTRO AFRICANA;Residente;1
+AP;SENEGAL;Residente;11
+AP;MALI;Residente;1
+AP;MARROCOS;Residente;2
+AP;LÍBANO;Residente;6
+AP;REINO UNIDO;Residente;9
+AP;CABO VERDE;Residente;2
+AP;VENEZUELA;Provisório;3
+AP;ESLOVÁQUIA;Residente;1
+AP;URUGUAI;Residente;4
+AP;CANADÁ;Residente;5
+AP;UCRÂNIA;Residente;1
+AP;FRANÇA;Temporário;5
+AP;FILIPINAS;Residente;2
+AP;EQUADOR;Residente;1
+AP;FINLÂNDIA;Residente;1
+AP;SENEGAL;Temporário;1
+AP;COSTA DO MARFIM;Residente;2
+AP;MÉXICO;Residente;2
+AP;PARAGUAI;Residente;6
+AP;GANA;Temporário;2
+AP;BANGLADESH;Residente;3
+AP;ITÁLIA;Temporário;4
+AP;CHINA;Temporário;2
+AP;REP. DOMINICANA;Residente;6
+AP;URUGUAI;Temporário;1
+AP;GUINÉ BISSAU;Temporário;104
+AP;GEÓRGIA;Residente;1
+AP;MARTINICA;Residente;2
+AP;JORDÂNIA;Residente;1
+AP;BOLÍVIA;Residente;13
+AP;ROMÊNIA;Residente;2
+AP;DINAMARCA;Residente;1
+AP;COSTA RICA;Residente;1
+AP;HAITI;Provisório;1
+AP;INDONÉSIA;Residente;2
+AP;ANGOLA;Residente;1
+AP;BÉLGICA;Residente;5
+AP;NICARÁGUA;Residente;1
+AP;GUIANA FRANCESA;Temporário;1
+AP;ARGÉLIA;Temporário;1
+AP;MYANMAR;Residente;1
+AP;SANTA LÚCIA;Residente;2
+AP;NOVA ZELÂNDIA;Residente;2
+AP;SERVIA E MONTENEGRO;Residente;1
+AP;MARROCOS;Provisório;1
+AP;BENIN;Residente;1
+AP;GUADALUPE;Residente;1
+AP;SURINAME;Provisório;1
+AP;AUSTRÁLIA;Residente;2
+AP;CAMARÕES;Temporário;1
+AP;GANA;Residente;2
+AP;NIGÉRIA;Residente;1
+AP;CABO VERDE;Temporário;1
+AP;GUIANA FRANCESA;Provisório;1
+AP;INDIA;Temporário;1
+RS;EGITO;Provisório;5
+RS;INDONÉSIA;Temporário;2
+RS;PALESTINA;Temporário;3
+RS;ROMÊNIA;Provisório;1
+RS;LITUÂNIA;Temporário;1
+RS;QUÊNIA;Residente;1
+RS;ETIÓPIA;Temporário;2
+RS;SOMÁLIA;Temporário;1
+RS;GUINÉ;Temporário;2
+RS;QUÊNIA;Temporário;1
+PA;NEPAL;Residente;1
+RN;ARGENTINA;Residente;2115
+RN;FRANÇA;Residente;373
+RN;PAÍSES BAIXOS;Residente;154
+RN;ITÁLIA;Residente;1153
+RN;COLÔMBIA;Temporário;500
+RN;NORUEGA;Residente;212
+RN;ESPANHA;Residente;634
+RN;ESTADOS UNIDOS;Residente;335
+RN;PORTUGAL;Residente;1034
+RN;POLÔNIA;Residente;18
+RN;ARGENTINA;Temporário;252
+RN;REINO UNIDO;Residente;149
+RN;URUGUAI;Residente;364
+RN;CHILE;Temporário;105
+RN;ALEMANHA;Residente;284
+RN;GABÃO;Temporário;2
+RN;PERU;Residente;127
+RN;BOLÍVIA;Residente;132
+RN;PORTUGAL;Temporário;110
+RN;SUÍCA;Temporário;6
+RN;IRLANDA;Residente;14
+RN;ESTADOS UNIDOS;Temporário;72
+RN;VENEZUELA;Provisório;9
+RN;SUÍCA;Residente;152
+RN;COLÔMBIA;Residente;618
+RN;GRÉCIA;Residente;10
+RN;CUBA;Residente;165
+RN;BÉLGICA;Temporário;9
+RN;TAILÂNDIA;Temporário;1
+RN;SÍRIA;Residente;8
+RN;VENEZUELA;Temporário;207
+RN;VENEZUELA;Residente;477
+RN;GUINÉ BISSAU;Residente;11
+RN;FILIPINAS;Residente;4
+RN;CANADÁ;Residente;52
+RN;CHINA;Residente;167
+RN;SUÉCIA;Residente;92
+RN;HAITI;Residente;9
+RN;CHILE;Residente;224
+RN;BÉLGICA;Residente;82
+RN;CUBA;Provisório;78
+RN;EQUADOR;Residente;77
+RN;COSTA RICA;Temporário;2
+RN;ANGOLA;Residente;17
+RN;CABO VERDE;Residente;20
+RN;BOLÍVIA;Temporário;15
+RN;MÉXICO;Temporário;9
+RN;HUNGRIA;Residente;14
+RN;MÉXICO;Residente;33
+RN;PARAGUAI;Residente;35
+RN;TURQUIA;Residente;10
+RN;CHINA;Temporário;28
+RN;NOVA ZELÂNDIA;Residente;4
+RN;COSTA DO MARFIM;Residente;1
+RN;COSTA RICA;Residente;17
+RN;FRANÇA;Temporário;25
+RN;CABO VERDE;Temporário;13
+RN;ESPANHA;Temporário;27
+RN;ANGOLA;Temporário;13
+RN;EL SALVADOR;Residente;4
+RN;TAILÂNDIA;Residente;3
+RN;REPÚBLICA DEMOCRÁTICA DO CONGO;Temporário;4
+RN;NORUEGA;Temporário;7
+RN;CABO VERDE;Provisório;2
+RN;NIGÉRIA;Residente;18
+RN;GUIANA;Residente;1
+RN;FINLÂNDIA;Residente;9
+RN;RÚSSIA;Residente;18
+RN;AUSTRÁLIA;Residente;7
+RN;CANADÁ;Temporário;1
+RN;DINAMARCA;Residente;14
+RN;BENIN;Temporário;5
+RN;SÍRIA;Temporário;2
+RN;ROMÊNIA;Residente;9
+RN;ALEMANHA;Temporário;20
+RN;PERU;Temporário;17
+RN;REP. DOMINICANA;Residente;3
+RN;ETIÓPIA;Temporário;5
+RN;ITÁLIA;Temporário;18
+RN;NICARÁGUA;Residente;11
+RN;AUSTRIA;Residente;27
+RN;MOÇAMBIQUE;Temporário;11
+RN;AFRICA DO SUL;Residente;7
+RN;IRLANDA;Temporário;1
+RN;CORÉIA DO SUL;Residente;19
+RN;HONDURAS;Residente;7
+RN;SENEGAL;Residente;16
+RN;INDIA;Temporário;17
+RN;BULGÁRIA;Temporário;1
+RN;INDIA;Residente;16
+RN;GUINÉ;Residente;3
+RN;REP. DOMINICANA;Temporário;1
+RN;GABÃO;Residente;2
+RN;FRANÇA;Provisório;1
+RN;COLÔMBIA;Provisório;2
+RN;SAO TOMÉ E PRÍNCIPE;Residente;1
+RN;AUSTRÁLIA;Temporário;4
+RN;CUBA;Temporário;4
+RN;GUINÉ BISSAU;Temporário;13
+RN;PARAGUAI;Temporário;3
+RN;MOÇAMBIQUE;Residente;4
+RN;UCRÂNIA;Temporário;5
+RN;ARMÊNIA;Residente;2
+RN;ESTÔNIA;Residente;2
+RN;AFRICA DO SUL;Temporário;3
+RN;JAPÃO;Residente;34
+RN;LUXEMBURGO;Temporário;2
+RN;TUNÍSIA;Residente;1
+RN;ISRAEL;Temporário;1
+RN;APÁTRIDA;Residente;3
+RN;NACIONALIDADE INDEFINIDA;Residente;1
+RN;POLÔNIA;Temporário;2
+RN;UCRÂNIA;Residente;4
+RN;PANAMÁ;Residente;6
+RN;ISRAEL;Residente;10
+RN;IRAQUE;Residente;2
+RN;TANZÂNIA;Residente;1
+RN;NIGÉRIA;Temporário;5
+RN;PAQUISTÃO;Residente;4
+RN;ARGÉLIA;Residente;2
+RN;TURQUIA;Temporário;2
+RN;NOVA ZELÂNDIA;Temporário;3
+RN;EQUADOR;Temporário;11
+RN;FINLÂNDIA;Temporário;1
+RN;MONGÓLIA;Residente;2
+RN;GANA;Residente;3
+RN;CONGO;Temporário;16
+RN;HAITI;Temporário;5
+RN;REPÚBLICA TCHECA;Residente;2
+RN;PAÍSES BAIXOS;Temporário;6
+RN;CAMARÕES;Temporário;3
+RN;MARROCOS;Residente;10
+RN;MACEDÔNIA;Temporário;1
+RN;MALI;Residente;1
+RN;EGITO;Residente;7
+RN;DINAMARCA;Temporário;4
+RN;SURINAME;Residente;3
+RN;SÉRVIA;Residente;3
+RN;MAURITÂNIA;Residente;2
+RN;LÍBANO;Residente;12
+RN;AFEGANISTÃO;Residente;2
+RN;MALTA;Residente;1
+RN;NIGÉRIA;Provisório;3
+RN;GUIANA FRANCESA;Temporário;2
+RN;NEPAL;Residente;1
+RN;JORDÂNIA;Residente;2
+RN;BÉLGICA;Provisório;1
+RN;CAMARÕES;Residente;1
+RN;SUÉCIA;Temporário;2
+RN;ISLÂNDIA;Residente;1
+RN;BOLÍVIA;Provisório;2
+RN;LIBÉRIA;Residente;1
+RN;BÓSNIA-HERZEGOVINA;Residente;1
+RN;ZÂMBIA;Residente;4
+RN;RÚSSIA;Temporário;7
+RN;ESLOVÁQUIA;Residente;1
+RN;LETÔNIA;Temporário;1
+RN;ITÁLIA;Provisório;1
+RN;GRÉCIA;Temporário;1
+RN;GUATEMALA;Temporário;1
+RN;UGANDA;Temporário;1
+RN;ARGENTINA;Provisório;1
+RN;LUXEMBURGO;Residente;3
+RN;VIETINA;Residente;1
+RN;SENEGAL;Temporário;1
+RN;PAQUISTÃO;Temporário;2
+RN;TURCOMENISTÃO;Residente;1
+RN;BULGÁRIA;Residente;2
+RN;IRÃ;Residente;2
+RN;PANAMÁ;Temporário;2
+RN;GUINÉ EQUATORIAL;Temporário;4
+RN;CROÁCIA;Residente;1
+RN;TCHECOSLOVAQUIA;Residente;1
+RN;URUGUAI;Temporário;1
+RN;ARÁBIA SAUDITA;Residente;1
+RN;PAÍSES BAIXOS;Provisório;1
+RN;REINO UNIDO;Temporário;1
+RN;TRINIDAD E TOBAGO;Residente;1
+RN;FILIPINAS;Provisório;1
+RN;TOGO;Temporário;1
+RN;GEÓRGIA;Residente;1
+RN;ANDORRA;Residente;1
+RO;PERU;Residente;339
+RO;BOLÍVIA;Residente;4091
+RO;BOLÍVIA;Temporário;2400
+RO;CUBA;Provisório;216
+RO;VENEZUELA;Residente;3942
+RO;VENEZUELA;Temporário;2686
+RO;COLÔMBIA;Residente;248
+RO;PORTUGAL;Residente;292
+RO;PARAGUAI;Provisório;1
+RO;HAITI;Residente;598
+RO;ITÁLIA;Residente;76
+RO;AUSTRÁLIA;Residente;5
+RO;PERU;Temporário;78
+RO;VENEZUELA;Provisório;195
+RO;CUBA;Residente;256
+RO;SURINAME;Residente;1
+RO;ESTADOS UNIDOS;Residente;198
+RO;JAPÃO;Residente;62
+RO;COLÔMBIA;Temporário;145
+RO;RÚSSIA;Residente;12
+RO;ARGENTINA;Residente;51
+RO;PARAGUAI;Residente;66
+RO;ALEMANHA;Residente;61
+RO;HAITI;Temporário;25
+RO;BULGÁRIA;Residente;1
+RO;PORTUGAL;Temporário;7
+RO;HONDURAS;Residente;2
+RO;ESTADOS UNIDOS;Temporário;10
+RO;REPÚBLICA TCHECA;Residente;1
+RO;EQUADOR;Residente;19
+RO;NICARÁGUA;Residente;1
+RO;CHINA;Temporário;16
+RO;ESPANHA;Residente;102
+RO;PAÍSES BAIXOS;Residente;12
+RO;CHINA;Residente;46
+RO;MÉXICO;Temporário;2
+RO;REINO UNIDO;Residente;18
+RO;QUÊNIA;Residente;1
+RO;AUSTRIA;Residente;3
+RO;MOÇAMBIQUE;Temporário;13
+RO;MARROCOS;Residente;6
+RO;MÉXICO;Residente;18
+RO;URUGUAI;Residente;17
+RO;ARGENTINA;Temporário;16
+RO;CHILE;Residente;30
+RO;EGITO;Residente;12
+RO;CORÉIA DO SUL;Residente;5
+RO;SENEGAL;Residente;24
+RO;PERU;Provisório;11
+RO;URUGUAI;Temporário;2
+RO;COLÔMBIA;Provisório;19
+RO;ESPANHA;Provisório;1
+RO;ARGENTINA;Provisório;3
+RO;EQUADOR;Provisório;5
+RO;EQUADOR;Temporário;7
+RO;LUXEMBURGO;Residente;2
+RO;LÍBANO;Residente;23
+RO;NORUEGA;Residente;3
+RO;GUIANA;Temporário;3
+RO;INDIA;Residente;8
+RO;PARAGUAI;Temporário;8
+RO;CANADÁ;Residente;20
+RO;FRANÇA;Residente;29
+RO;MALÁSIA;Residente;1
+RO;APÁTRIDA;Residente;2
+RO;HONDURAS;Temporário;1
+RO;REP. DOMINICANA;Residente;1
+RO;MOÇAMBIQUE;Residente;3
+RO;REP. DOMINICANA;Provisório;3
+RO;ANGOLA;Residente;8
+RO;ISRAEL;Residente;1
+RO;GUATEMALA;Residente;4
+RO;SUÍCA;Residente;4
+RO;BÉLGICA;Residente;3
+RO;GUINÉ BISSAU;Temporário;7
+RO;PAQUISTÃO;Residente;8
+RO;UGANDA;Residente;1
+RO;CABO VERDE;Residente;5
+RO;GRÉCIA;Residente;4
+RO;SRI LANKA;Residente;1
+RO;ANGOLA;Temporário;4
+RO;SUÉCIA;Residente;1
+RO;HAITI;Provisório;1
+RO;ITÁLIA;Provisório;1
+RO;CONGO;Residente;2
+RO;CHILE;Provisório;2
+RO;MARROCOS;Provisório;5
+RO;CUBA;Temporário;8
+RO;ERITRÉIA;Provisório;1
+RO;GUIANA;Residente;2
+RO;GUIANA FRANCESA;Residente;2
+RO;FILIPINAS;Residente;2
+RO;BANGLADESH;Provisório;1
+RO;ZÂMBIA;Residente;1
+RO;CHILE;Temporário;1
+RO;IRLANDA;Residente;8
+RO;LÍBANO;Provisório;1
+RO;ROMÊNIA;Residente;4
+RO;NOVA ZELÂNDIA;Residente;2
+RO;ALEMANHA;Temporário;2
+RO;CHINA;Provisório;1
+RO;BOLÍVIA;Provisório;2
+RO;HUNGRIA;Residente;1
+RO;GUATEMALA;Temporário;1
+RO;POLÔNIA;Residente;5
+RO;TURQUIA;Residente;9
+RO;SÍRIA;Residente;3
+RS;LIECHTENSTEIN;Residente;2
+RS;SUDÃO;Provisório;1
+PB;TURQUIA;Provisório;9
+PB;ROMÊNIA;Temporário;1
+PB;POLÔNIA;Temporário;4
+PB;ITÁLIA;Temporário;15
+PB;FRANÇA;Temporário;16
+PB;HAITI;Residente;5
+PB;TOGO;Temporário;2
+PB;EQUADOR;Provisório;14
+PB;MALI;Temporário;1
+PB;EQUADOR;Temporário;11
+PB;AUSTRÁLIA;Residente;6
+PB;LETÔNIA;Residente;1
+PB;PANAMÁ;Provisório;1
+PB;NIGÉRIA;Residente;4
+PB;RÚSSIA;Provisório;3
+PB;DINAMARCA;Residente;2
+PB;MOÇAMBIQUE;Residente;2
+PB;AUSTRÁLIA;Temporário;1
+PB;ISRAEL;Residente;5
+PB;BULGÁRIA;Residente;1
+PB;AFEGANISTÃO;Residente;4
+PB;ISLÂNDIA;Residente;2
+PB;REPÚBLICA TCHECA;Residente;1
+PB;SÍRIA;Residente;1
+PB;INDONÉSIA;Residente;4
+PB;BAHAMA,IS;Residente;1
+PB;ROMÊNIA;Residente;4
+PB;NORUEGA;Temporário;3
+PB;LÍBANO;Residente;6
+PB;LUXEMBURGO;Temporário;1
+PB;CHINA;Provisório;1
+PB;MALTA;Residente;2
+PB;HUNGRIA;Residente;5
+PB;COLÔMBIA;Provisório;9
+PB;GUATEMALA;Residente;5
+PB;REP. DOMINICANA;Residente;3
+PB;CORÉIA DO SUL;Temporário;1
+PB;NICARÁGUA;Provisório;1
+PB;PORTO RICO;Residente;1
+PB;CAMARÕES;Provisório;1
+PB;TURQUIA;Temporário;1
+PB;PERU;Provisório;1
+PB;TANZÂNIA;Residente;4
+PB;ITÁLIA;Provisório;1
+PB;POLÔNIA;Provisório;1
+PB;EGITO;Provisório;1
+PB;BELARUS;Temporário;1
+PB;AUSTRIA;Temporário;1
+PB;SUÍCA;Temporário;2
+PB;SÉRVIA;Residente;2
+PB;HONDURAS;Residente;3
+PB;AFRICA DO SUL;Residente;1
+PB;SERVIA E MONTENEGRO;Residente;1
+PB;ALBÂNIA;Residente;1
+PB;JORDÂNIA;Residente;1
+PB;TAILÂNDIA;Residente;1
+PB;CHILE;Provisório;1
+PB;FILIPINAS;Temporário;1
+PB;PORTUGAL;Provisório;1
+PB;LÍBANO;Provisório;1
+PB;RÚSSIA;Temporário;1
+PB;TIMOR LESTE;Residente;1
+PB;ESPANHA;Provisório;1
+PB;LIBÉRIA;Residente;1
+PB;URUGUAI;Temporário;1
+PB;BENIN;Provisório;1
+PB;APÁTRIDA;Residente;1
+PB;COSTA DO MARFIM;Residente;1
+PB;PANAMÁ;Temporário;1
+PB;TUNÍSIA;Provisório;1
+PB;UCRÂNIA;Temporário;1
+PB;DOMINICA;Residente;1
+PB;CAZAQUISTÃO;Residente;1
+PB;MACEDÔNIA;Temporário;1
+PB;NIGÉRIA;Provisório;1
+PB;CANADÁ;Provisório;1
+PB;FINLÂNDIA;Temporário;1
+PB;ZÂMBIA;Residente;2
+PI;VENEZUELA;Provisório;26
+PI;BOLÍVIA;Residente;21
+PI;VENEZUELA;Temporário;104
+PI;ANGOLA;Temporário;27
+PI;PORTUGAL;Residente;170
+PI;CUBA;Residente;102
+PI;COLÔMBIA;Temporário;310
+PI;ESTADOS UNIDOS;Temporário;65
+PI;ESPANHA;Residente;71
+PI;CHILE;Residente;19
+PI;COLÔMBIA;Residente;519
+PI;IRLANDA;Residente;8
+PI;INDIA;Residente;9
+PI;MOÇAMBIQUE;Residente;3
+PI;ESTADOS UNIDOS;Residente;90
+PI;FILIPINAS;Residente;2
+PI;VENEZUELA;Residente;296
+PI;CHINA;Residente;117
+PI;CANADÁ;Residente;7
+PI;EQUADOR;Residente;9
+PI;PARAGUAI;Residente;8
+PI;SUÉCIA;Residente;9
+PI;CHINA;Temporário;8
+PI;FRANÇA;Residente;30
+PI;PAÍSES BAIXOS;Residente;21
+PI;SUÍCA;Residente;48
+PI;ARGENTINA;Residente;69
+PI;CABO VERDE;Residente;10
+PI;ALEMANHA;Residente;68
+PI;CABO VERDE;Temporário;15
+PI;POLÔNIA;Residente;11
+PI;URUGUAI;Residente;23
+PI;ITÁLIA;Residente;129
+PI;MÉXICO;Temporário;2
+PI;REINO UNIDO;Residente;19
+PI;CUBA;Provisório;19
+PI;ANGOLA;Residente;7
+PI;JAPÃO;Residente;13
+PI;MÉXICO;Residente;11
+PI;DINAMARCA;Temporário;1
+PI;PORTUGAL;Temporário;9
+PI;NOVA ZELÂNDIA;Residente;2
+PI;LÍBANO;Residente;3
+PI;TAILÂNDIA;Residente;1
+PI;PERU;Residente;26
+PI;UCRÂNIA;Residente;2
+PI;ARGÉLIA;Residente;2
+PI;CUBA;Temporário;7
+PI;BURUNDI;Temporário;1
+PI;CONGO;Temporário;1
+PI;HAITI;Temporário;1
+PI;SENEGAL;Residente;10
+PI;GUINÉ BISSAU;Temporário;5
+PI;BÉLGICA;Temporário;1
+PI;BOLÍVIA;Temporário;12
+PI;REP. DOMINICANA;Temporário;2
+PI;GUIANA;Residente;1
+PI;DINAMARCA;Residente;5
+PI;GUIANA FRANCESA;Residente;1
+PI;MOÇAMBIQUE;Temporário;7
+PI;PERU;Temporário;6
+PI;AUSTRÁLIA;Residente;6
+PI;COSTA RICA;Residente;3
+PI;HONDURAS;Temporário;3
+PI;POLÔNIA;Temporário;1
+PI;AUSTRÁLIA;Temporário;1
+PI;REPÚBLICA TCHECA;Residente;1
+PI;SÍRIA;Residente;2
+PI;CROÁCIA;Residente;2
+PI;NORUEGA;Residente;5
+PI;CORÉIA DO SUL;Residente;4
+PI;CHILE;Temporário;7
+PI;AUSTRIA;Residente;11
+PI;COSTA RICA;Temporário;1
+PI;FRANÇA;Temporário;10
+PI;SAO TOMÉ E PRÍNCIPE;Residente;6
+PI;RÚSSIA;Residente;1
+PI;HAITI;Residente;8
+PI;EL SALVADOR;Residente;3
+PI;GUINÉ BISSAU;Residente;5
+PI;MARTINICA;Residente;1
+PI;MARROCOS;Residente;2
+PI;ARGENTINA;Temporário;5
+PI;GRÉCIA;Residente;4
+PI;ALEMANHA;Temporário;4
+PI;REPÚBLICA DEMOCRÁTICA DO CONGO;Temporário;5
+PI;TURQUIA;Residente;2
+PI;FINLÂNDIA;Residente;1
+PI;PARAGUAI;Temporário;7
+PI;ITÁLIA;Temporário;3
+PI;URUGUAI;Temporário;2
+PI;TAIWAN, PROVINCIA DA CHINA;Temporário;1
+PI;GUINÉ EQUATORIAL;Temporário;1
+PI;EQUADOR;Temporário;3
+PI;PAQUISTÃO;Residente;2
+PI;TUNÍSIA;Provisório;1
+PI;AFRICA DO SUL;Residente;1
+PI;INDONÉSIA;Residente;2
+PI;EGITO;Provisório;1
+PI;SAO TOMÉ E PRÍNCIPE;Temporário;2
+PI;CANADÁ;Temporário;1
+PI;BÉLGICA;Residente;15
+PI;HONDURAS;Residente;1
+PI;ESPANHA;Temporário;1
+PI;ESLOVÁQUIA;Residente;1
+PI;ISRAEL;Residente;3
+PI;CAMARÕES;Residente;1
+PI;IRÃ;Provisório;1
+PI;TUNÍSIA;Residente;1
+PI;EGITO;Residente;2
+PI;INDIA;Temporário;1
+PI;ROMÊNIA;Residente;1
+PI;LIECHTENSTEIN;Residente;1
+PI;CAMARÕES;Temporário;1
+TO;ARGENTINA;Residente;38
+TO;COLÔMBIA;Residente;135
+TO;ALEMANHA;Residente;29
+TO;PORTUGAL;Residente;165
+TO;FRANÇA;Residente;33
+TO;JAPÃO;Residente;12
+TO;RÚSSIA;Residente;2
+TO;CUBA;Residente;185
+TO;SUÍCA;Residente;30
+TO;ITÁLIA;Residente;48
+TO;ANGOLA;Residente;10
+TO;MÉXICO;Residente;18
+TO;IRÃ;Residente;2
+TO;REINO UNIDO;Residente;14
+TO;CHILE;Residente;18
+TO;PAÍSES BAIXOS;Residente;10
+TO;LÍBANO;Residente;5
+TO;CONGO;Residente;3
+TO;CABO VERDE;Residente;5
+TO;ESTADOS UNIDOS;Residente;69
+TO;ESPANHA;Residente;101
+TO;URUGUAI;Residente;9
+TO;BOLÍVIA;Residente;38
+TO;GUINÉ;Residente;1
+TO;CHINA;Residente;29
+TO;SENEGAL;Residente;8
+TO;POLÔNIA;Residente;7
+TO;PERU;Residente;34
+TO;FILIPINAS;Residente;3
+TO;VENEZUELA;Residente;212
+TO;JORDÂNIA;Residente;2
+TO;GUIANA FRANCESA;Residente;1
+TO;APÁTRIDA;Residente;3
+TO;SÍRIA;Residente;6
+TO;CANADÁ;Residente;2
+TO;EQUADOR;Residente;5
+TO;NICARÁGUA;Residente;2
+TO;BÉLGICA;Residente;9
+TO;DINAMARCA;Residente;2
+TO;AUSTRIA;Residente;5
+TO;SUÉCIA;Residente;2
+TO;GUINÉ BISSAU;Residente;5
+TO;MADAGASCAR;Residente;1
+TO;MALTA;Residente;1
+TO;PORTO RICO;Residente;1
+TO;TURQUIA;Residente;5
+TO;GRÉCIA;Residente;2
+TO;HONDURAS;Residente;2
+TO;HUNGRIA;Residente;1
+TO;COSTA RICA;Residente;1
+PA;GANA;Residente;1
+PA;PALESTINA;Residente;1
+PA;ETIÓPIA;Residente;1
+PA;SUDÃO;Residente;2
+PA;BURKINA FASO;Residente;2
+PA;SÍRIA;Temporário;1
+PA;ISRAEL;Temporário;1
+PA;VANUATU;Residente;1
+PR;GUINÉ;Temporário;3
+PR;LITUÂNIA;Temporário;1
+PR;BURKINA FASO;Provisório;2
+MS;PALESTINA;Provisório;1
+MS;GUINÉ BISSAU;Provisório;1
+MS;JAMAICA;Temporário;1
+MS;UZBEQUISTÃO;Residente;1
+MS;SOMÁLIA;Temporário;1
+MS;CHIPRE;Residente;1
+MS;BOTSUANA;Temporário;1
+MS;CHINA;Provisório;1
+MS;SENEGAL;Provisório;1
+MS;CROÁCIA;Residente;1
+MS;SOMÁLIA;Residente;1
+MS;NICARÁGUA;Temporário;1
+MS;REP. DOMINICANA;Temporário;1
+BA;ARÁBIA SAUDITA;Residente;1
+GO;SOMÁLIA;Residente;1
+RR;VENEZUELA;Temporário;64338
+RR;VENEZUELA;Provisório;11936
+RR;CUBA;Provisório;10924
+RR;VENEZUELA;Residente;68010
+RR;COLÔMBIA;Provisório;408
+RR;HAITI;Residente;289
+RR;ALEMANHA;Residente;12
+RR;GUIANA;Temporário;993
+RR;PERU;Residente;224
+RR;GUIANA;Residente;311
+RR;COLÔMBIA;Residente;260
+RR;COLÔMBIA;Temporário;104
+RR;ARGENTINA;Temporário;5
+RR;CUBA;Residente;292
+RR;UGANDA;Residente;2
+RR;CAMARÕES;Provisório;5
+RR;ITÁLIA;Temporário;10
+RR;HAITI;Provisório;24
+RR;GUIANA;Provisório;141
+RR;FRANÇA;Temporário;2
+RR;MÉXICO;Provisório;3
+RR;PERU;Temporário;57
+RR;PERU;Provisório;53
+RR;BOLÍVIA;Temporário;7
+RR;PORTUGAL;Residente;72
+RR;ESPANHA;Residente;24
+RR;FRANÇA;Residente;13
+RR;ESTADOS UNIDOS;Residente;100
+RR;BULGÁRIA;Residente;1
+RR;GUIANA FRANCESA;Residente;134
+RR;GANA;Provisório;4
+RR;PARAGUAI;Residente;12
+RR;QUÊNIA;Residente;11
+RR;SURINAME;Temporário;4
+RR;CANADÁ;Residente;10
+RR;ITÁLIA;Residente;50
+RR;EQUADOR;Temporário;13
+RR;SUÍCA;Residente;15
+RR;CROÁCIA;Residente;1
+RR;ANGOLA;Temporário;2
+RR;EQUADOR;Provisório;38
+RR;TUNÍSIA;Provisório;1
+RR;HAITI;Temporário;67
+RR;CONGO;Temporário;7
+RR;VATICANO;Residente;2
+RR;CUBA;Temporário;15
+RR;REINO UNIDO;Residente;9
+RR;REP. DOMINICANA;Residente;13
+RR;SÍRIA;Residente;44
+RR;CHINA;Provisório;4
+RR;ARGENTINA;Provisório;2
+RR;REP. DOMINICANA;Provisório;31
+RR;NIGÉRIA;Residente;21
+RR;ARGENTINA;Residente;24
+RR;BOLÍVIA;Provisório;4
+RR;CHINA;Residente;57
+RR;ESTADOS UNIDOS;Provisório;4
+RR;NICARÁGUA;Residente;1
+RR;BENIN;Residente;12
+RR;JAPÃO;Residente;19
+RR;PORTUGAL;Temporário;8
+RR;NIGÉRIA;Provisório;10
+RR;CHILE;Residente;30
+RR;COSTA DO MARFIM;Residente;3
+RR;CHILE;Provisório;6
+RR;AUSTRIA;Residente;3
+RR;QUÊNIA;Temporário;3
+RR;BENIN;Temporário;3
+RR;MOÇAMBIQUE;Provisório;1
+RR;HONDURAS;Residente;4
+RR;PAQUISTÃO;Residente;5
+RR;BOLÍVIA;Residente;18
+RR;TRINIDAD E TOBAGO;Provisório;4
+RR;ESLOVÁQUIA;Residente;1
+RR;EQUADOR;Residente;17
+RR;GUINÉ BISSAU;Temporário;1
+RR;SURINAME;Residente;5
+RR;BURKINA FASO;Provisório;2
+RR;GUIANA FRANCESA;Provisório;2
+RR;COSTA DO MARFIM;Temporário;1
+RR;ESLOVÊNIA;Residente;2
+RR;CONGO;Residente;6
+RR;MÉXICO;Temporário;3
+RR;GANA;Residente;4
+RR;EL SALVADOR;Residente;2
+RR;CHILE;Temporário;6
+RR;AFEGANISTÃO;Residente;1
+RR;CONGO;Provisório;2
+RR;EGITO;Residente;1
+RR;ITÁLIA;Provisório;3
+RR;BÉLGICA;Residente;2
+RR;LÍBANO;Residente;9
+RR;TURQUIA;Provisório;1
+RR;AUSTRÁLIA;Residente;1
+RR;INDIA;Provisório;2
+RR;LÍBANO;Provisório;3
+RR;ESLOVÊNIA;Provisório;3
+RR;SUÉCIA;Residente;1
+RR;SAO TOMÉ E PRÍNCIPE;Residente;1
+RR;URUGUAI;Residente;10
+RR;MÉXICO;Residente;5
+RR;INDIA;Residente;2
+RR;GANA;Temporário;2
+RR;REPÚBLICA DEMOCRÁTICA DO CONGO;Temporário;2
+RR;PALESTINA;Residente;5
+RR;GUINÉ EQUATORIAL;Temporário;5
+RR;GUIANA FRANCESA;Residente;1
+RR;MOÇAMBIQUE;Temporário;3
+RR;PERU;Residente;1
+RR;LÍBIA;Residente;1
+RR;CABO VERDE;Residente;1
+RR;NICARÁGUA;Provisório;1
+RR;PARAGUAI;Temporário;7
+RR;TANZÂNIA;Temporário;1
+RR;COSTA RICA;Residente;1
+RR;RÚSSIA;Provisório;1
+RR;NACIONALIDADE INDEFINIDA;Provisório;1
+RR;ESPANHA;Temporário;1
+RR;PORTUGAL;Provisório;6
+RR;ISRAEL;Residente;1
+RR;PAÍSES BAIXOS;Residente;2
+RR;ZIMBÁBUE;Residente;1
+RR;JORDÂNIA;Residente;4
+RR;ETIÓPIA;Residente;1
+RR;EGITO;Provisório;1
+RR;GABÃO;Temporário;2
+RR;MOÇAMBIQUE;Residente;2
+RR;POLÔNIA;Residente;1
+RR;MALÁSIA;Provisório;1
+RR;NIGÉRIA;Temporário;6
+RR;BENIN;Provisório;3
+RR;SÍRIA;Provisório;7
+RR;ANGOLA;Provisório;2
+RR;HONDURAS;Provisório;3
+RR;MARROCOS;Residente;2
+RR;TURQUIA;Residente;2
+RR;BARBADOS;Residente;1
+RR;ESPANHA;Provisório;2
+RR;COLÔMBIA;Residente;1
+RR;AFRICA DO SUL;Residente;2
+RR;JAMAICA;Provisório;6
+RR;DINAMARCA;Residente;2
+RR;PAQUISTÃO;Temporário;1
+RR;BARBADOS;Provisório;1
+RR;CABO VERDE;Temporário;1
+RR;JORDÂNIA;Provisório;1
+RR;CABO VERDE;Residente;2
+RR;UNIÃO SOVIÉTICA;Residente;1
+RR;BANGLADESH;Residente;1
+RR;ANDORRA;Provisório;1
+RR;CHINA;Temporário;1
+RR;UCRÂNIA;Provisório;2
+RR;CABO VERDE;Provisório;2
+RR;FRANÇA;Provisório;1
+RR;FILIPINAS;Residente;1
+RR;REPÚBLICA DEMOCRÁTICA DO CONGO;Provisório;1
+RR;GUINÉ BISSAU;Provisório;2
+RR;DOMINICA;Provisório;1
+RR;PANAMÁ;Residente;1
+RR;TANZÂNIA;Residente;1
+PA;APÁTRIDA;Residente;1
+PA;SURINAME;Provisório;1
+PA;PAPUA, NOVA GUINÉ;Residente;1
+PA;GUIANA FRANCESA;Provisório;1
+PA;TOGO;Temporário;1
+PA;NACIONALIDADE INDEFINIDA;Provisório;1
+PA;ESTADOS UNIDOS;Provisório;1
+PA;GUATEMALA;Provisório;1
+PA;MADAGASCAR;Residente;1
+RS;TOGO;Temporário;3
+RS;NOVA ZELÂNDIA;Temporário;1
+RS;GUIANA;Residente;2
+RS;BURUNDI;Temporário;1
+RS;ARGÉLIA;Temporário;1
+RS;MOLDOVA;Residente;1
+RS;BURKINA FASO;Temporário;1
+MG;KOSOVO;Residente;1
+MG;BARBADOS;Residente;1
+SE;VENEZUELA;Residente;215
+SE;CHINA;Residente;179
+SE;MÉXICO;Temporário;27
+SE;PORTUGAL;Residente;245
+SE;PERU;Residente;81
+SE;COLÔMBIA;Temporário;302
+SE;ANGOLA;Temporário;11
+SE;REINO UNIDO;Residente;30
+SE;ESTADOS UNIDOS;Residente;94
+SE;SUÍCA;Residente;26
+SE;ANGOLA;Residente;18
+SE;CROÁCIA;Temporário;18
+SE;COLÔMBIA;Residente;419
+SE;CUBA;Residente;104
+SE;CHILE;Residente;63
+SE;ARGENTINA;Residente;155
+SE;ESPANHA;Residente;57
+SE;ITÁLIA;Residente;161
+SE;TURQUIA;Provisório;10
+SE;ALEMANHA;Residente;62
+SE;ARGENTINA;Temporário;26
+SE;BOLÍVIA;Temporário;6
+SE;MARROCOS;Temporário;2
+SE;EQUADOR;Residente;20
+SE;VENEZUELA;Temporário;47
+SE;ESPANHA;Temporário;3
+SE;ESTADOS UNIDOS;Temporário;16
+SE;AFEGANISTÃO;Temporário;9
+SE;PERU;Temporário;34
+SE;EGITO;Residente;3
+SE;CHILE;Temporário;6
+SE;URUGUAI;Residente;31
+SE;QUÊNIA;Residente;1
+SE;JAPÃO;Residente;14
+SE;GUIANA FRANCESA;Residente;1
+SE;MÉXICO;Residente;16
+SE;BOLÍVIA;Residente;33
+SE;PARAGUAI;Residente;14
+SE;FRANÇA;Residente;64
+SE;EGITO;Temporário;3
+SE;RÚSSIA;Residente;15
+SE;CUBA;Provisório;74
+SE;FILIPINAS;Temporário;19
+SE;BÉLGICA;Residente;24
+SE;REINO UNIDO;Temporário;7
+SE;CUBA;Temporário;5
+SE;EQUADOR;Temporário;8
+SE;PARAGUAI;Temporário;2
+SE;PAÍSES BAIXOS;Residente;26
+SE;TURQUIA;Temporário;1
+SE;PORTUGAL;Temporário;13
+SE;RÚSSIA;Provisório;3
+SE;GRÉCIA;Residente;3
+SE;NORUEGA;Residente;3
+SE;ISLÂNDIA;Residente;1
+SE;CANADÁ;Residente;15
+SE;CORÉIA DO SUL;Residente;9
+SE;ROMÊNIA;Residente;5
+SE;MARROCOS;Residente;4
+SE;POLÔNIA;Residente;4
+SE;ARGÉLIA;Residente;3
+SE;NICARÁGUA;Residente;3
+SE;ROMÊNIA;Temporário;1
+SE;IRÃ;Residente;4
+SE;INDIA;Temporário;1
+SE;RUANDA;Residente;4
+SE;HUNGRIA;Residente;3
+SE;REINO UNIDO;Provisório;1
+SE;INDIA;Residente;11
+SE;HONDURAS;Residente;5
+SE;ZÂMBIA;Temporário;2
+SE;MOÇAMBIQUE;Provisório;1
+SE;BULGÁRIA;Residente;4
+SE;EL SALVADOR;Residente;2
+SE;POLÔNIA;Temporário;1
+SE;SUÉCIA;Residente;4
+SE;RÚSSIA;Temporário;3
+SE;CHINA;Temporário;11
+SE;PANAMÁ;Residente;6
+SE;SENEGAL;Residente;3
+SE;AUSTRIA;Residente;8
+SE;SAO TOMÉ E PRÍNCIPE;Temporário;1
+SE;GUINÉ BISSAU;Provisório;3
+SE;TUNÍSIA;Provisório;5
+SE;GANA;Temporário;1
+SE;LÍBANO;Residente;2
+SE;SÍRIA;Residente;2
+SE;SAO TOMÉ E PRÍNCIPE;Residente;2
+SE;CANADÁ;Temporário;2
+SE;NOVA ZELÂNDIA;Residente;2
+SE;AUSTRÁLIA;Residente;8
+SE;FINLÂNDIA;Residente;3
+SE;CABO VERDE;Temporário;3
+SE;NIGÉRIA;Temporário;1
+SE;MOÇAMBIQUE;Residente;4
+SE;TAILÂNDIA;Residente;2
+SE;URUGUAI;Temporário;3
+SE;ALEMANHA;Temporário;2
+SE;FILIPINAS;Residente;1
+SE;GUINÉ BISSAU;Temporário;2
+SE;GUINÉ BISSAU;Residente;2
+SE;CROÁCIA;Residente;2
+SE;JORDÂNIA;Residente;1
+SE;PAÍSES BAIXOS;Temporário;3
+SE;TURQUIA;Residente;4
+SE;DINAMARCA;Residente;4
+SE;ITÁLIA;Temporário;1
+SE;NOVA ZELÂNDIA;Temporário;1
+SE;GANA;Residente;2
+SE;LETÔNIA;Temporário;1
+SE;CHINA;Provisório;1
+SE;FRANÇA;Temporário;3
+SE;DINAMARCA;Temporário;1
+SE;AUSTRIA;Temporário;1
+SE;CABO VERDE;Residente;1
+SE;CAMARÕES;Residente;2
+SE;PAQUISTÃO;Temporário;3
+SE;PAQUISTÃO;Residente;2
+SE;CINGAPURA;Residente;1
+SE;REP. DOMINICANA;Residente;4
+SE;TUNÍSIA;Residente;2
+SE;ETIÓPIA;Residente;1
+SE;MOÇAMBIQUE;Temporário;2
+SE;HAITI;Temporário;1
+SE;LITUÂNIA;Residente;1
+SE;GUATEMALA;Residente;2
+SE;REPÚBLICA DEMOCRÁTICA DO CONGO;Residente;1
+SE;HAITI;Residente;2
+SE;GUINÉ EQUATORIAL;Temporário;1
+SE;BANGLADESH;Residente;1
+SE;AFRICA DO SUL;Residente;1
+SE;BOTSUANA;Temporário;1
+SE;AFEGANISTÃO;Residente;1
+SE;MARROCOS;Provisório;1
+SE;NIGÉRIA;Residente;2
+SE;COSTA RICA;Temporário;1
+SE;JAPÃO;Temporário;1
+SE;FINLÂNDIA;Temporário;1
+SE;UCRÂNIA;Residente;1
+SE;REP. DOMINICANA;Provisório;1
+SE;MALI;Temporário;1
+SE;ESTADOS UNIDOS;Provisório;1
+SE;SENEGAL;Temporário;1
+SE;QUÊNIA;Temporário;1
+SE;BÉLGICA;Provisório;1
+SE;TOGO;Residente;1
+SE;COSTA RICA;Residente;1
+AC;BOLÍVIA;Residente;1374
+AC;PERU;Residente;911
+AC;PERU;Temporário;408
+AC;ARGENTINA;Residente;57
+AC;BOLÍVIA;Temporário;1050
+AC;ALEMANHA;Residente;42
+AC;ESPANHA;Residente;27
+AC;SENEGAL;Residente;10
+AC;VENEZUELA;Residente;379
+AC;VENEZUELA;Provisório;87
+AC;CUBA;Residente;94
+AC;ITÁLIA;Residente;36
+AC;FRANÇA;Residente;16
+AC;CUBA;Provisório;31
+AC;VENEZUELA;Temporário;373
+AC;ESTADOS UNIDOS;Residente;62
+AC;COLÔMBIA;Residente;138
+AC;PORTUGAL;Residente;24
+AC;COLÔMBIA;Temporário;83
+AC;LÍBANO;Residente;10
+AC;EQUADOR;Temporário;6
+AC;ESTADOS UNIDOS;Temporário;6
+AC;BANGLADESH;Residente;9
+AC;AUSTRIA;Residente;4
+AC;CHINA;Residente;11
+AC;IRLANDA;Temporário;1
+AC;EL SALVADOR;Residente;1
+AC;COLÔMBIA;Provisório;45
+AC;MÉXICO;Residente;11
+AC;NIGÉRIA;Residente;2
+AC;CHILE;Residente;23
+AC;SUÉCIA;Temporário;1
+AC;ESPANHA;Provisório;2
+AC;ESPANHA;Temporário;2
+AC;PAQUISTÃO;Residente;1
+AC;PARAGUAI;Residente;11
+AC;MOÇAMBIQUE;Residente;1
+AC;EQUADOR;Residente;3
+AC;PAÍSES BAIXOS;Residente;4
+AC;TRINIDAD E TOBAGO;Residente;1
+AC;GUINÉ BISSAU;Residente;1
+AC;CHILE;Temporário;6
+AC;ANGOLA;Temporário;5
+AC;URUGUAI;Residente;14
+AC;GUINÉ BISSAU;Temporário;1
+AC;MOÇAMBIQUE;Temporário;3
+AC;CABO VERDE;Residente;1
+AC;HAITI;Residente;12
+AC;EQUADOR;Provisório;8
+AC;INDONÉSIA;Temporário;2
+AC;JAPÃO;Residente;15
+AC;CANADÁ;Residente;5
+AC;CHINA;Temporário;4
+AC;CUBA;Temporário;8
+AC;BÉLGICA;Residente;1
+AC;HAITI;Provisório;1
+AC;REPÚBLICA TCHECA;Residente;1
+AC;MARROCOS;Residente;3
+AC;REINO UNIDO;Residente;4
+AC;HAITI;Temporário;3
+AC;SUÉCIA;Residente;1
+AC;QUÊNIA;Residente;1
+AC;FINLÂNDIA;Residente;1
+AC;MÉXICO;Temporário;2
+AC;ARGENTINA;Temporário;3
+AC;CONGO;Residente;3
+AC;RÚSSIA;Residente;3
+AC;SUÍCA;Residente;3
+AC;PALESTINA;Residente;3
+AC;REPÚBLICA DEMOCRÁTICA DO CONGO;Temporário;1
+AC;SOMÁLIA;Residente;1
+AC;PERU;Provisório;4
+AC;ESTADOS UNIDOS;Provisório;1
+AC;REP. DOMINICANA;Provisório;2
+AC;COSTA RICA;Residente;1
+AC;EGITO;Temporário;1
+AC;TOGO;Residente;1
+AC;ANGOLA;Residente;3
+AC;JORDÂNIA;Residente;1
+AC;CHILE;Provisório;3
+AC;PALAU;Temporário;1
+AC;INDONÉSIA;Residente;2
+AC;ISRAEL;Residente;1
+MS;BANGLADESH;Temporário;2
+MS;ARGENTINA;Fronteiriço;1
+MS;HONG-KONG (R.A.E.);Residente;1
+PR;GÂMBIA;Provisório;5
+PR;BELIZE;Residente;1
+RJ;BELIZE;Residente;1
+AC;IRLANDA;Residente;1
+RS;ESLOVÊNIA;Residente;1
+RO;JORDÂNIA;Residente;11
+RO;INDONÉSIA;Residente;2
+RO;CAZAQUISTÃO;Residente;1
+RO;GUINÉ BISSAU;Residente;2
+AM;PAÍSES BAIXOS;Provisório;1
+AM;URUGUAI;Temporário;1
+AM;COLÔMBIA;Fronteiriço;1
+AM;JAMAICA;Residente;1
+AM;RÚSSIA;Provisório;1
+SC;BURKINA FASO;Residente;9
+RO;BOLÍVIA;Fronteiriço;132
+RO;RÚSSIA;Temporário;1
+MG;MADAGASCAR;Residente;1
+MS;SRI LANKA;Residente;1
+TO;CUBA;Provisório;57
+TO;VENEZUELA;Temporário;147
+TO;NORUEGA;Residente;6
+TO;BOLÍVIA;Temporário;23
+TO;PARAGUAI;Residente;15
+TO;MARROCOS;Residente;5
+TO;RÚSSIA;Provisório;1
+TO;PARAGUAI;Temporário;8
+TO;IRLANDA;Residente;5
+TO;LÍBANO;Provisório;1
+TO;COLÔMBIA;Temporário;100
+TO;ANGOLA;Temporário;10
+TO;EGITO;Residente;3
+TO;ESTADOS UNIDOS;Temporário;1
+TO;SERVIA E MONTENEGRO;Residente;1
+TO;MALÁSIA;Residente;1
+TO;BOLÍVIA;Provisório;1
+TO;PAÍSES BAIXOS;Temporário;1
+TO;PORTUGAL;Temporário;10
+TO;HAITI;Residente;4
+TO;CHINA;Temporário;5
+TO;PALESTINA;Residente;1
+TO;CUBA;Temporário;9
+TO;VENEZUELA;Provisório;20
+TO;NOVA ZELÂNDIA;Residente;1
+TO;HAITI;Temporário;4
+TO;ARGÉLIA;Residente;1
+MT;ESTÔNIA;Temporário;1
+MT;BENIN;Residente;1
+MT;QUÊNIA;Residente;4
+MT;NEPAL;Temporário;1
+MT;IRÃ;Provisório;3
+MT;NIGÉRIA;Temporário;8
+RO;ARGÉLIA;Residente;1
+RO;PALESTINA;Residente;9
+RO;EGITO;Provisório;1
+RO;PALESTINA;Provisório;3
+RO;SERVIA E MONTENEGRO;Residente;1
+RO;AFRICA DO SUL;Residente;1
+RO;GUINÉ;Residente;3
+RO;IRÃ;Residente;2
+RO;UCRÂNIA;Residente;2
+RO;SUDÃO;Residente;2
+RO;COSTA RICA;Temporário;1
+RO;SAO TOMÉ E PRÍNCIPE;Residente;2
+BA;LESOTO;Temporário;4
+PI;GANA;Residente;1
+SC;MALI;Residente;19
+MA;BURUNDI;Residente;7
+MA;TAIWAN, PROVINCIA DA CHINA;Residente;1
+MA;REP. CENTRO AFRICANA;Residente;1
+MA;REPÚBLICA DEMOCRÁTICA DO CONGO;Residente;2
+MA;ESLOVÁQUIA;Residente;1
+MA;EGITO;Provisório;1
+MT;BELARUS;Residente;1
+MT;MALÁSIA;Residente;3
+MT;NICARÁGUA;Residente;1
+MT;NOVA ZELÂNDIA;Residente;3
+RJ;COMORES;Residente;2
+MT;ARMÊNIA;Provisório;1
+MT;MADAGASCAR;Temporário;2
+MT;GÂMBIA;Residente;1
+MT;BULGÁRIA;Residente;1
+MT;EGITO;Provisório;1
+CE;NAMÍBIA;Residente;1
+MT;TAILÂNDIA;Residente;1
+RS;MACEDÔNIA;Temporário;1
+AC;BOLÍVIA;Fronteiriço;59
+AC;BOLÍVIA;Provisório;1
+AC;PERU;Fronteiriço;2
+AC;GUIANA;Temporário;1
+AC;GUATEMALA;Temporário;1
+AC;FRANÇA;Fronteiriço;1
+AC;CHILE;Fronteiriço;1
+--;RÚSSIA;Residente;1
+--;URUGUAI;Residente;6
+--;ARGENTINA;Residente;9
+--;CHILE;Residente;5
+--;COLÔMBIA;Residente;10
+--;ESPANHA;Residente;6
+--;PERU;Residente;9
+--;PORTUGAL;Residente;21
+--;INDIA;Residente;2
+--;JAPÃO;Residente;26
+--;REINO UNIDO;Residente;3
+--;ITÁLIA;Residente;5
+--;FRANÇA;Residente;4
+--;ESTADOS UNIDOS;Residente;11
+--;SUDÃO;Residente;1
+--;ANGOLA;Residente;2
+--;ALEMANHA;Residente;2
+--;PAÍSES BAIXOS;Residente;6
+--;EQUADOR;Residente;2
+--;CHINA;Residente;3
+--;SÍRIA;Residente;1
+--;BÉLGICA;Residente;1
+--;SUÉCIA;Residente;2
+--;EL SALVADOR;Residente;1
+--;SURINAME;Residente;1
+--;BOLÍVIA;Residente;4
+--;FILIPINAS;Residente;4
+--;ESLOVÊNIA;Residente;1
+--;MÉXICO;Residente;1
+--;AUSTRIA;Residente;1
+--;PALESTINA;Residente;1
+--;PARAGUAI;Residente;2
+--;ROMÊNIA;Residente;1
+--;GRÉCIA;Residente;1
+--;SUÍCA;Residente;1
+--;CANADÁ;Residente;1
+AP;FRANÇA;Fronteiriço;121
+AP;PORTUGAL;Temporário;1
+AP;SENEGAL;Provisório;1
+AP;GUIANA FRANCESA;Fronteiriço;1
+AP;SÍRIA;Provisório;4
+AP;AFEGANISTÃO;Temporário;1
+AP;ARGÉLIA;Residente;1
+AP;GUIANA;Temporário;1
+AP;REP. DOMINICANA;Provisório;1
+AP;EQUADOR;Temporário;1
+PR;ISLÂNDIA;Temporário;1
+PR;GUIANA FRANCESA;Temporário;1
+PR;COMORES;Residente;2
+PR;ARÁBIA SAUDITA;Temporário;1
+PR;REPÚBLICA DEMOCRÁTICA DO CONGO;Provisório;3
+PR;SAMOA OCIDENTAL;Residente;1
+PR;BARBADOS;Temporário;1
+PR;FIJI, ILHAS;Temporário;1
+PR;ITÁLIA;Provisório;1
+PR;NACIONALIDADE INDEFINIDA;Residente;1
+PR;AUSTRÁLIA;Temporário;2
+PR;NAMÍBIA;Provisório;1
+PR;MALI;Temporário;1
+PR;MONGÓLIA;Temporário;4
+PR;GUINÉ EQUATORIAL;Provisório;1
+PR;BAHAMA,IS;Temporário;1
+PR;MALAVI;Residente;1
+SC;BURKINA FASO;Temporário;4
+SC;MAURITÂNIA;Provisório;1
+SC;GUINÉ;Provisório;5
+SC;BANGLADESH;Provisório;1
+SC;GÂMBIA;Temporário;1
+SC;TOGO;Temporário;8
+SC;TRINIDAD E TOBAGO;Temporário;1
+SC;CHINA;Provisório;4
+SC;SERRA LEOA;Temporário;1
+SC;CAMARÕES;Provisório;1
+SC;QUÊNIA;Temporário;1
+SC;GUATEMALA;Provisório;1
+SC;SERRA LEOA;Provisório;4
+SC;MALI;Temporário;1
+SC;LIECHTENSTEIN;Residente;1
+SC;BENIN;Provisório;7
+MG;LETÔNIA;Temporário;2
+MG;BOTSUANA;Temporário;1
+MG;DOMINICA;Provisório;1
+MG;LITUÂNIA;Temporário;1
+MG;CAMARÕES;Provisório;2
+MG;POLÔNIA;Provisório;1
+BA;CORÉIA DO SUL;Provisório;6
+BA;ZÂMBIA;Temporário;1
+RS;GEÓRGIA;Residente;1
+RS;PAQUISTÃO;Provisório;4
+RS;TURQUIA;Provisório;9
+RS;GUIANA FRANCESA;Provisório;3
+RS;NIGÉRIA;Provisório;1
+RS;CHILE;Provisório;3
+RS;ARGÉLIA;Provisório;1
+RS;MOÇAMBIQUE;Provisório;1
+RS;ESLOVÁQUIA;Temporário;1
+RS;DOMINICA;Provisório;3
+RR;IRÃ;Provisório;1
+RR;VANUATU;Residente;1
+RR;REP. DOMINICANA;Temporário;1
+MG;REPÚBLICA TCHECA;Provisório;1
+SC;COSTA DO MARFIM;Temporário;2
+SC;MOLDOVA;Provisório;1
+SC;SURINAME;Residente;1
+SC;CANADÁ;Provisório;1
+SC;VANUATU;Residente;2
+SC;CROÁCIA;Temporário;2
+SC;BAHAMA,IS;Residente;1
+SC;BURKINA FASO;Provisório;1
+SC;GÂMBIA;Provisório;1
+MT;TAIWAN, PROVINCIA DA CHINA;Temporário;1
+MT;PALESTINA;Provisório;4
+MT;DINAMARCA;Temporário;2
+MT;BURUNDI;Temporário;3
+MT;FINLÂNDIA;Temporário;2
+MT;EL SALVADOR;Provisório;1
+MT;CONGO;Temporário;3
+MT;SUDÃO;Provisório;1
+MT;TRINIDAD E TOBAGO;Temporário;1
+MT;GUIANA;Temporário;1
+MT;GABÃO;Temporário;1
+MT;BOTSUANA;Residente;1
+RJ;CHIPRE;Temporário;1
+RJ;INDONÉSIA;Provisório;1
+SP;PORTO RICO;Temporário;2
+SP;MALAVI;Temporário;2
+RJ;NEPAL;Residente;1
+RJ;UGANDA;Temporário;1
+RJ;ZÂMBIA;Provisório;1
+RJ;MAURÍCIO;Temporário;1
+CE;ESTÔNIA;Residente;1
+BA;SRI LANKA;Residente;1
+BA;MARROCOS;Temporário;2
+BA;UCRÂNIA;Provisório;1
+BA;GUINÉ EQUATORIAL;Residente;1
+BA;REPÚBLICA TCHECA;Provisório;1
+PR;NAMÍBIA;Residente;1
+SP;TAIWAN, PROVINCIA DA CHINA;Provisório;1
+BA;EL SALVADOR;Temporário;2
+BA;ZÂMBIA;Provisório;2
+BA;GUINÉ;Provisório;1
+BA;TAILÂNDIA;Residente;2
+BA;CHIPRE;Temporário;1
+BA;MACEDÔNIA;Residente;1
+BA;GUINÉ;Temporário;1
+MG;GÂMBIA;Provisório;5
+MG;AFEGANISTÃO;Provisório;21
+MG;FILIPINAS;Provisório;1
+MG;MALI;Residente;1
+MG;GUINÉ EQUATORIAL;Residente;1
+MG;ESTÔNIA;Temporário;1
+MG;CAMBOJA;Residente;1
+MG;BOLÍVIA;Provisório;1
+MG;IÊMEN;Provisório;1
+MG;CHILE;Provisório;1
+MG;MÉXICO;Provisório;2
+MG;ESLOVÊNIA;Temporário;1
+RO;BANGLADESH;Residente;1
+RO;ITÁLIA;Temporário;1
+RO;IRÃ;Provisório;3
+RO;VIETINA;Provisório;1
+RO;BENIN;Residente;1
+RS;GUIANA;Provisório;2
+RS;TAILÂNDIA;Provisório;1
+RS;AFRICA DO SUL;Provisório;3
+RS;ZÂMBIA;Residente;1
+RS;GÂMBIA;Temporário;1
+PR;TANZÂNIA;Temporário;1
+PR;REPÚBLICA TCHECA;Temporário;1
+PR;UZBEQUISTÃO;Residente;1
+PR;GUIANA FRANCESA;Provisório;1
+SC;ISLÂNDIA;Residente;1
+SC;REPÚBLICA DEMOCRÁTICA DO CONGO;Provisório;2
+SC;DOMINICA;Residente;1
+SC;JORDÂNIA;Temporário;1
+ES;SÍRIA;Temporário;1
+ES;SÍRIA;Provisório;2
+GO;EGITO;Provisório;2
+GO;PALESTINA;Temporário;1
+GO;GANA;Provisório;1
+GO;ARGENTINA;Provisório;1
+GO;BURKINA FASO;Residente;1
+GO;PAQUISTÃO;Provisório;1
+GO;BURUNDI;Temporário;1
+GO;MADAGASCAR;Temporário;1
+GO;GABÃO;Temporário;1
+ES;MACEDÔNIA;Residente;1
+RS;HUNGRIA;Temporário;1
+RS;NACIONALIDADE INDEFINIDA;Provisório;1
+MA;CAMARÕES;Temporário;10
+MA;BÉLGICA;Temporário;1
+SP;NÍGER;Temporário;1
+SP;BÓSNIA-HERZEGOVINA;Temporário;1
+SP;GRÉCIA;Provisório;1
+SP;LUXEMBURGO;Temporário;1
+MT;MALI;Residente;1
+MT;GANA;Provisório;1
+MT;CAMARÕES;Provisório;1
+MT;UCRÂNIA;Temporário;1
+MT;SURINAME;Temporário;1
+MT;NAMÍBIA;Residente;1
+MT;TAILÂNDIA;Temporário;1
+MT;NOVA ZELÂNDIA;Temporário;1
+MT;AUSTRIA;Temporário;1
+TO;ESPANHA;Temporário;4
+TO;ROMÊNIA;Residente;1
+TO;ITÁLIA;Temporário;13
+TO;PAQUISTÃO;Temporário;3
+TO;GUINÉ BISSAU;Temporário;5
+TO;EGITO;Temporário;1
+TO;CABO VERDE;Temporário;2
+TO;PAQUISTÃO;Residente;4
+TO;ARGENTINA;Temporário;5
+TO;CHILE;Temporário;3
+TO;CONGO;Temporário;6
+TO;ALEMANHA;Temporário;1
+TO;GRANADA;Temporário;1
+TO;BENIN;Residente;2
+TO;EQUADOR;Temporário;4
+TO;MOÇAMBIQUE;Temporário;4
+TO;BULGÁRIA;Residente;1
+TO;ANGOLA;Provisório;1
+TO;INDONÉSIA;Residente;1
+TO;BÉLGICA;Temporário;2
+TO;EL SALVADOR;Residente;1
+TO;CINGAPURA;Residente;1
+TO;BENIN;Temporário;3
+TO;PANAMÁ;Temporário;1
+TO;JAMAICA;Temporário;1
+TO;CORÉIA DO SUL;Residente;2
+TO;ISLÂNDIA;Residente;1
+TO;NIGÉRIA;Temporário;1
+TO;PERU;Temporário;4
+TO;REPÚBLICA DEMOCRÁTICA DO CONGO;Temporário;1
+TO;NAMÍBIA;Residente;1
+TO;MARROCOS;Provisório;1
+TO;GUIANA;Residente;2
+TO;INDIA;Temporário;1
+TO;GANA;Temporário;1
+TO;FRANÇA;Temporário;1
+TO;SUÍCA;Temporário;1
+TO;COLÔMBIA;Provisório;1
+TO;MAURITÂNIA;Provisório;1
+TO;MOÇAMBIQUE;Residente;1
+SP;ISLÂNDIA;Temporário;1
+PI;PAÍSES BAIXOS;Temporário;1
+PI;SÉRVIA;Residente;1
+PI;ESLOVÊNIA;Residente;1
+PI;BELIZE;Residente;1
+PI;AUSTRIA;Temporário;1
+PI;BENIN;Temporário;1
+RN;HONDURAS;Temporário;2
+RN;BURKINA FASO;Temporário;1
+RN;NICARÁGUA;Temporário;1
+PA;CORÉIA DO SUL;Temporário;6
+PA;SOMÁLIA;Provisório;1
+PA;ERITRÉIA;Temporário;1
+PA;SUDÃO;Provisório;1
+PA;MARROCOS;Temporário;1
+RS;CAMARÕES;Temporário;2
+RS;NICARÁGUA;Temporário;1
+RS;TANZÂNIA;Temporário;1
+RJ;MAURITÂNIA;Residente;2
+PE;CORÉIA DO SUL;Provisório;3
+PE;PAQUISTÃO;Provisório;4
+PE;UCRÂNIA;Provisório;1
+PE;JAMAICA;Residente;1
+PE;RUANDA;Temporário;2
+PE;SENEGAL;Temporário;1
+PE;CORÉIA DO SUL;Temporário;1
+PE;JORDÂNIA;Residente;1
+AC;REPÚBLICA DEMOCRÁTICA DO CONGO;Residente;1
+AC;PARAGUAI;Temporário;1
+AC;PORTUGAL;Temporário;1
+AC;GANA;Temporário;1
+AC;GANA;Residente;1
+AC;CORÉIA DO SUL;Residente;1
+PB;IRAQUE;Residente;1
